@@ -21,9 +21,19 @@ The site is bilingual, Spanish first: Spanish pages are at `/`, `/about_jose/`, 
 - `app/_lib/i18n.ts`: locale paths, canonical and hreflang links
 - `app/global-not-found.tsx`: bilingual 404 page
 
-To add a page, add its text to both content files, a view in `app/_components/`, a `page.tsx` in both route groups, and both URLs to `public/sitemap.xml`.
+## Grammar guide
 
-Static files (`robots.txt`, `sitemap.xml`, `CNAME`, Open Graph image) are in `public/`.
+`/gramatica/` and `/en/grammar/` are a reference of grammar terms (word classes, tenses, moods and modality, sentences), each with a short definition and an example. The text is in `grammar.outline` in `app/_content/es.ts` and `app/_content/en.ts`. Edit or add terms there; both files must have the same structure.
+
+## Lesson pages (not used yet)
+
+The site can also publish lesson pages written in Markdown (`app/_lib/lessons.ts`, `app/_components/LessonView.tsx`). Files go in `content/<section>/<locale>/<slug>.md`, with front matter `title`, `description`, `pair` (same in both languages), `topic`, optional `order`, and `updated`. To publish them for a section, add a `[slug]/page.tsx` route in both route groups that uses `getLessons`/`getLesson` and `LessonView`. The sitemap, language switch and hreflang links already include lessons.
+
+To add a new section (e.g. themes, #10): add it to `SECTIONS` in `app/_lib/i18n.ts`, add its text (same shape as `grammar`) to both content files, a nav link in `NavLinks.tsx`, and an index route in both route groups (copy the grammar ones).
+
+To add a page, add its text to both content files, a view in `app/_components/`, a `page.tsx` in both route groups, and both URLs to `app/sitemap.ts`.
+
+Static files (`robots.txt`, `CNAME`, Open Graph image) are in `public/`. `sitemap.xml` is generated from `app/sitemap.ts` (pages plus every lesson).
 
 ## Build and deploy
 
@@ -34,7 +44,7 @@ npm start       # serves docs/ locally to check the build
 
 Commit the updated `docs/` folder and push to `main`; GitHub Pages serves it at collasenglish.xyz.
 
-When a page's content changes, update its `<lastmod>` date in `public/sitemap.xml`.
+When a main page's text changes, update `PAGES_UPDATED` in `app/sitemap.ts`. Lessons use their own `updated` date.
 
 ## Lint
 

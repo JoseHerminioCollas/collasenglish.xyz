@@ -27,6 +27,7 @@ const en = {
   },
   nav: {
     home: "Home",
+    grammar: "Grammar",
     about: "About Jose",
     contact: "Contact",
   },
@@ -152,6 +153,104 @@ const en = {
         "Send Jose a message on WhatsApp or use the contact form to book your free 15-minute assessment.",
     },
   ],
+  // Lesson sections: same shape for every section (see SECTIONS in app/_lib/i18n.ts).
+  grammar: {
+    metaTitle: "English Grammar Guide for Spanish Speakers | Collas English",
+    metaDescription:
+      "A free English grammar reference for Spanish speakers by Jose Collas: word classes, tenses, moods and modality, and sentences, with short definitions and examples.",
+    h1: "English grammar guide",
+    intro:
+      "The building blocks of English grammar, with a short definition and an example for each. Use it to look up a term from class, or to see how English grammar fits together.",
+    outline: [
+      {
+        title: "Word classes",
+        intro: "Every word in a sentence belongs to a class, also called a part of speech.",
+        items: [
+          { term: "Noun", definition: "A word for a person, place, thing or idea.", example: "teacher, Cusco, book, happiness" },
+          { term: "Pronoun", definition: "A word that takes the place of a noun. English sentences always need a subject, so the pronoun can't be dropped as it often is in Spanish.", example: "I, you, she, it, them, mine, myself" },
+          { term: "Article", definition: "A, an or the, before a noun. It shows whether you mean something specific or not.", example: "a book, an apple, the teacher" },
+          { term: "Determiner", definition: "A word before a noun that says which one or how much.", example: "this, my, some, every, many" },
+          { term: "Adjective", definition: "A word that describes a noun. It usually goes before the noun and never changes for plural.", example: "a big house, two interesting books" },
+          { term: "Adverb", definition: "A word that describes a verb, an adjective or another adverb: how, when, where or how often.", example: "quickly, very, often, here" },
+          { term: "Verb", definition: "A word for an action or a state.", example: "work, go, be, know" },
+          { term: "Auxiliary verb", definition: "Be, do or have, used with a main verb to make tenses, questions and negatives.", example: "She is working. Do you like it? I have finished." },
+          {
+            term: "Preposition",
+            definition: "A word that shows a relationship of time, place, direction or another connection between words.",
+            example: "in, on, at, to, from",
+            groups: [
+              { label: "Time", words: "at, on, in, before, after, during, since, until, for, by" },
+              { label: "Place and location", words: "in, on, at, under, over, above, below, beside, between, among, behind, near, inside" },
+              { label: "Direction and movement", words: "to, toward, into, onto, from, through, across, along, up, down, past" },
+              { label: "Other relationships (agent, cause, connection)", words: "with, without, of, about, as, like, despite, except, regarding, via" },
+              { label: "Multi-word (compound) prepositions", words: "according to, because of, in front of, instead of, next to, on top of, out of, in spite of" },
+            ],
+          },
+          { term: "Conjunction", definition: "A word that joins words or parts of a sentence.", example: "and, but, or, because, although" },
+          { term: "Interjection", definition: "A short word that expresses a feeling or reaction.", example: "oh, wow, ouch" },
+        ],
+      },
+      {
+        title: "Tenses",
+        intro: "English tenses combine a time (present, past or future) with an aspect (simple, continuous, perfect or perfect continuous).",
+        items: [
+          { term: "Present simple", definition: "Habits, routines, facts and timetables.", example: "I work in a hotel." },
+          { term: "Present continuous", definition: "Actions happening now, temporary situations and fixed plans.", example: "I am working right now." },
+          { term: "Present perfect", definition: "Past actions or experiences connected to the present.", example: "I have worked here for two years." },
+          { term: "Present perfect continuous", definition: "An action that started in the past and is still going on, focusing on how long.", example: "I have been working since 8 a.m." },
+          { term: "Past simple", definition: "A finished action at a specific time in the past.", example: "I worked yesterday." },
+          { term: "Past continuous", definition: "An action in progress at a moment in the past.", example: "I was working when you called." },
+          { term: "Past perfect", definition: "An action that happened before another past action.", example: "I had finished when she arrived." },
+          { term: "Past perfect continuous", definition: "An ongoing action up to a moment in the past.", example: "I had been working for hours." },
+          { term: "Future with will", definition: "Predictions, promises and decisions made at the moment of speaking.", example: "I will call you later." },
+          { term: "Future with going to", definition: "Plans and intentions, and predictions based on what you can see now.", example: "I am going to study tonight." },
+          { term: "Future continuous", definition: "An action that will be in progress at a moment in the future.", example: "I will be working at 9 tomorrow." },
+          { term: "Future perfect", definition: "An action that will be finished before a moment in the future.", example: "I will have finished by Friday." },
+          { term: "Future perfect continuous", definition: "How long an action will have been going on at a moment in the future.", example: "By June, I will have been working here for a year." },
+        ],
+      },
+      {
+        title: "Moods and modality",
+        intro: "Mood shows the speaker's attitude: stating a fact, giving an order, or imagining something.",
+        items: [
+          { term: "Indicative", definition: "States facts and asks questions. Most sentences are indicative.", example: "She lives in Cusco. Do you speak English?" },
+          { term: "Imperative", definition: "Gives orders, instructions, advice and requests.", example: "Open the door. Don't worry." },
+          { term: "Subjunctive", definition: "Wishes, imaginary situations and formal suggestions. Much less common in English than in Spanish.", example: "If I were you… I suggest that he go." },
+          { term: "Conditionals", definition: "If-sentences: zero (general facts), first (real future), second (imaginary present or future), third (imaginary past).", example: "If it rains, we will stay home." },
+          { term: "Modal verbs", definition: "Verbs that add ability, permission, possibility, obligation or advice to a main verb.", example: "can, could, may, might, must, should, would" },
+        ],
+      },
+      {
+        title: "Sentences",
+        intro: "How words combine into clauses and sentences.",
+        items: [
+          { term: "Subject", definition: "The person or thing that does the action of the verb. English always needs a subject, even when Spanish leaves it out.", example: "Ana reads. It is raining." },
+          { term: "Direct object", definition: "The person or thing that receives the action of the verb. It answers \"what?\" or \"who?\" after the verb.", example: "Ana reads books. I called my mother." },
+          { term: "Indirect object", definition: "The person who receives the direct object, or who the action is for. It goes before the direct object, or after it with \"to\" or \"for\". Some verbs, like explain, say and describe, always need \"to\".", example: "She gave me the book. / She gave the book to me. Explain it to me (not \"explain me\")." },
+          { term: "Word order", definition: "English sentences usually follow subject, verb, object, and the order rarely changes.", example: "She speaks English very well." },
+          { term: "Clause", definition: "A group of words with a subject and a verb. A main clause can stand alone; a subordinate clause can't.", example: "I stayed home (main) because it was raining (subordinate)." },
+          { term: "Relative clause", definition: "A clause that gives information about a noun, starting with who, which, that or where.", example: "The teacher who helped me is from Lima." },
+          { term: "Active and passive voice", definition: "Active: the subject does the action. Passive: the subject receives it.", example: "Jose corrected the test. / The test was corrected." },
+          { term: "Direct and reported speech", definition: "Direct speech quotes someone's words; reported speech tells what they said.", example: "\"I'm tired,\" she said. / She said she was tired." },
+        ],
+      },
+    ],
+    contentsTitle: "Contents",
+    backToContents: "↑ Contents",
+    backToContentsTitle: "Back to the contents at the top of the page",
+    copyLink: 'Copy link to "{term}"',
+    linkCopied: "Link copied!",
+    linkCopyFailed: "Copy the link from the address bar",
+    // Topics group lesson pages, if a section has any (grammar has none yet).
+    topics: {} as Record<string, string>,
+    backToIndex: "← English grammar guide",
+    updated: "Updated",
+    otherLanguage: "Esta página en español",
+    ctaTitle: "Want to practice this with a teacher?",
+    ctaText:
+      "Book a free 15-minute assessment with Jose: one-on-one classes for every level, in Cusco or online.",
+    ctaButton: "Book your free assessment",
+  },
   about: {
     metaTitle: "About Jose Collas, TEFL-Certified English Teacher in Peru",
     metaDescription:

@@ -50,7 +50,14 @@ function GlobeIcon() {
  * the same page in that language. Plain <a>: each language has its own root
  * layout, so switching is a full page load.
  */
-export default function LanguageSwitch({ locale }: { locale: Locale }) {
+export default function LanguageSwitch({
+  locale,
+  pairs,
+}: {
+  locale: Locale;
+  /** Paths whose other-language page isn't just the /en prefix (lessons). */
+  pairs: Record<string, string>;
+}) {
   const pathname = usePathname() ?? localePath(locale, "/");
   const label =
     locale === "es" ? "Idioma de la página" : "Page language";
@@ -72,7 +79,7 @@ export default function LanguageSwitch({ locale }: { locale: Locale }) {
           ) : (
             <a
               key={l}
-              href={switchLocalePath(pathname)}
+              href={switchLocalePath(pathname, pairs)}
               hrefLang={l}
               lang={l}
               title={switchTitle}

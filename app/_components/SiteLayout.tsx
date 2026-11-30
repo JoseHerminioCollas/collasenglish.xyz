@@ -6,6 +6,7 @@ import LanguageSwitch from "./LanguageSwitch";
 import NavLinks from "./NavLinks";
 import { WHATSAPP_DISPLAY, WhatsAppLink } from "./TrackedLink";
 import { getDictionary } from "../_content";
+import { lessonPathPairs } from "../_lib/lessons";
 import { SITE_URL, localePath, pageAlternates, type Locale } from "../_lib/i18n";
 
 const geistSans = Geist({
@@ -86,7 +87,7 @@ export default function SiteLayout({
           </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <NavLinks locale={locale} nav={t.nav} />
-            <LanguageSwitch locale={locale} />
+            <LanguageSwitch locale={locale} pairs={lessonPathPairs()} />
           </div>
         </header>
 
