@@ -1,3 +1,0 @@
-{"timestamp":"00:00:01.354","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:01.585","source":"Server","level":"WARN","message":"⚠ Slow filesystem detected. The benchmark took 385ms. If /home/goat/projects/collasenglish.xyz/docs/dev is a network drive, consider moving it to a local folder.\nSee more: https://nextjs.org/docs/app/guides/local-development"}
-{"timestamp":"00:00:04.402","source":"Server","level":"LOG","message":"○ Compiling / ..."}
