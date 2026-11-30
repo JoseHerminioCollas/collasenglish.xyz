@@ -1,20 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://collasenglish.xyz/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/"/>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
+    <loc>https://collasenglish.xyz/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/"/>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://collasenglish.xyz/about_jose/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/about_jose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/about_jose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/about_jose/"/>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
+    <loc>https://collasenglish.xyz/en/about_jose/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/about_jose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/about_jose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/about_jose/"/>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://collasenglish.xyz/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/contact/"/>
     <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://collasenglish.xyz/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/contact/"/>
+    <priority>0.7</priority>
     <changefreq>monthly</changefreq>
     <lastmod>2026-11-30</lastmod>
   </url>
