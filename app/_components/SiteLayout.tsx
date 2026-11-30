@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-import NavLinks from "./NavLinks";
 import Script from "next/script";
+import "../globals.css";
+import LanguageSwitch from "./LanguageSwitch";
+import NavLinks from "./NavLinks";
 import { WHATSAPP_DISPLAY, WhatsAppLink } from "./TrackedLink";
+import { getDictionary } from "../_content";
+import { SITE_URL, localePath, pageAlternates, type Locale } from "../_lib/i18n";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,51 +23,44 @@ const organizationJsonLd = {
   "@type": "Organization",
   name: "Collas English",
   alternateName: "CollasEnglish",
-  url: "https://collasenglish.xyz",
+  url: SITE_URL,
   founder: { "@type": "Person", name: "Jose Collas" },
 };
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://collasenglish.xyz"),
-  title: "English Classes in Cusco or Online with Jose Collas",
-  description:
-    "One-on-one English classes for adults, all levels, with Jose Collas, a native English teacher who specializes in Spanish speakers: business English and exam preparation, in the Cusco region or online. Free 15-minute assessment.",
-  applicationName: "Collas English",
-  keywords: [
-    "learn English online",
-    "English classes in Peru",
-    "English classes in Cusco",
-    "business English",
-    "English exam preparation",
-    "one-on-one English classes",
-    "English for Spanish speakers",
-    "in-person English classes",
-    "English teacher",
-    "Jose Collas",
-    "virtual classes",
-    "TEFL",
-    "ESL",
-    "Peru",
-    "grammar",
-  ],
-  openGraph: {
-    title: "Collas English - Learn English with Jose Collas",
-    description:
-      "One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment.",
-    url: "https://collasenglish.xyz",
-    siteName: "Collas English",
-    images: ["/opengraph-image.jpg"],
-  },
-};
+/** Site-wide metadata for one language; pages override title/description. */
+export function siteMetadata(locale: Locale): Metadata {
+  const { site } = getDictionary(locale);
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: site.title,
+    description: site.description,
+    applicationName: "Collas English",
+    keywords: site.keywords,
+    alternates: pageAlternates(locale, "/"),
+    openGraph: {
+      title: site.ogTitle,
+      description: site.ogDescription,
+      url: localePath(locale, "/"),
+      siteName: "Collas English",
+      locale: site.ogLocale,
+      alternateLocale: locale === "es" ? "en_US" : "es_PE",
+      images: ["/opengraph-image.jpg"],
+    },
+  };
+}
 
-export default function RootLayout({
+export default function SiteLayout({
+  locale,
   children,
 }: {
+  locale: Locale;
   children: React.ReactNode;
 }) {
+  const t = getDictionary(locale);
+
   return (
     <html
-      lang="en"
+      lang={locale}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
@@ -86,9 +82,12 @@ export default function RootLayout({
           <div className="text-2xl font-bold">
             Collas English
             <br />
-            <small className="text-lg">Learn English with Jose Collas</small>
+            <small className="text-lg">{t.site.tagline}</small>
           </div>
-          <NavLinks />
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+            <NavLinks locale={locale} nav={t.nav} />
+            <LanguageSwitch locale={locale} />
+          </div>
         </header>
 
         {/* Main content */}
@@ -106,13 +105,16 @@ export default function RootLayout({
         {/* Footer */}
         <footer className="w-full px-6 py-4 bg-foreground text-background text-sm text-center">
           <p className="mb-1">
-            WhatsApp:{" "}
-            <WhatsAppLink location="footer" className="underline hover:opacity-80">
+            {t.whatsapp.label}:{" "}
+            <WhatsAppLink
+              message={t.whatsapp.message}
+              location="footer"
+              className="underline hover:opacity-80"
+            >
               {WHATSAPP_DISPLAY}
             </WhatsAppLink>
           </p>
-          © {new Date().getFullYear()} Collas English, Jose Collas, English
-          Teacher. All rights reserved.
+          © {new Date().getFullYear()} {t.site.footer}
         </footer>
       </body>
     </html>

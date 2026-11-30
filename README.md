@@ -11,12 +11,17 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. Pages live in `app/`:
+Open http://localhost:3000 (Spanish) or http://localhost:3000/en/ (English).
 
-- `app/page.tsx`: home
-- `app/about_jose/page.tsx`: about
-- `app/contact/page.tsx`: contact (embedded Google Form)
-- `app/layout.tsx`: header, footer, site-wide metadata and analytics
+The site is bilingual, Spanish first: Spanish pages are at `/`, `/about_jose/`, `/contact/`; English pages are the same paths under `/en/`.
+
+- `app/_content/es.ts`, `app/_content/en.ts`: all page text, one file per language (same shape; edit text here)
+- `app/_components/`: shared page views (`HomeView`, `AboutView`, `ContactView`), header/footer (`SiteLayout`), nav with language switch, tracked WhatsApp/contact links
+- `app/(es)/`, `app/(en)/en/`: routes for each language; each group has its own root layout (`<html lang>`)
+- `app/_lib/i18n.ts`: locale paths, canonical and hreflang links
+- `app/global-not-found.tsx`: bilingual 404 page
+
+To add a page, add its text to both content files, a view in `app/_components/`, a `page.tsx` in both route groups, and both URLs to `public/sitemap.xml`.
 
 Static files (`robots.txt`, `sitemap.xml`, `CNAME`, Open Graph image) are in `public/`.
 

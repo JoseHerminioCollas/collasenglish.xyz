@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   output: "export",
   images: { unoptimized: true }, // disables server image optimization
   trailingSlash: true,
+  // Two root layouts (app/(es), app/(en)) need a global 404: app/global-not-found.tsx
+  experimental: { globalNotFound: true },
 };
 
 export default nextConfig;
