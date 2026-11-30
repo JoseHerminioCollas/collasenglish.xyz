@@ -25,6 +25,11 @@ const offers = [
   },
 ];
 
+const schedule = [
+  { days: "Monday – Friday", hours: "6:00 AM – 10:00 PM" },
+  { days: "Saturday", hours: "9:00 AM – 3:00 PM" },
+];
+
 const steps = [
   {
     title: "Get in touch",
@@ -49,7 +54,8 @@ export default function HomePage() {
         </h1>
         <p className="text-lg mb-10 max-w-2xl">
           One-on-one English for adults: business English and exam preparation,
-          with a native English teacher. Start with a free 15-minute assessment.
+          with a native, TEFL-certified English teacher. Start with a free
+          15-minute assessment.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <ContactCta location="home_hero" className={primaryButton}>
@@ -71,6 +77,34 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="flex flex-col items-center text-center">
+        <h2 className="text-3xl font-bold mb-6">Class times</h2>
+        <dl className="grid grid-cols-[auto_auto] gap-x-8 gap-y-2 text-lg text-left mb-4">
+          {schedule.map(({ days, hours }) => (
+            <div key={days} className="contents">
+              <dt className="font-semibold">{days}</dt>
+              <dd>{hours}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="max-w-2xl">
+          All times are Peru time (PET, UTC−5). Online students in other time
+          zones are welcome: message Jose to find a time that works for you.
+        </p>
+      </section>
+
+      <section className="flex flex-col items-center text-center">
+        <h2 className="text-3xl font-bold mb-4">TEFL-certified teacher</h2>
+        <p className="text-lg max-w-2xl">
+          Jose holds a diploma in Teaching English as a Foreign Language (TEFL)
+          from Máximo Nivel (September 2026), a 150-hour course with practical
+          teaching experience.{" "}
+          <Link href="/about_jose" className="underline hover:opacity-80">
+            More about Jose
+          </Link>
+        </p>
       </section>
 
       <section className="w-full">

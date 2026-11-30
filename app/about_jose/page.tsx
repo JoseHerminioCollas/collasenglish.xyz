@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { ContactCta } from "../TrackedLink";
 
 export const metadata: Metadata = {
   title: "About Jose Collas, TEFL-Certified English Teacher in Peru",
@@ -42,14 +42,15 @@ export default function AboutJosePage() {
 
       <p className="text-lg max-w-2xl text-center mb-8">
         Today, Jose teaches English in Peru, in person and online. He works with
-        adult learners one on one and in groups. As a native English speaker who also speaks Spanish, he
+        adult learners one on one. As a native English speaker who also speaks Spanish, he
         understands the challenges Spanish speakers face and tailors each class
-        to the student&apos;s goals, whether that is work, travel or everyday
-        conversation.
+        to the student&apos;s goals, whether that is English for work or
+        preparing for an English exam.
       </p>
 
       <p className="text-lg max-w-2xl text-center mb-8">
-        Jose is TEFL certified (Teaching English as a Foreign Language) through{" "}
+        Jose earned his TEFL diploma (Teaching English as a Foreign Language)
+        in September 2026 through{" "}
         <a
           href="https://maximonivel.com/tefl-tesol/peru/"
           target="_blank"
@@ -63,12 +64,12 @@ export default function AboutJosePage() {
         practical teaching experience.
       </p>
 
-      <Link
-        href="/contact"
+      <ContactCta
+        location="about_page"
         className="px-6 py-3 bg-foreground text-background rounded-lg shadow hover:opacity-90 transition"
       >
-        Get in Touch
-      </Link>
+        Book your free assessment
+      </ContactCta>
     </section>
   );
 }
