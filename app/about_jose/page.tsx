@@ -42,7 +42,8 @@ export default function AboutJosePage() {
 
       <p className="text-lg max-w-2xl text-center mb-8">
         Today, Jose teaches English in Peru, in person and online. He works with
-        adult learners one on one. As a native English speaker who also speaks Spanish, he
+        adults one on one, at every level from beginner to advanced, and
+        specializes in teaching Spanish speakers. As a native English speaker who also speaks Spanish, he
         understands the challenges Spanish speakers face and tailors each class
         to the student&apos;s goals, whether that is English for work or
         preparing for an English exam.

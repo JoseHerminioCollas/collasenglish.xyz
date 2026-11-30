@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ContactCta, WhatsAppLink } from "./TrackedLink";
+import { faqJsonLd, faqs } from "./faq";
 
 const primaryButton =
   "px-6 py-3 bg-foreground text-background rounded-lg shadow hover:opacity-90 transition text-center";
@@ -18,6 +19,14 @@ const offers = [
   {
     title: "Exam preparation",
     text: "Practice and strategy for English exams, focused on the skills the exam tests.",
+  },
+  {
+    title: "Specialist in Spanish speakers",
+    text: "Jose knows the mistakes Spanish speakers make and how to fix them, and can explain in Spanish when you get stuck. Learners from every language background are welcome.",
+  },
+  {
+    title: "All levels",
+    text: "From complete beginner to advanced. The free assessment finds your level, and classes start from there.",
   },
   {
     title: "In Cusco or online",
@@ -53,9 +62,9 @@ export default function HomePage() {
           English classes with Jose Collas, in Cusco or online
         </h1>
         <p className="text-lg mb-10 max-w-2xl">
-          One-on-one English for adults: business English and exam preparation,
-          with a native, TEFL-certified English teacher. Start with a free
-          15-minute assessment.
+          One-on-one English for adults at every level, with a native,
+          TEFL-certified teacher who specializes in Spanish speakers: business
+          English and exam preparation. Start with a free 15-minute assessment.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <ContactCta location="home_hero" className={primaryButton}>
@@ -120,6 +129,27 @@ export default function HomePage() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className="w-full max-w-2xl">
+        <h2 className="text-3xl font-bold mb-6 text-center">
+          Frequently asked questions
+        </h2>
+        <div className="flex flex-col gap-3">
+          {faqs.map(({ question, answer }) => (
+            <details
+              key={question}
+              className="border border-foreground/20 rounded-lg px-5 py-4"
+            >
+              <summary className="font-semibold cursor-pointer">{question}</summary>
+              <p className="mt-3">{answer}</p>
+            </details>
+          ))}
+        </div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
       </section>
 
       <section className="flex flex-col items-center text-center">

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://collasenglish.xyz"),
   title: "English Classes in Cusco or Online with Jose Collas",
   description:
-    "One-on-one English classes for adults with Jose Collas, native English teacher: business English and exam preparation, in the Cusco region or online. Free 15-minute assessment.",
+    "One-on-one English classes for adults, all levels, with Jose Collas, a native English teacher who specializes in Spanish speakers: business English and exam preparation, in the Cusco region or online. Free 15-minute assessment.",
   applicationName: "Collas English",
   keywords: [
     "learn English online",
@@ -37,6 +37,7 @@ export const metadata: Metadata = {
     "business English",
     "English exam preparation",
     "one-on-one English classes",
+    "English for Spanish speakers",
     "in-person English classes",
     "English teacher",
     "Jose Collas",
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Collas English - Learn English with Jose Collas",
     description:
-      "One-on-one English classes for adults in Cusco or online: business English and exam preparation. Free 15-minute assessment.",
+      "One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment.",
     url: "https://collasenglish.xyz",
     siteName: "Collas English",
     images: ["/opengraph-image.jpg"],
