@@ -1,30 +1,109 @@
 import Link from "next/link";
+import { ContactCta, WhatsAppLink } from "./TrackedLink";
+
+const primaryButton =
+  "px-6 py-3 bg-foreground text-background rounded-lg shadow hover:opacity-90 transition text-center";
+const secondaryButton =
+  "px-6 py-3 border border-foreground text-foreground rounded-lg hover:bg-foreground hover:text-background transition text-center";
+
+const offers = [
+  {
+    title: "One-on-one classes",
+    text: "Every class is just you and Jose, planned around your goals, your level and your schedule.",
+  },
+  {
+    title: "Business English",
+    text: "Meetings, emails, presentations and phone calls: the English you need at work.",
+  },
+  {
+    title: "Exam preparation",
+    text: "Practice and strategy for English exams, focused on the skills the exam tests.",
+  },
+  {
+    title: "In Cusco or online",
+    text: "Meet in person in the Cusco region, or take your classes online from anywhere.",
+  },
+];
+
+const steps = [
+  {
+    title: "Get in touch",
+    text: "Send a message on WhatsApp or through the contact form.",
+  },
+  {
+    title: "Free 15-minute assessment",
+    text: "A short conversation to find your level and talk about your goals.",
+  },
+  {
+    title: "Your plan",
+    text: "Jose suggests a class plan and schedule that fits you.",
+  },
+];
 
 export default function HomePage() {
   return (
-    <section className="flex flex-col items-center justify-center bg-background text-foreground font-sans px-6">
-      <h1 className="text-5xl font-bold mb-6 text-center">
-        Learn English in Peru or online with Jose Collas, native English teacher.
-      </h1>
+    <div className="w-full max-w-4xl flex flex-col items-center gap-16 px-2 sm:px-6 py-8">
+      <section className="flex flex-col items-center text-center">
+        <h1 className="text-4xl sm:text-5xl font-bold mb-6">
+          English classes with Jose Collas, in Cusco or online
+        </h1>
+        <p className="text-lg mb-10 max-w-2xl">
+          One-on-one English for adults: business English and exam preparation,
+          with a native English teacher. Start with a free 15-minute assessment.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4">
+          <ContactCta location="home_hero" className={primaryButton}>
+            Book your free assessment
+          </ContactCta>
+          <WhatsAppLink location="home_hero" className={secondaryButton}>
+            Message Jose on WhatsApp
+          </WhatsAppLink>
+        </div>
+      </section>
 
-      <p className="text-lg mb-10 max-w-2xl text-center">
-        Master English from anywhere in the world.
-      </p>
+      <section className="w-full">
+        <h2 className="text-3xl font-bold mb-6 text-center">What Jose offers</h2>
+        <ul className="grid gap-6 sm:grid-cols-2">
+          {offers.map(({ title, text }) => (
+            <li key={title} className="border border-foreground/20 rounded-lg p-6">
+              <h3 className="text-xl font-semibold mb-2">{title}</h3>
+              <p>{text}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
 
-      <div className="flex gap-4">
-        <Link
-          href="/about_jose"
-          className="px-6 py-3 bg-foreground text-background rounded-lg shadow hover:opacity-90 transition"
-        >
-          About Jose
-        </Link>
-        <Link
-          href="/contact"
-          className="px-6 py-3 border border-foreground text-foreground rounded-lg hover:bg-foreground hover:text-background transition"
-        >
-          Contact Us
-        </Link>
-      </div>
-    </section>
-  )
+      <section className="w-full">
+        <h2 className="text-3xl font-bold mb-6 text-center">How to start</h2>
+        <ol className="grid gap-6 sm:grid-cols-3">
+          {steps.map(({ title, text }, i) => (
+            <li key={title} className="flex flex-col items-center text-center">
+              <span className="w-10 h-10 mb-3 rounded-full bg-foreground text-background font-bold flex items-center justify-center">
+                {i + 1}
+              </span>
+              <h3 className="text-xl font-semibold mb-2">{title}</h3>
+              <p>{text}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="flex flex-col items-center text-center">
+        <h2 className="text-3xl font-bold mb-4">Prices</h2>
+        <p className="text-lg max-w-2xl mb-8">
+          Prices depend on how often you take classes and whether they are in
+          person or online. Ask Jose after your free assessment, or send a
+          message any time.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4">
+          <ContactCta location="home_prices" className={primaryButton}>
+            Contact Jose
+          </ContactCta>
+          <Link href="/about_jose" className={secondaryButton}>
+            About Jose
+          </Link>
+        </div>
+      </section>
+    </div>
+  );
 }
