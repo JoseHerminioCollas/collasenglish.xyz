@@ -1,6 +1,8 @@
+import Link from "next/link";
+
 export default function HomePage() {
   return (
-    <section className="flex flex-col items-center justify-center min-h-screen bg-background text-foreground font-sans px-6">
+    <section className="flex flex-col items-center justify-center bg-background text-foreground font-sans px-6">
       <h1 className="text-5xl font-bold mb-6 text-center">
         Learn English in Peru or online with Jose Collas, native English teacher.
       </h1>
@@ -10,18 +12,18 @@ export default function HomePage() {
       </p>
 
       <div className="flex gap-4">
-        <a
+        <Link
           href="/about_jose"
           className="px-6 py-3 bg-foreground text-background rounded-lg shadow hover:opacity-90 transition"
         >
           About Jose
-        </a>
-        <a
+        </Link>
+        <Link
           href="/contact"
           className="px-6 py-3 border border-foreground text-foreground rounded-lg hover:bg-foreground hover:text-background transition"
         >
           Contact Us
-        </a>
+        </Link>
       </div>
     </section>
   )

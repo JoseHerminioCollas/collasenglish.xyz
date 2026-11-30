@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Link from "next/link";
+import NavLinks from "./NavLinks";
 import Script from "next/script";
 
 const geistSans = Geist({
@@ -24,6 +24,7 @@ const organizationJsonLd = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://collasenglish.xyz"),
   title: "Learn English in Peru or Online with Jose Collas",
   description:
     "Collas English: learn English in Peru or online with Jose Collas",
@@ -75,24 +76,13 @@ export default function RootLayout({
         </Script>
       </head>
       <body className="min-h-screen flex flex-col bg-background text-foreground font-sans">
-        <header className="w-full px-6 py-4 bg-foreground text-background shadow flex items-center justify-between">
-          <h1 className="text-2xl font-bold">
+        <header className="w-full px-6 py-4 bg-foreground text-background shadow flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+          <div className="text-2xl font-bold">
             Collas English
             <br />
             <small className="text-lg">Learn English with Jose Collas</small>
-          </h1>
-          <nav className="flex gap-6 text-sm font-medium">
-            <Link href="/" className="hover:underline">
-              Home
-            </Link>
-            <Link href="/about_jose" className="hover:underline">
-              About Jose
-            </Link>
-            {/* <Link href="/lessons" className="hover:underline">Lessons</Link> */}
-            <Link href="/contact" className="hover:underline">
-              Contact
-            </Link>
-          </nav>
+          </div>
+          <NavLinks />
         </header>
 
         {/* Main content */}

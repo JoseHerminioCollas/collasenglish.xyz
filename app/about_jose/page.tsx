@@ -1,6 +1,16 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "About Jose Collas, TEFL-Certified English Teacher in Peru",
+  description:
+    "Jose Collas is a TEFL-certified native English teacher, born in Lima and raised in Cleveland, teaching adults in Peru and online.",
+  alternates: { canonical: "/about_jose/" },
+};
+
 export default function AboutJosePage() {
   return (
-    <section className="flex flex-col items-center justify-center min-h-screen bg-background text-foreground font-sans px-6">
+    <section className="flex flex-col items-center justify-center bg-background text-foreground font-sans px-6">
       <h1 className="text-4xl font-bold mb-6">About Jose</h1>
       <p className="text-lg max-w-2xl text-center mb-8">
         Jose teaches English online and in Peru.
@@ -53,12 +63,12 @@ export default function AboutJosePage() {
         practical teaching experience.
       </p>
 
-      <a
+      <Link
         href="/contact"
         className="px-6 py-3 bg-foreground text-background rounded-lg shadow hover:opacity-90 transition"
       >
         Get in Touch
-      </a>
+      </Link>
     </section>
   );
 }
