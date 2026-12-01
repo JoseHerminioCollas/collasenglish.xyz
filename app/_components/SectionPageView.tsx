@@ -12,6 +12,13 @@ import {
 /** Strip the bracketed English name from a Spanish term: "Sustantivo (noun)" -> "Sustantivo". */
 export const shortName = (term: string) => term.replace(/\s*\(.*?\)/, "");
 
+/** Example sentence with its key words, marked **like this** in the file, in bold. */
+function highlight(sentence: string) {
+  return sentence.split(/\*\*(.+?)\*\*/).map((part, i) =>
+    i % 2 === 1 ? <strong key={i}>{part}</strong> : part,
+  );
+}
+
 /** Page for one grammar term (opened from "Learn more" in the guide) or one tutorial. */
 export default function SectionPageView({ page }: { page: TermPage | Tutorial }) {
   const { section, locale } = page;
@@ -88,7 +95,7 @@ export default function SectionPageView({ page }: { page: TermPage | Tutorial })
           <ul className="pl-6 flex flex-col gap-4 text-lg">
             {page.examples.map(({ sentence, translation }) => (
               <li key={sentence}>
-                <span className="block">{sentence}</span>
+                <span className="block">{highlight(sentence)}</span>
                 {translation && <span className="block opacity-70">{translation}</span>}
               </li>
             ))}

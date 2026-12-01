@@ -25,7 +25,8 @@ import {
  *   definition and example come from the guide; the file adds the in-depth
  *   explanation. Front matter: description, examples (a list of
  *   { sentence, translation }; translation is optional, used on Spanish
- *   pages), updated (YYYY-MM-DD).
+ *   pages; mark the key words of a sentence **like this** to show them in
+ *   bold), updated (YYYY-MM-DD).
  *   The Spanish and English pages of a term are matched by its place in the
  *   guide, so the two outlines must stay in the same order.
  *
@@ -149,6 +150,12 @@ export function getTermPages(section: Section, locale: Locale): TermPage[] {
         const examples = required("examples");
         if (!Array.isArray(examples) || examples.some((e) => !e?.sentence)) {
           throw new Error(`${where}: "examples" must be a list of { sentence, translation }`);
+        }
+        for (const e of examples) {
+          // Key words are marked **like this**; an unmatched ** would show as text.
+          if ((String(e.sentence).match(/\*\*/g) ?? []).length % 2) {
+            throw new Error(`${where}: unmatched ** in the example "${e.sentence}"`);
+          }
         }
         return {
           ...common,

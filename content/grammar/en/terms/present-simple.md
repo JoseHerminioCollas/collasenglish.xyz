@@ -1,14 +1,14 @@
 ---
 description: "How to form and use the present simple in English: habits, facts and timetables, the -s for he, she and it, and questions and negatives with do and does."
 examples:
-  - sentence: "I work in a hotel in Cusco."
-  - sentence: "She teaches English on Saturdays."
-  - sentence: "We usually have lunch at one."
-  - sentence: "The train leaves at 7:30."
-  - sentence: "He doesn't eat meat."
-  - sentence: "They don't live here anymore."
-  - sentence: "Do you speak Quechua?"
-  - sentence: "What time does the store open?"
+  - sentence: "I **work** in a hotel in Cusco."
+  - sentence: "She **teaches** English on Saturdays."
+  - sentence: "We usually **have** lunch at one."
+  - sentence: "The train **leaves** at 7:30."
+  - sentence: "He **doesn't eat** meat."
+  - sentence: "They **don't live** here anymore."
+  - sentence: "**Do** you **speak** Quechua?"
+  - sentence: "What time **does** the store **open**?"
 updated: 2026-12-01
 ---
 

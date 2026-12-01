@@ -1,14 +1,14 @@
 ---
 description: "How to form and use the present continuous in English: actions happening now, temporary situations, changes and fixed plans, with am, is, are and the -ing form."
 examples:
-  - sentence: "I'm cooking dinner right now."
-  - sentence: "She's talking on the phone."
-  - sentence: "We're learning English this year."
-  - sentence: "It's raining again."
-  - sentence: "They aren't working today."
-  - sentence: "I'm not sleeping well these days."
-  - sentence: "Are you listening to me?"
-  - sentence: "What are you doing tonight?"
+  - sentence: "**I'm cooking** dinner right now."
+  - sentence: "**She's talking** on the phone."
+  - sentence: "**We're learning** English this year."
+  - sentence: "**It's raining** again."
+  - sentence: "They **aren't working** today."
+  - sentence: "**I'm not sleeping** well these days."
+  - sentence: "**Are** you **listening** to me?"
+  - sentence: "What **are** you **doing** tonight?"
 updated: 2026-12-01
 ---
 
