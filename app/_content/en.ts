@@ -157,10 +157,10 @@ const en = {
   grammar: {
     metaTitle: "English Grammar Guide for Spanish Speakers | Collas English",
     metaDescription:
-      "A free English grammar reference for Spanish speakers by Jose Collas: word classes, tenses, moods and modality, and sentences, with short definitions and examples.",
+      "A free English grammar reference for Spanish speakers by Jose Collas: word classes, comparison, tenses, moods, phrases, clauses, sentences, and how English differs from Spanish, with short definitions and examples.",
     h1: "English grammar guide",
     intro:
-      "The building blocks of English grammar, with a short definition and an example for each. Use it to look up a term from class, or to see how English grammar fits together.",
+      "Grammar is the set of rules for combining words into phrases and sentences that carry meaning. Below are the building blocks of English grammar, each with a short definition and an example.",
     outline: [
       {
         title: "Word classes",
@@ -168,6 +168,16 @@ const en = {
         items: [
           { term: "Noun", definition: "A word for a person, place, thing or idea.", example: "teacher, Cusco, book, happiness" },
           { term: "Pronoun", definition: "A word that takes the place of a noun. English sentences always need a subject, so the pronoun can't be dropped as it often is in Spanish.", example: "I, you, she, it, them, mine, myself" },
+          {
+            term: "Grammatical person",
+            definition: "Who a pronoun or verb refers to: the speaker (first person), the listener (second person), or anyone or anything else (third person). In the present simple, only the third person singular changes: it adds -s. English has one \"you\" for tú, usted, ustedes and vosotros.",
+            example: "I work, you work, she works, they work",
+            groups: [
+              { label: "First person (the speaker)", words: "singular: I, me, my, mine · plural: we, us, our, ours" },
+              { label: "Second person (the listener)", words: "singular and plural: you, your, yours" },
+              { label: "Third person (anyone or anything else)", words: "singular: he, she, it, him, her, his, its · plural: they, them, their, theirs" },
+            ],
+          },
           { term: "Article", definition: "A, an or the, before a noun. It shows whether you mean something specific or not.", example: "a book, an apple, the teacher" },
           { term: "Determiner", definition: "A word before a noun that says which one or how much.", example: "this, my, some, every, many" },
           { term: "Adjective", definition: "A word that describes a noun. It usually goes before the noun and never changes for plural.", example: "a big house, two interesting books" },
@@ -188,6 +198,27 @@ const en = {
           },
           { term: "Conjunction", definition: "A word that joins words or parts of a sentence.", example: "and, but, or, because, although" },
           { term: "Interjection", definition: "A short word that expresses a feeling or reaction.", example: "oh, wow, ouch" },
+        ],
+      },
+      {
+        title: "Comparison",
+        intro: "Adjectives and adverbs change form to compare two or more things.",
+        items: [
+          {
+            term: "Comparative",
+            definition: "Compares two things, usually with \"than\". Use -er or more, never both (not \"more taller\"), and \"than\", not \"that\".",
+            example: "Lima is bigger than Cusco. This book is more interesting than that one.",
+            groups: [
+              { label: "One syllable: add -er", words: "tall → taller, cheap → cheaper, big → bigger (double the last consonant after a short vowel)" },
+              { label: "Two syllables ending in -y: change y to -ier", words: "happy → happier, easy → easier, busy → busier" },
+              { label: "Two or more syllables: more + adjective", words: "modern → more modern, expensive → more expensive" },
+            ],
+          },
+          { term: "Superlative", definition: "Says that one thing is the most of a whole group. Use the + -est or the most.", example: "Lima is the biggest city in Peru. This is the most difficult exercise." },
+          { term: "Irregular comparisons", definition: "A few common words have their own forms.", example: "good → better → the best, bad → worse → the worst, far → farther/further → the farthest/furthest, many/much → more → the most, little → less → the least" },
+          { term: "Comparing equal things", definition: "As + adjective or adverb + as shows that two things are the same; not as … as shows that they are not.", example: "She is as tall as her brother. The bus isn't as fast as the train." },
+          { term: "Less and least", definition: "The opposite of more and the most. They work with any adjective, short or long.", example: "This phone is less expensive than that one. It's the least expensive in the shop." },
+          { term: "Comparing with adverbs", definition: "Adverbs ending in -ly use more and most; short adverbs like fast, hard and early add -er and -est.", example: "Please speak more slowly. She works harder than anyone." },
         ],
       },
       {
@@ -221,17 +252,56 @@ const en = {
         ],
       },
       {
+        title: "Phrases",
+        intro: "A phrase is a group of words that works as one unit in a sentence, but has no subject and verb of its own.",
+        items: [
+          { term: "Noun phrase", definition: "A noun with the words around it: articles, determiners, adjectives and more. It can be a subject or an object.", example: "the new English teacher from Lima" },
+          { term: "Verb phrase", definition: "The main verb with its auxiliaries and modals.", example: "She has been studying. You should call him." },
+          { term: "Adjective phrase", definition: "An adjective with the words that describe or complete it.", example: "very tired, interested in music, good at English" },
+          { term: "Adverb phrase", definition: "An adverb with the words that describe it.", example: "very quickly, quite often, as soon as possible" },
+          { term: "Prepositional phrase", definition: "A preposition followed by a noun phrase. It tells you where, when, how or which one.", example: "in the morning, on the table, the girl with the red bag" },
+          { term: "Phrasal verb", definition: "A verb plus a small word (up, out, on, off…) that together have a new meaning, often hard to guess. Very common in everyday English.", example: "give up (rendirse), look after (cuidar), turn on (encender), find out (averiguar)" },
+        ],
+      },
+      {
+        title: "Clauses",
+        intro: "A clause is a group of words with a subject and a verb. A sentence has one or more clauses.",
+        items: [
+          { term: "Clause", definition: "A group of words with a subject and a verb. A main clause can stand alone; a subordinate clause can't.", example: "I stayed home (main) because it was raining (subordinate)." },
+          { term: "Main clause", definition: "A clause that makes sense on its own. A simple sentence is one main clause; two main clauses can be joined with and, but or or.", example: "I like coffee, but my sister prefers tea." },
+          { term: "Subordinate clause", definition: "A clause that depends on a main clause. It starts with a word like because, when, if, although, before or after.", example: "When I finish work, I'll call you." },
+          { term: "Relative clause", definition: "A clause that gives information about a noun, starting with who, which, that or where. Without commas, it says which one you mean; with commas, it adds extra information.", example: "The teacher who helped me is from Lima. My sister, who lives in Lima, is a doctor." },
+          { term: "Noun clause", definition: "A clause that works like a noun, as a subject or an object. It often starts with that, what, where or whether.", example: "I think (that) she's right. I don't know what he wants." },
+        ],
+      },
+      {
         title: "Sentences",
-        intro: "How words combine into clauses and sentences.",
+        intro: "How the main parts of a sentence fit together.",
         items: [
           { term: "Subject", definition: "The person or thing that does the action of the verb. English always needs a subject, even when Spanish leaves it out.", example: "Ana reads. It is raining." },
           { term: "Direct object", definition: "The person or thing that receives the action of the verb. It answers \"what?\" or \"who?\" after the verb.", example: "Ana reads books. I called my mother." },
           { term: "Indirect object", definition: "The person who receives the direct object, or who the action is for. It goes before the direct object, or after it with \"to\" or \"for\". Some verbs, like explain, say and describe, always need \"to\".", example: "She gave me the book. / She gave the book to me. Explain it to me (not \"explain me\")." },
           { term: "Word order", definition: "English sentences usually follow subject, verb, object, and the order rarely changes.", example: "She speaks English very well." },
-          { term: "Clause", definition: "A group of words with a subject and a verb. A main clause can stand alone; a subordinate clause can't.", example: "I stayed home (main) because it was raining (subordinate)." },
-          { term: "Relative clause", definition: "A clause that gives information about a noun, starting with who, which, that or where.", example: "The teacher who helped me is from Lima." },
           { term: "Active and passive voice", definition: "Active: the subject does the action. Passive: the subject receives it.", example: "Jose corrected the test. / The test was corrected." },
           { term: "Direct and reported speech", definition: "Direct speech quotes someone's words; reported speech tells what they said.", example: "\"I'm tired,\" she said. / She said she was tired." },
+        ],
+      },
+      {
+        title: "English compared with Spanish",
+        intro: "Where English grammar works differently from Spanish, and the mistakes that usually come from it.",
+        items: [
+          { term: "A subject is always needed", definition: "Spanish verbs show who is acting, so the subject is often left out. English verbs don't, so every sentence needs a subject, even \"it\" or \"there\" for weather, time and existence.", example: "It is raining. (Llueve.) It's late. (Es tarde.) There are two books. (Hay dos libros.)" },
+          { term: "Nouns have no gender", definition: "English nouns have no gender, so there is one article for all of them, and things are \"it\", never he or she.", example: "the table, the book. Where's my phone? It's on the table." },
+          { term: "Adjectives: position and agreement", definition: "Adjectives go before the noun and never change for plural or gender.", example: "red cars (not \"cars reds\"), two big houses" },
+          { term: "His, her and their", definition: "Spanish \"su\" depends on the thing owned; English his, her and their depend on the owner.", example: "Juan and his sister. Ana and her brother. The students and their teacher." },
+          { term: "Questions and negatives with do", definition: "In the present simple and past simple, questions and negatives need do, does or did. Spanish only changes the intonation or adds \"no\".", example: "Do you like coffee? (not \"You like coffee?\") I don't like it. (not \"I no like it.\")" },
+          { term: "Be, not have", definition: "Some expressions that use tener in Spanish use be in English: age, hunger, thirst, cold, heat, being right and being afraid.", example: "I am 25 (not \"I have 25 years\"). I'm hungry. You're right. Are you cold?" },
+          { term: "One negative only", definition: "Standard English uses only one negative in a clause; Spanish can use several.", example: "I don't have anything. / I have nothing. (not \"I don't have nothing\")" },
+          { term: "-ing instead of the infinitive", definition: "After a preposition, and when a verb is the subject, English uses the -ing form where Spanish uses the infinitive.", example: "before going (antes de ir). Swimming is good exercise. (Nadar es buen ejercicio.)" },
+          { term: "Present perfect for unfinished time", definition: "For something that started in the past and continues now, English uses the present perfect with for or since, not the present.", example: "I have lived here for two years. (Vivo aquí desde hace dos años.) Not \"I live here since 2024.\"" },
+          { term: "Uncountable nouns", definition: "Some nouns that are countable in Spanish are uncountable in English: they have no plural and don't take a or an.", example: "information, advice, furniture, news, homework: some advice (not \"an advice\" or \"advices\")" },
+          { term: "One Spanish verb, two English verbs", definition: "Some common Spanish verbs need different English verbs, depending on the meaning.", example: "hacer → make (a cake) / do (homework); decir → say (something) / tell (someone); llevar → take / bring / wear" },
+          { term: "People is plural", definition: "People is plural in English, even without -s.", example: "People are friendly here. (not \"people is\")" },
         ],
       },
     ],

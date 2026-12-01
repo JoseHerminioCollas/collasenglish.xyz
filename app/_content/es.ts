@@ -162,10 +162,10 @@ const es: Dictionary = {
   grammar: {
     metaTitle: "Guía de gramática inglesa para hispanohablantes | Collas English",
     metaDescription:
-      "Guía gratuita de gramática inglesa para hispanohablantes, por José Collas: clases de palabras, tiempos verbales, modos y modalidad, y oraciones, con definiciones cortas y ejemplos.",
+      "Guía gratuita de gramática inglesa para hispanohablantes, por José Collas: clases de palabras, comparación, tiempos verbales, modos, sintagmas, cláusulas, oraciones y en qué se diferencia el inglés del español, con definiciones cortas y ejemplos.",
     h1: "Guía de gramática inglesa",
     intro:
-      "Las piezas básicas de la gramática inglesa, cada una con una definición corta y un ejemplo. Úsala para consultar un término de clase o para ver cómo encaja la gramática del inglés.",
+      "La gramática es el conjunto de reglas para combinar palabras en frases y oraciones con significado. A continuación, las piezas básicas de la gramática inglesa, cada una con una definición corta y un ejemplo.",
     outline: [
       {
         title: "Clases de palabras",
@@ -173,6 +173,16 @@ const es: Dictionary = {
         items: [
           { term: "Sustantivo (noun)", definition: "Palabra que nombra una persona, un lugar, una cosa o una idea.", example: "teacher, Cusco, book, happiness" },
           { term: "Pronombre (pronoun)", definition: "Palabra que reemplaza a un sustantivo. En inglés la oración siempre necesita sujeto, así que el pronombre no se puede omitir como en español.", example: "I, you, she, it, them, mine, myself" },
+          {
+            term: "Persona gramatical (grammatical person)",
+            definition: "A quién se refiere un pronombre o un verbo: quien habla (primera persona), quien escucha (segunda persona), o cualquier otra persona o cosa (tercera persona). En el present simple, solo cambia la tercera persona del singular: lleva -s. En inglés hay un solo \"you\" para tú, usted, ustedes y vosotros.",
+            example: "I work, you work, she works, they work",
+            groups: [
+              { label: "Primera persona (quien habla)", words: "singular: I, me, my, mine · plural: we, us, our, ours" },
+              { label: "Segunda persona (quien escucha)", words: "singular y plural: you, your, yours" },
+              { label: "Tercera persona (cualquier otra persona o cosa)", words: "singular: he, she, it, him, her, his, its · plural: they, them, their, theirs" },
+            ],
+          },
           { term: "Artículo (article)", definition: "A, an o the, delante de un sustantivo. Indica si hablas de algo específico o no.", example: "a book, an apple, the teacher" },
           { term: "Determinante (determiner)", definition: "Palabra delante de un sustantivo que indica cuál o cuánto.", example: "this, my, some, every, many" },
           { term: "Adjetivo (adjective)", definition: "Palabra que describe a un sustantivo. Normalmente va antes del sustantivo y nunca cambia en plural.", example: "a big house, two interesting books" },
@@ -193,6 +203,27 @@ const es: Dictionary = {
           },
           { term: "Conjunción (conjunction)", definition: "Palabra que une palabras o partes de una oración.", example: "and, but, or, because, although" },
           { term: "Interjección (interjection)", definition: "Palabra corta que expresa un sentimiento o una reacción.", example: "oh, wow, ouch" },
+        ],
+      },
+      {
+        title: "Comparación",
+        intro: "Los adjetivos y los adverbios cambian de forma para comparar dos o más cosas.",
+        items: [
+          {
+            term: "Comparativo (comparative)",
+            definition: "Compara dos cosas, normalmente con «than». Usa -er o more, nunca los dos (no «more taller»), y «than», no «that».",
+            example: "Lima is bigger than Cusco. This book is more interesting than that one.",
+            groups: [
+              { label: "Una sílaba: añade -er", words: "tall → taller, cheap → cheaper, big → bigger (se duplica la última consonante después de una vocal corta)" },
+              { label: "Dos sílabas terminadas en -y: cambia la y por -ier", words: "happy → happier, easy → easier, busy → busier" },
+              { label: "Dos o más sílabas: more + adjetivo", words: "modern → more modern, expensive → more expensive" },
+            ],
+          },
+          { term: "Superlativo (superlative)", definition: "Dice que algo es lo más de todo un grupo. Usa the + -est o the most.", example: "Lima is the biggest city in Peru. This is the most difficult exercise." },
+          { term: "Comparaciones irregulares (irregular comparisons)", definition: "Algunas palabras comunes tienen formas propias.", example: "good → better → the best, bad → worse → the worst, far → farther/further → the farthest/furthest, many/much → more → the most, little → less → the least" },
+          { term: "Igualdad (comparing equal things)", definition: "As + adjetivo o adverbio + as indica que dos cosas son iguales (tan … como); not as … as indica que no lo son.", example: "She is as tall as her brother. The bus isn't as fast as the train." },
+          { term: "Less y least (less and least)", definition: "Lo contrario de more y the most (menos, el menos). Funcionan con cualquier adjetivo, corto o largo.", example: "This phone is less expensive than that one. It's the least expensive in the shop." },
+          { term: "Comparar con adverbios (comparing with adverbs)", definition: "Los adverbios terminados en -ly usan more y most; los adverbios cortos como fast, hard y early añaden -er y -est.", example: "Please speak more slowly. She works harder than anyone." },
         ],
       },
       {
@@ -226,17 +257,56 @@ const es: Dictionary = {
         ],
       },
       {
+        title: "Sintagmas",
+        intro: "Un sintagma (phrase) es un grupo de palabras que funciona como una unidad en la oración, pero sin sujeto y verbo propios.",
+        items: [
+          { term: "Sintagma nominal (noun phrase)", definition: "Un sustantivo con las palabras que lo acompañan: artículos, determinantes, adjetivos y más. Puede ser sujeto u objeto.", example: "the new English teacher from Lima" },
+          { term: "Sintagma verbal (verb phrase)", definition: "El verbo principal con sus auxiliares y modales.", example: "She has been studying. You should call him." },
+          { term: "Sintagma adjetival (adjective phrase)", definition: "Un adjetivo con las palabras que lo describen o lo completan.", example: "very tired, interested in music, good at English" },
+          { term: "Sintagma adverbial (adverb phrase)", definition: "Un adverbio con las palabras que lo describen.", example: "very quickly, quite often, as soon as possible" },
+          { term: "Sintagma preposicional (prepositional phrase)", definition: "Una preposición seguida de un sintagma nominal. Dice dónde, cuándo, cómo o cuál.", example: "in the morning, on the table, the girl with the red bag" },
+          { term: "Phrasal verb", definition: "Un verbo más una palabra corta (up, out, on, off…) que juntos tienen un significado nuevo, a menudo difícil de adivinar. Son muy comunes en el inglés de todos los días.", example: "give up (rendirse), look after (cuidar), turn on (encender), find out (averiguar)" },
+        ],
+      },
+      {
+        title: "Cláusulas",
+        intro: "Una cláusula es un grupo de palabras con sujeto y verbo. Una oración tiene una o más cláusulas.",
+        items: [
+          { term: "Cláusula (clause)", definition: "Grupo de palabras con sujeto y verbo. Una cláusula principal tiene sentido sola; una subordinada no.", example: "I stayed home (principal) because it was raining (subordinada)." },
+          { term: "Cláusula principal (main clause)", definition: "Cláusula que tiene sentido sola. Una oración simple es una cláusula principal; dos principales se pueden unir con and, but u or.", example: "I like coffee, but my sister prefers tea." },
+          { term: "Cláusula subordinada (subordinate clause)", definition: "Cláusula que depende de una principal. Empieza con palabras como because, when, if, although, before o after.", example: "When I finish work, I'll call you." },
+          { term: "Oración de relativo (relative clause)", definition: "Cláusula que da información sobre un sustantivo; empieza con who, which, that o where. Sin comas, dice de cuál se habla; con comas, añade información extra.", example: "The teacher who helped me is from Lima. My sister, who lives in Lima, is a doctor." },
+          { term: "Cláusula sustantiva (noun clause)", definition: "Cláusula que funciona como un sustantivo, de sujeto o de objeto. Suele empezar con that, what, where o whether.", example: "I think (that) she's right. I don't know what he wants." },
+        ],
+      },
+      {
         title: "Oraciones",
-        intro: "Cómo se combinan las palabras en cláusulas y oraciones.",
+        intro: "Cómo encajan las partes principales de una oración.",
         items: [
           { term: "Sujeto (subject)", definition: "La persona o cosa que realiza la acción del verbo. En inglés siempre se necesita sujeto, aunque en español se omita.", example: "Ana reads. It is raining. (Llueve.)" },
           { term: "Complemento directo (direct object)", definition: "La persona o cosa que recibe la acción del verbo. Responde a «¿qué?» o «¿a quién?» después del verbo.", example: "Ana reads books. I called my mother." },
           { term: "Complemento indirecto (indirect object)", definition: "La persona que recibe el complemento directo, o para quien es la acción. Va antes del complemento directo, o después con «to» o «for». Algunos verbos, como explain, say y describe, siempre necesitan «to».", example: "She gave me the book. / She gave the book to me. Explain it to me (no «explain me»)." },
           { term: "Orden de las palabras (word order)", definition: "Las oraciones en inglés suelen seguir el orden sujeto, verbo, objeto, y ese orden casi nunca cambia.", example: "She speaks English very well." },
-          { term: "Cláusula (clause)", definition: "Grupo de palabras con sujeto y verbo. Una cláusula principal tiene sentido sola; una subordinada no.", example: "I stayed home (principal) because it was raining (subordinada)." },
-          { term: "Oración de relativo (relative clause)", definition: "Cláusula que da información sobre un sustantivo; empieza con who, which, that o where.", example: "The teacher who helped me is from Lima." },
           { term: "Voz activa y pasiva (active and passive voice)", definition: "Activa: el sujeto hace la acción. Pasiva: el sujeto la recibe.", example: "Jose corrected the test. / The test was corrected." },
           { term: "Estilo directo e indirecto (direct and reported speech)", definition: "El estilo directo cita las palabras exactas; el indirecto cuenta lo que alguien dijo.", example: "\"I'm tired,\" she said. / She said she was tired." },
+        ],
+      },
+      {
+        title: "El inglés comparado con el español",
+        intro: "Dónde la gramática del inglés funciona distinto que la del español, y los errores que suelen venir de ahí.",
+        items: [
+          { term: "Siempre hay sujeto", definition: "En español el verbo muestra quién hace la acción, así que el sujeto se suele omitir. En inglés no, así que toda oración necesita sujeto, incluso «it» o «there» para el clima, la hora y la existencia.", example: "It is raining. (Llueve.) It's late. (Es tarde.) There are two books. (Hay dos libros.)" },
+          { term: "Los sustantivos no tienen género", definition: "En inglés los sustantivos no tienen género: hay un solo artículo para todos, y las cosas son «it», nunca he ni she.", example: "the table, the book. Where's my phone? It's on the table." },
+          { term: "Adjetivos: posición y concordancia", definition: "Los adjetivos van antes del sustantivo y nunca cambian por plural ni por género.", example: "red cars (no «cars reds»), two big houses" },
+          { term: "His, her y their", definition: "En español «su» depende de la cosa poseída; en inglés his, her y their dependen del dueño.", example: "Juan and his sister. Ana and her brother. The students and their teacher." },
+          { term: "Preguntas y negaciones con do", definition: "En el present simple y el past simple, las preguntas y las negaciones necesitan do, does o did. El español solo cambia la entonación o añade «no».", example: "Do you like coffee? (no «You like coffee?») I don't like it. (no «I no like it.»)" },
+          { term: "Be, no have", definition: "Algunas expresiones que llevan «tener» en español usan be en inglés: la edad, el hambre, la sed, el frío, el calor, tener razón y tener miedo.", example: "I am 25 (no «I have 25 years»). I'm hungry. You're right. Are you cold?" },
+          { term: "Una sola negación", definition: "El inglés estándar usa una sola negación por cláusula; el español puede usar varias.", example: "I don't have anything. / I have nothing. (no «I don't have nothing»)" },
+          { term: "-ing en vez del infinitivo", definition: "Después de una preposición, y cuando un verbo es el sujeto, el inglés usa la forma -ing donde el español usa el infinitivo.", example: "before going (antes de ir). Swimming is good exercise. (Nadar es buen ejercicio.)" },
+          { term: "Present perfect para algo que continúa", definition: "Para algo que empezó en el pasado y sigue ahora, el inglés usa el present perfect con for o since, no el presente.", example: "I have lived here for two years. (Vivo aquí desde hace dos años.) No «I live here since 2024.»" },
+          { term: "Sustantivos incontables", definition: "Algunos sustantivos que son contables en español son incontables en inglés: no tienen plural ni llevan a o an.", example: "information, advice, furniture, news, homework: some advice (no «an advice» ni «advices»)" },
+          { term: "Un verbo en español, dos en inglés", definition: "Algunos verbos comunes del español se traducen con verbos distintos según el significado.", example: "hacer → make (a cake) / do (homework); decir → say (something) / tell (someone); llevar → take / bring / wear" },
+          { term: "People es plural", definition: "People es plural en inglés, aunque no termine en -s.", example: "People are friendly here. (no «people is»)" },
         ],
       },
     ],
