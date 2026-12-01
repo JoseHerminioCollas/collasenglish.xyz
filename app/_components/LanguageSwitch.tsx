@@ -55,7 +55,7 @@ export default function LanguageSwitch({
   pairs,
 }: {
   locale: Locale;
-  /** Paths whose other-language page isn't just the /en prefix (lessons). */
+  /** Paths whose other-language page isn't just the /en prefix (term pages and tutorials). */
   pairs: Record<string, string>;
 }) {
   const pathname = usePathname() ?? localePath(locale, "/");

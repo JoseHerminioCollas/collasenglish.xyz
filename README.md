@@ -23,17 +23,24 @@ The site is bilingual, Spanish first: Spanish pages are at `/`, `/about_jose/`, 
 
 ## Grammar guide
 
-`/gramatica/` and `/en/grammar/` are a reference of grammar terms (word classes, nouns, comparison, verb forms, tenses, moods, phrases, clauses, sentences, questions, and English compared with Spanish), each with a short definition and an example. The text is in `grammar.outline` in `app/_content/es/grammar.ts` and `app/_content/en/grammar.ts`. Edit or add terms there; both files must have the same structure.
+`/gramatica/` and `/en/grammar/` are a reference of grammar terms (word classes, nouns, comparison, verb forms, tenses, moods, phrases, clauses, sentences, questions, and English compared with Spanish), each with a short definition and an example. The text is in `grammar.outline` in `app/_content/es/grammar.ts` and `app/_content/en/grammar.ts`. Edit or add terms there; both files must have the same structure (the `Term` type in `app/_content/types.ts`).
 
-## Lesson pages (not used yet)
+Every part and term has a link, e.g. `/gramatica/#people-es-plural`, made from its text. To reword a term whose link you've shared, give it `id: "<old link>"` so the old link keeps working (and its term page keeps its URL).
 
-The site can also publish lesson pages written in Markdown (`app/_lib/lessons.ts`, `app/_components/LessonView.tsx`). Files go in `content/<section>/<locale>/<slug>.md`, with front matter `title`, `description`, `pair` (same in both languages), `topic`, optional `order`, and `updated`. To publish them for a section, add a `[slug]/page.tsx` route in both route groups that uses `getLessons`/`getLesson` and `LessonView`. The sitemap, language switch and hreflang links already include lessons.
+## Term pages and tutorials
 
-To add a new section (e.g. themes, #10): add it to `SECTIONS` in `app/_lib/i18n.ts`, add its text (same shape as `grammar`) as a new file in `app/_content/en/` and `app/_content/es/`, include it in each folder's `index.ts`, a nav link in `NavLinks.tsx`, and an index route in both route groups (copy the grammar ones).
+Written in Markdown and read by `app/_lib/sectionPages.ts` (rendered by `app/_components/SectionPageView.tsx`; the tutorials list by `TutorialsIndexView.tsx`):
+
+- **Term pages:** `content/grammar/<locale>/terms/<link-name>.md`, published at `/gramatica/<link-name>/` and `/en/grammar/<link-name>/`. The file name is the term's link name in the guide (`present-simple`, `verbos-de-estado`). A term with a page gets a "Más información" / "Learn more" link in the guide. The page shows the term's definition and example from the guide, then its example sentences, then the Markdown, then the tutorials that cover it. Front matter: `description`, `examples` (required: a list of `sentence` plus `translation` on Spanish pages), `updated`. The Spanish and English pages of a term are matched by its place in the guide.
+- **Tutorials:** their own section with a list page (`/tutoriales/`, `/en/tutorials/`, and "Tutoriales" / "Tutorials" in the header). Files are `content/tutorials/<locale>/<slug>.md`, published at `/tutoriales/<slug>/` and `/en/tutorials/<slug>/`. Front matter: `title`, `description`, `pair` (same in both languages), `terms` (link names of the grammar terms it covers, in that language), optional `order`, `updated`. A tutorial is listed on the page of each term in `terms`, and links to those terms.
+
+The build stops with a clear message if a file name or `terms` entry doesn't match a term in the guide. The sitemap, language switch and hreflang links include these pages automatically. Practice exercises belong in quizzes (#11), not in term pages or tutorials.
+
+To add a new section (e.g. themes, #10): add it to `SECTIONS` in `app/_lib/i18n.ts`, add its text (same shape as `grammar`) as a new file in `app/_content/en/` and `app/_content/es/`, include it in each folder's `index.ts` (typed as `SectionContent`), add a nav link in `NavLinks.tsx`, and add the index and `[slug]` routes in both route groups (copy the grammar ones).
 
 To add a page, add its text as a new file in `app/_content/en/` and `app/_content/es/` (included in each `index.ts`), a view in `app/_components/`, a `page.tsx` in both route groups, and both URLs to `app/sitemap.ts`.
 
-Static files (`robots.txt`, `CNAME`, Open Graph image) are in `public/`. `sitemap.xml` is generated from `app/sitemap.ts` (pages plus every lesson).
+Static files (`robots.txt`, `CNAME`, Open Graph image) are in `public/`. `sitemap.xml` is generated from `app/sitemap.ts` (pages plus every term page and tutorial).
 
 ## Build and deploy
 
@@ -44,7 +51,7 @@ npm start       # serves docs/ locally to check the build
 
 Commit the updated `docs/` folder and push to `main`; GitHub Pages serves it at collasenglish.xyz.
 
-When a main page's text changes, update `PAGES_UPDATED` in `app/sitemap.ts`. Lessons use their own `updated` date.
+When a main page's text changes, update `PAGES_UPDATED` in `app/sitemap.ts`. Term pages and tutorials use their own `updated` date.
 
 ## Lint
 

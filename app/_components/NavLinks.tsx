@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { localePath, sectionPath, type Locale } from "../_lib/i18n";
+import { localePath, sectionPath, tutorialsPath, type Locale } from "../_lib/i18n";
 import type { Dictionary } from "../_content";
 
 // trailingSlash: true in next.config, so normalize "/about_jose/" -> "/about_jose"
@@ -22,6 +22,7 @@ export default function NavLinks({
   const links = [
     { href: localePath(locale, "/"), label: nav.home },
     { href: sectionPath("grammar", locale), label: nav.grammar, section: true },
+    { href: tutorialsPath(locale), label: nav.tutorials, section: true },
     { href: localePath(locale, "/about_jose/"), label: nav.about },
     { href: localePath(locale, "/contact/"), label: nav.contact },
   ];
@@ -41,7 +42,7 @@ export default function NavLinks({
           <Link
             key={href}
             href={href}
-            // Lesson pages sit under their section, so mark the section link as current.
+            // Term pages and tutorials sit under their section, so mark the section link as current.
             aria-current={
               section && pathname.startsWith(normalize(href)) ? "true" : undefined
             }

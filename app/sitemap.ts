@@ -1,13 +1,6 @@
 import type { MetadataRoute } from "next";
-import {
-  SECTIONS,
-  SITE_URL,
-  lessonPath,
-  localePath,
-  type Locale,
-  type Section,
-} from "./_lib/i18n";
-import { getCounterpart, getLessons } from "./_lib/lessons";
+import { SECTIONS, SITE_URL, TUTORIALS, localePath, type Locale, type Section } from "./_lib/i18n";
+import { sectionPageGroups, tutorialPageGroups } from "./_lib/sectionPages";
 
 // Static export: generate sitemap.xml at build time.
 export const dynamic = "force-static";
@@ -60,29 +53,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const section of Object.keys(SECTIONS) as Section[]) {
     entries.push(...pair(SECTIONS[section], PAGES_UPDATED, 0.9, "weekly"));
 
-    // Each lesson once per language; untranslated lessons list only their own URL.
-    const seen = new Set<string>();
-    for (const locale of ["es", "en"] as const) {
-      for (const lesson of getLessons(section, locale)) {
-        if (seen.has(lesson.pair)) continue;
-        seen.add(lesson.pair);
-        const counterpart = getCounterpart(lesson);
-        const paths: Partial<Record<Locale, string>> = {
-          [locale]: lessonPath(section, locale, lesson.slug),
-        };
-        if (counterpart) {
-          paths[counterpart.locale] = lessonPath(
-            section,
-            counterpart.locale,
-            counterpart.slug,
-          );
-        }
-        const updated =
-          [lesson.updated, counterpart?.updated].filter(Boolean).sort().at(-1) ||
-          PAGES_UPDATED;
-        entries.push(...pair(paths, updated, 0.8, "monthly"));
-      }
+    // Term pages, once per language they exist in.
+    for (const { paths, updated } of sectionPageGroups(section)) {
+      entries.push(...pair(paths, updated || PAGES_UPDATED, 0.8, "monthly"));
     }
+  }
+
+  entries.push(...pair(TUTORIALS, PAGES_UPDATED, 0.9, "weekly"));
+  for (const { paths, updated } of tutorialPageGroups()) {
+    entries.push(...pair(paths, updated || PAGES_UPDATED, 0.8, "monthly"));
   }
 
   return entries;

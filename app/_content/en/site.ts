@@ -25,9 +25,16 @@ export const site = {
   footer: "Collas English, Jose Collas, English Teacher. All rights reserved.",
 };
 
+// "Book a free assessment" box in the footer of every page except the contact page.
+export const cta = {
+  text: "Book a free 15-minute assessment with Jose: one-on-one classes for every level, in Cusco or online.",
+  button: "Book your free assessment",
+};
+
 export const nav = {
   home: "Home",
   grammar: "Grammar",
+  tutorials: "Tutorials",
   about: "About Jose",
   contact: "Contact",
 };

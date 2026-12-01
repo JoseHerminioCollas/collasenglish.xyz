@@ -19,7 +19,7 @@ body {
   color: var(--foreground);
 }
 
-/* Lesson body: HTML generated from Markdown in content/lessons */
+/* Term page and tutorial body: HTML generated from Markdown in content/<section>/<locale>/ */
 .lesson { line-height: 1.7; font-size: 1.125rem; }
 .lesson > * + * { margin-top: 1rem; }
 .lesson h2 { font-size: 1.75rem; font-weight: 700; margin-top: 2.5rem; }

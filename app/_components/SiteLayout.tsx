@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import "../globals.css";
+import FooterCta from "./FooterCta";
 import LanguageSwitch from "./LanguageSwitch";
 import NavLinks from "./NavLinks";
 import { WHATSAPP_DISPLAY, WhatsAppLink } from "./TrackedLink";
 import { getDictionary } from "../_content";
-import { lessonPathPairs } from "../_lib/lessons";
+import { sectionPathPairs } from "../_lib/sectionPages";
 import { SITE_URL, localePath, pageAlternates, type Locale } from "../_lib/i18n";
 
 const geistSans = Geist({
@@ -62,6 +63,9 @@ export default function SiteLayout({
   return (
     <html
       lang={locale}
+      // Smooth scrolling (globals.css) is for in-page links only; this tells
+      // Next.js to jump straight to the top when opening another page.
+      data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
@@ -87,7 +91,7 @@ export default function SiteLayout({
           </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <NavLinks locale={locale} nav={t.nav} />
-            <LanguageSwitch locale={locale} pairs={lessonPathPairs()} />
+            <LanguageSwitch locale={locale} pairs={sectionPathPairs()} />
           </div>
         </header>
 
@@ -104,7 +108,12 @@ export default function SiteLayout({
         />
 
         {/* Footer */}
-        <footer className="w-full px-6 py-4 bg-foreground text-background text-sm text-center">
+        <footer className="w-full px-6 py-6 bg-foreground text-background text-sm text-center">
+          <FooterCta
+            contactPath={localePath(locale, "/contact/")}
+            text={t.cta.text}
+            button={t.cta.button}
+          />
           <p className="mb-1">
             {t.whatsapp.label}:{" "}
             <WhatsAppLink

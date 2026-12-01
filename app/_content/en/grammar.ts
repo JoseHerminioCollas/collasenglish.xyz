@@ -1,7 +1,9 @@
 // English text for the site: grammar guide. Spanish (../es/grammar.ts) must have the same shape.
 
+import type { SectionContent } from "../types";
+
 // Lesson sections: same shape for every section (see SECTIONS in app/_lib/i18n.ts).
-export const grammar = {
+export const grammar: SectionContent = {
   metaTitle: "English Grammar Guide for Spanish Speakers | Collas English",
   metaDescription:
     "A free English grammar reference for Spanish speakers by Jose Collas: word classes, nouns, comparison, verb forms, tenses, moods, phrases, clauses, sentences, questions, and how English differs from Spanish, with short definitions and examples.",
@@ -264,13 +266,9 @@ export const grammar = {
   copyLink: 'Copy link to "{term}"',
   linkCopied: "Link copied!",
   linkCopyFailed: "Copy the link from the address bar",
-  // Topics group lesson pages, if a section has any (grammar has none yet).
-  topics: {} as Record<string, string>,
+  learnMore: "Learn more",
+  learnMoreTitle: "{term}: full explanation and tutorials",
   backToIndex: "← English grammar guide",
-  updated: "Updated",
-  otherLanguage: "Esta página en español",
-  ctaTitle: "Want to practice this with a teacher?",
-  ctaText:
-    "Book a free 15-minute assessment with Jose: one-on-one classes for every level, in Cusco or online.",
-  ctaButton: "Book your free assessment",
+  examplesTitle: "Examples",
+  tutorialsTitle: "Tutorials",
 };

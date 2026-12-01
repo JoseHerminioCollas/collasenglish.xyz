@@ -30,9 +30,16 @@ export const site: Dictionary["site"] = {
     "Collas English, José Collas, profesor de inglés. Todos los derechos reservados.",
 };
 
+// Recuadro «Reserva tu evaluación gratuita» en el pie de todas las páginas, menos la de contacto.
+export const cta: Dictionary["cta"] = {
+  text: "Reserva una evaluación gratuita de 15 minutos con José: clases uno a uno para todos los niveles, en Cusco o en línea.",
+  button: "Reserva tu evaluación gratuita",
+};
+
 export const nav: Dictionary["nav"] = {
   home: "Inicio",
   grammar: "Gramática",
+  tutorials: "Tutoriales",
   about: "Sobre José",
   contact: "Contacto",
 };

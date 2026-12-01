@@ -15,7 +15,7 @@ export function localePath(locale: Locale, path: string): string {
 
 /**
  * The same page in the other language, for the header language switch.
- * `pairs` maps paths whose counterpart isn't just the /en prefix (lessons).
+ * `pairs` maps paths whose counterpart isn't just the /en prefix (term pages and tutorials).
  */
 export function switchLocalePath(
   pathname: string,
@@ -30,8 +30,8 @@ export function switchLocalePath(
 }
 
 /**
- * Lesson sections. Each has an index page per language, and its lessons live
- * in content/<section>/<locale>/<slug>.md. Lesson URLs differ by language.
+ * Sections like the grammar guide. Each has an index page per language and a
+ * page for each term that has one (see app/_lib/sectionPages.ts).
  * To add a section (e.g. themes, #10), add it here and to the dictionaries.
  */
 export const SECTIONS = {
@@ -44,14 +44,29 @@ export function sectionPath(section: Section, locale: Locale): string {
   return SECTIONS[section][locale];
 }
 
-export function lessonPath(section: Section, locale: Locale, slug: string): string {
+/** A term's own page: /gramatica/present-simple/ (the slug is the term's link name). */
+export function termPath(section: Section, locale: Locale, slug: string): string {
   return `${SECTIONS[section][locale]}${slug}/`;
 }
 
 /**
+ * Tutorials are their own section with a list page per language. Each one
+ * covers terms from the grammar guide (see app/_lib/sectionPages.ts).
+ */
+export const TUTORIALS = { es: "/tutoriales/", en: "/en/tutorials/" } as const satisfies Record<Locale, string>;
+
+export function tutorialsPath(locale: Locale): string {
+  return TUTORIALS[locale];
+}
+
+export function tutorialPath(locale: Locale, slug: string): string {
+  return `${TUTORIALS[locale]}${slug}/`;
+}
+
+/**
  * Canonical URL plus hreflang links, for a page whose Spanish and English
- * URLs are given explicitly (e.g. lessons: /gramatica/presente-simple/ and
- * /en/grammar/present-simple/).
+ * URLs are given explicitly (e.g. tutorials: /tutoriales/presente-simple-y-continuo/
+ * and /en/tutorials/present-simple-vs-continuous/).
  */
 export function pairAlternates(
   locale: Locale,
