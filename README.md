@@ -15,7 +15,7 @@ Open http://localhost:3000 (Spanish) or http://localhost:3000/en/ (English).
 
 The site is bilingual, Spanish first: Spanish pages are at `/`, `/about_jose/`, `/contact/`; English pages are the same paths under `/en/`.
 
-- `app/_content/es.ts`, `app/_content/en.ts`: all page text, one file per language (same shape; edit text here)
+- `app/_content/es/`, `app/_content/en/`: all page text, one folder per language and one file per section (`site`, `home`, `grammar`, `about`, `contact`). Spanish must have the same shape as English; edit text here
 - `app/_components/`: shared page views (`HomeView`, `AboutView`, `ContactView`), header/footer (`SiteLayout`), nav with language switch, tracked WhatsApp/contact links
 - `app/(es)/`, `app/(en)/en/`: routes for each language; each group has its own root layout (`<html lang>`)
 - `app/_lib/i18n.ts`: locale paths, canonical and hreflang links
@@ -23,15 +23,15 @@ The site is bilingual, Spanish first: Spanish pages are at `/`, `/about_jose/`, 
 
 ## Grammar guide
 
-`/gramatica/` and `/en/grammar/` are a reference of grammar terms (word classes, tenses, moods and modality, sentences), each with a short definition and an example. The text is in `grammar.outline` in `app/_content/es.ts` and `app/_content/en.ts`. Edit or add terms there; both files must have the same structure.
+`/gramatica/` and `/en/grammar/` are a reference of grammar terms (word classes, tenses, moods and modality, sentences), each with a short definition and an example. The text is in `grammar.outline` in `app/_content/es/grammar.ts` and `app/_content/en/grammar.ts`. Edit or add terms there; both files must have the same structure.
 
 ## Lesson pages (not used yet)
 
 The site can also publish lesson pages written in Markdown (`app/_lib/lessons.ts`, `app/_components/LessonView.tsx`). Files go in `content/<section>/<locale>/<slug>.md`, with front matter `title`, `description`, `pair` (same in both languages), `topic`, optional `order`, and `updated`. To publish them for a section, add a `[slug]/page.tsx` route in both route groups that uses `getLessons`/`getLesson` and `LessonView`. The sitemap, language switch and hreflang links already include lessons.
 
-To add a new section (e.g. themes, #10): add it to `SECTIONS` in `app/_lib/i18n.ts`, add its text (same shape as `grammar`) to both content files, a nav link in `NavLinks.tsx`, and an index route in both route groups (copy the grammar ones).
+To add a new section (e.g. themes, #10): add it to `SECTIONS` in `app/_lib/i18n.ts`, add its text (same shape as `grammar`) as a new file in `app/_content/en/` and `app/_content/es/`, include it in each folder's `index.ts`, a nav link in `NavLinks.tsx`, and an index route in both route groups (copy the grammar ones).
 
-To add a page, add its text to both content files, a view in `app/_components/`, a `page.tsx` in both route groups, and both URLs to `app/sitemap.ts`.
+To add a page, add its text as a new file in `app/_content/en/` and `app/_content/es/` (included in each `index.ts`), a view in `app/_components/`, a `page.tsx` in both route groups, and both URLs to `app/sitemap.ts`.
 
 Static files (`robots.txt`, `CNAME`, Open Graph image) are in `public/`. `sitemap.xml` is generated from `app/sitemap.ts` (pages plus every lesson).
 
