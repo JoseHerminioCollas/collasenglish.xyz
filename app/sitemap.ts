@@ -13,7 +13,7 @@ import { getCounterpart, getLessons } from "./_lib/lessons";
 export const dynamic = "force-static";
 
 // Date the main pages last changed; update when their text changes.
-const PAGES_UPDATED = "2026-11-30";
+const PAGES_UPDATED = "2026-12-01";
 
 type Entry = MetadataRoute.Sitemap[number];
 
