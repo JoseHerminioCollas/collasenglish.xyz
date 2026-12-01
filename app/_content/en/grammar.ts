@@ -4,7 +4,7 @@
 export const grammar = {
   metaTitle: "English Grammar Guide for Spanish Speakers | Collas English",
   metaDescription:
-    "A free English grammar reference for Spanish speakers by Jose Collas: word classes, comparison, tenses, moods, phrases, clauses, sentences, and how English differs from Spanish, with short definitions and examples.",
+    "A free English grammar reference for Spanish speakers by Jose Collas: word classes, nouns, comparison, verb forms, tenses, moods, phrases, clauses, sentences, questions, and how English differs from Spanish, with short definitions and examples.",
   h1: "English grammar guide",
   intro:
     "Grammar is the set of rules for combining words into phrases and sentences that carry meaning. Below are the building blocks of English grammar, each with a short definition and an example.",
@@ -48,6 +48,37 @@ export const grammar = {
       ],
     },
     {
+      title: "Nouns and quantities",
+      intro: "How English counts things: one or many, how much, and whose.",
+      items: [
+        { term: "Countable and uncountable nouns", definition: "Countable nouns can be counted: they have a plural and take a or an. Uncountable nouns can't: they have no plural and use some, much or a piece of.", example: "a book, two books / water, money, some advice, a piece of information" },
+        {
+          term: "Plurals",
+          definition: "Most nouns add -s for the plural. Some change their spelling, and a few common ones are irregular.",
+          example: "one book → two books, one child → three children",
+          groups: [
+            { label: "Most nouns: add -s", words: "book → books, teacher → teachers" },
+            { label: "-s, -sh, -ch, -x: add -es", words: "bus → buses, dish → dishes, watch → watches, box → boxes" },
+            { label: "Consonant + y: change y to -ies", words: "city → cities, family → families (but day → days)" },
+            { label: "-f or -fe: often change to -ves", words: "knife → knives, life → lives, wife → wives" },
+            { label: "Irregular", words: "man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice" },
+          ],
+        },
+        { term: "Possessive 's", definition: "Shows who something belongs to. Add 's to a person or animal; after a plural ending in -s, add only '. English puts the owner first, where Spanish uses \"de\".", example: "Ana's book (el libro de Ana). my parents' house (la casa de mis padres). the children's toys" },
+        {
+          term: "Quantifiers",
+          definition: "Words that say how much or how many. Some work only with countable nouns, some only with uncountable nouns, and some with both.",
+          example: "How many books? How much money? There are a few eggs and a little milk.",
+          groups: [
+            { label: "Countable only", words: "many, a few, few, several, a number of" },
+            { label: "Uncountable only", words: "much, a little, little, an amount of" },
+            { label: "Both", words: "some, any, a lot of, lots of, no, enough, plenty of" },
+            { label: "Some and any", words: "some in positive sentences and offers; any in negatives and most questions: I have some time. I don't have any time. Do you have any questions?" },
+          ],
+        },
+      ],
+    },
+    {
       title: "Comparison",
       intro: "Adjectives and adverbs change form to compare two or more things.",
       items: [
@@ -66,6 +97,49 @@ export const grammar = {
         { term: "Comparing equal things", definition: "As + adjective or adverb + as shows that two things are the same; not as … as shows that they are not.", example: "She is as tall as her brother. The bus isn't as fast as the train." },
         { term: "Less and least", definition: "The opposite of more and the most. They work with any adjective, short or long.", example: "This phone is less expensive than that one. It's the least expensive in the shop." },
         { term: "Comparing with adverbs", definition: "Adverbs ending in -ly use more and most; short adverbs like fast, hard and early add -er and -est.", example: "Please speak more slowly. She works harder than anyone." },
+      ],
+    },
+    {
+      title: "Verb forms",
+      intro: "The forms of a verb that tenses, the passive voice and many other structures are built from.",
+      items: [
+        { term: "Infinitive", definition: "The base form of a verb, with or without to. Use to + verb after many verbs and adjectives, and the base form after modal verbs and do.", example: "I want to learn English. It's easy to use. You should go. Did you see it?" },
+        { term: "-ing form (gerund)", definition: "The verb + -ing. It makes the continuous tenses, and it can work like a noun: as a subject, as an object, or after a preposition.", example: "I am working. Swimming is good exercise. I'm interested in learning French." },
+        { term: "Past participle", definition: "The third form of a verb (go, went, gone). It makes the perfect tenses and the passive voice, and it can be an adjective. Regular verbs end in -ed, like the past simple.", example: "I have finished. The house was built in 1950. I'm tired." },
+        {
+          term: "Regular and irregular verbs",
+          definition: "Regular verbs add -ed for the past simple and the past participle. Irregular verbs have their own forms, which have to be learned; many of the most common verbs are irregular.",
+          example: "work → worked → worked / go → went → gone",
+          groups: [
+            { label: "All three forms the same", words: "cut, put, let, hit, cost, set" },
+            { label: "Past simple and past participle the same", words: "buy → bought, make → made, have → had, say → said, think → thought, find → found" },
+            { label: "All three forms different", words: "go → went → gone, see → saw → seen, take → took → taken, write → wrote → written, eat → ate → eaten, be → was/were → been" },
+            { label: "-ed has three sounds", words: "/t/ worked, /d/ played, /ɪd/ wanted" },
+          ],
+        },
+        {
+          term: "Verb + -ing or verb + to",
+          definition: "When one verb follows another, the first verb decides the form of the second: -ing or to + verb. Some verbs take both, sometimes with a change in meaning.",
+          example: "I enjoy reading. I want to read. (not \"I enjoy to read\")",
+          groups: [
+            { label: "Verb + -ing", words: "enjoy, finish, mind, avoid, suggest, keep, practice, consider, can't stand" },
+            { label: "Verb + to", words: "want, need, decide, hope, plan, learn, agree, promise, would like" },
+            { label: "Both, same meaning", words: "like, love, hate, start, begin, continue" },
+            { label: "Both, different meaning", words: "stop, remember, forget, try: I stopped smoking (dejé de fumar). I stopped to smoke (paré para fumar)." },
+          ],
+        },
+        {
+          term: "Stative verbs",
+          definition: "Verbs for states, not actions: thoughts, feelings, senses and possession. They are usually not used in the continuous tenses.",
+          example: "I know the answer (not \"I am knowing\"). She wants a coffee. This bag belongs to me.",
+          groups: [
+            { label: "Thinking", words: "know, believe, understand, remember, mean, think (= believe)" },
+            { label: "Feelings", words: "like, love, hate, want, need, prefer" },
+            { label: "Senses and appearance", words: "seem, look (= seem), sound, taste, smell" },
+            { label: "Having and being", words: "have (= own), own, belong, contain, cost, be" },
+          ],
+        },
+        { term: "Used to and would", definition: "Used to + verb is for past habits and states that are no longer true. Would is also used for repeated past actions, but not for states. Spanish often uses the imperfect (solía, -aba) for both. Don't confuse it with be used to + -ing (estar acostumbrado a).", example: "I used to live in Lima. As a child, I would visit my grandmother every Sunday. I'm used to getting up early." },
       ],
     },
     {
@@ -126,11 +200,41 @@ export const grammar = {
       intro: "How the main parts of a sentence fit together.",
       items: [
         { term: "Subject", definition: "The person or thing that does the action of the verb. English always needs a subject, even when Spanish leaves it out.", example: "Ana reads. It is raining." },
+        { term: "Subject-verb agreement", definition: "The verb must match its subject. In the present simple, a third-person singular subject (he, she, it, or one person or thing) takes -s; be and have have their own forms (is, has).", example: "She works. My brother lives in Lima. He has a car. The students are here. (not \"she work\" or \"he have\")" },
         { term: "Direct object", definition: "The person or thing that receives the action of the verb. It answers \"what?\" or \"who?\" after the verb.", example: "Ana reads books. I called my mother." },
         { term: "Indirect object", definition: "The person who receives the direct object, or who the action is for. It goes before the direct object, or after it with \"to\" or \"for\". Some verbs, like explain, say and describe, always need \"to\".", example: "She gave me the book. / She gave the book to me. Explain it to me (not \"explain me\")." },
+        { term: "Transitive and intransitive verbs", definition: "A transitive verb needs a direct object; an intransitive verb doesn't take one. Some verbs can be both.", example: "She bought a car (transitive). He arrived late (intransitive). I'm reading. / I'm reading a book. (both)" },
+        { term: "Linking verbs and complements", definition: "A linking verb, like be, seem, become, look or feel, joins the subject to a word that describes or names it, called the complement. After a linking verb, use an adjective, not an adverb.", example: "She is a teacher. He seems tired. You look great (not \"greatly\"). It got cold." },
         { term: "Word order", definition: "English sentences usually follow subject, verb, object, and the order rarely changes.", example: "She speaks English very well." },
+        {
+          term: "Sentence types",
+          definition: "A sentence can be simple, compound or complex, depending on its clauses.",
+          example: "I'm tired. / I'm tired, so I'm going home. / I'm going home because I'm tired.",
+          groups: [
+            { label: "Simple: one main clause", words: "I study English every day." },
+            { label: "Compound: two main clauses joined by and, but, or or so", words: "I study English, but my sister studies French." },
+            { label: "Complex: a main clause and a subordinate clause", words: "I study English because I want a better job." },
+          ],
+        },
         { term: "Active and passive voice", definition: "Active: the subject does the action. Passive: the subject receives it.", example: "Jose corrected the test. / The test was corrected." },
         { term: "Direct and reported speech", definition: "Direct speech quotes someone's words; reported speech tells what they said.", example: "\"I'm tired,\" she said. / She said she was tired." },
+      ],
+    },
+    {
+      title: "Questions",
+      intro: "How to ask questions in English. In most questions, an auxiliary verb goes before the subject.",
+      items: [
+        { term: "Yes/no questions", definition: "Questions that can be answered with yes or no. Put the auxiliary verb (be, do, have or a modal) before the subject; in the present simple and past simple, add do, does or did. Short answers repeat the auxiliary.", example: "Are you tired? Do you speak English? Can she swim? — Yes, I do. / No, she can't." },
+        {
+          term: "Wh- questions",
+          definition: "Questions with a question word. The word order is question word + auxiliary + subject + verb. When the question word is the subject, there is no do.",
+          example: "Where do you live? What are you doing? Who called you? (not \"Who did call you?\")",
+          groups: [
+            { label: "Question words", words: "what, which, who, whose, where, when, why, how" },
+            { label: "With how", words: "how much, how many, how long, how often, how old, how far" },
+          ],
+        },
+        { term: "Question tags", definition: "A short question at the end of a sentence to check something or ask for agreement, like ¿verdad? or ¿no? A positive sentence takes a negative tag, and a negative sentence takes a positive tag.", example: "It's cold, isn't it? You live in Cusco, don't you? She can't swim, can she?" },
       ],
     },
     {
@@ -143,9 +247,11 @@ export const grammar = {
         { term: "His, her and their", definition: "Spanish \"su\" depends on the thing owned; English his, her and their depend on the owner.", example: "Juan and his sister. Ana and her brother. The students and their teacher." },
         { term: "Questions and negatives with do", definition: "In the present simple and past simple, questions and negatives need do, does or did. Spanish only changes the intonation or adds \"no\".", example: "Do you like coffee? (not \"You like coffee?\") I don't like it. (not \"I no like it.\")" },
         { term: "Be, not have", definition: "Some expressions that use tener in Spanish use be in English: age, hunger, thirst, cold, heat, being right and being afraid.", example: "I am 25 (not \"I have 25 years\"). I'm hungry. You're right. Are you cold?" },
+        { term: "There is and there are", definition: "Spanish \"hay\" has several forms in English: there is for one thing or an uncountable noun, there are for plurals. The past is there was / there were. Don't use have.", example: "There is a bank near here. (Hay un banco cerca.) There are many people here (not \"there is many people\" or \"have many people\"). There were two books on the table. (Había dos libros en la mesa.)" },
         { term: "One negative only", definition: "Standard English uses only one negative in a clause; Spanish can use several.", example: "I don't have anything. / I have nothing. (not \"I don't have nothing\")" },
         { term: "-ing instead of the infinitive", definition: "After a preposition, and when a verb is the subject, English uses the -ing form where Spanish uses the infinitive.", example: "before going (antes de ir). Swimming is good exercise. (Nadar es buen ejercicio.)" },
         { term: "Present perfect for unfinished time", definition: "For something that started in the past and continues now, English uses the present perfect with for or since, not the present.", example: "I have lived here for two years. (Vivo aquí desde hace dos años.) Not \"I live here since 2024.\"" },
+        { term: "For, since and ago", definition: "Spanish \"hace\" has three English versions. For + a length of time and since + a starting point go with the present perfect, for something that continues; ago goes with the past simple, for something finished.", example: "I have lived here for three years / since 2023. (Vivo aquí desde hace tres años / desde 2023.) I arrived three years ago. (Llegué hace tres años.)" },
         { term: "Uncountable nouns", definition: "Some nouns that are countable in Spanish are uncountable in English: they have no plural and don't take a or an.", example: "information, advice, furniture, news, homework: some advice (not \"an advice\" or \"advices\")" },
         { term: "One Spanish verb, two English verbs", definition: "Some common Spanish verbs need different English verbs, depending on the meaning.", example: "hacer → make (a cake) / do (homework); decir → say (something) / tell (someone); llevar → take / bring / wear" },
         { term: "People is plural", definition: "People is plural in English, even without -s.", example: "People are friendly here. (not \"people is\")" },

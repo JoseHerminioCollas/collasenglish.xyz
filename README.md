@@ -23,7 +23,7 @@ The site is bilingual, Spanish first: Spanish pages are at `/`, `/about_jose/`, 
 
 ## Grammar guide
 
-`/gramatica/` and `/en/grammar/` are a reference of grammar terms (word classes, tenses, moods and modality, sentences), each with a short definition and an example. The text is in `grammar.outline` in `app/_content/es/grammar.ts` and `app/_content/en/grammar.ts`. Edit or add terms there; both files must have the same structure.
+`/gramatica/` and `/en/grammar/` are a reference of grammar terms (word classes, nouns, comparison, verb forms, tenses, moods, phrases, clauses, sentences, questions, and English compared with Spanish), each with a short definition and an example. The text is in `grammar.outline` in `app/_content/es/grammar.ts` and `app/_content/en/grammar.ts`. Edit or add terms there; both files must have the same structure.
 
 ## Lesson pages (not used yet)
 

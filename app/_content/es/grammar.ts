@@ -5,7 +5,7 @@ import type { Dictionary } from "../en";
 export const grammar: Dictionary["grammar"] = {
   metaTitle: "Guía de gramática inglesa para hispanohablantes | Collas English",
   metaDescription:
-    "Guía gratuita de gramática inglesa para hispanohablantes, por José Collas: clases de palabras, comparación, tiempos verbales, modos, sintagmas, cláusulas, oraciones y en qué se diferencia el inglés del español, con definiciones cortas y ejemplos.",
+    "Guía gratuita de gramática inglesa para hispanohablantes, por José Collas: clases de palabras, sustantivos, comparación, formas del verbo, tiempos verbales, modos, sintagmas, cláusulas, oraciones, preguntas y en qué se diferencia el inglés del español, con definiciones cortas y ejemplos.",
   h1: "Guía de gramática inglesa",
   intro:
     "La gramática es el conjunto de reglas para combinar palabras en frases y oraciones con significado. A continuación, las piezas básicas de la gramática inglesa, cada una con una definición corta y un ejemplo.",
@@ -49,6 +49,37 @@ export const grammar: Dictionary["grammar"] = {
       ],
     },
     {
+      title: "Sustantivos y cantidades",
+      intro: "Cómo cuenta las cosas el inglés: uno o varios, cuánto y de quién.",
+      items: [
+        { term: "Contables e incontables (countable and uncountable nouns)", definition: "Los sustantivos contables se pueden contar: tienen plural y llevan a o an. Los incontables no: no tienen plural y usan some, much o a piece of.", example: "a book, two books / water, money, some advice, a piece of information" },
+        {
+          term: "Plurales (plurals)",
+          definition: "La mayoría de los sustantivos agregan -s en plural. Algunos cambian su escritura y unos pocos muy comunes son irregulares.",
+          example: "one book → two books, one child → three children",
+          groups: [
+            { label: "La mayoría: agrega -s", words: "book → books, teacher → teachers" },
+            { label: "-s, -sh, -ch, -x: agrega -es", words: "bus → buses, dish → dishes, watch → watches, box → boxes" },
+            { label: "Consonante + y: cambia la y por -ies", words: "city → cities, family → families (pero day → days)" },
+            { label: "-f o -fe: a menudo cambia a -ves", words: "knife → knives, life → lives, wife → wives" },
+            { label: "Irregulares", words: "man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice" },
+          ],
+        },
+        { term: "Posesivo 's (possessive 's)", definition: "Indica de quién es algo. Agrega 's a una persona o un animal; después de un plural terminado en -s, agrega solo '. El inglés pone primero al dueño, donde el español usa «de».", example: "Ana's book (el libro de Ana). my parents' house (la casa de mis padres). the children's toys" },
+        {
+          term: "Cuantificadores (quantifiers)",
+          definition: "Palabras que dicen cuánto o cuántos. Algunas funcionan solo con sustantivos contables, otras solo con incontables y otras con ambos.",
+          example: "How many books? How much money? There are a few eggs and a little milk.",
+          groups: [
+            { label: "Solo contables", words: "many, a few, few, several, a number of" },
+            { label: "Solo incontables", words: "much, a little, little, an amount of" },
+            { label: "Ambos", words: "some, any, a lot of, lots of, no, enough, plenty of" },
+            { label: "Some y any", words: "some en oraciones afirmativas y ofrecimientos; any en negativas y en la mayoría de las preguntas: I have some time. I don't have any time. Do you have any questions?" },
+          ],
+        },
+      ],
+    },
+    {
       title: "Comparación",
       intro: "Los adjetivos y los adverbios cambian de forma para comparar dos o más cosas.",
       items: [
@@ -67,6 +98,49 @@ export const grammar: Dictionary["grammar"] = {
         { term: "Igualdad (comparing equal things)", definition: "As + adjetivo o adverbio + as indica que dos cosas son iguales (tan … como); not as … as indica que no lo son.", example: "She is as tall as her brother. The bus isn't as fast as the train." },
         { term: "Less y least (less and least)", definition: "Lo contrario de more y the most (menos, el menos). Funcionan con cualquier adjetivo, corto o largo.", example: "This phone is less expensive than that one. It's the least expensive in the shop." },
         { term: "Comparar con adverbios (comparing with adverbs)", definition: "Los adverbios terminados en -ly usan more y most; los adverbios cortos como fast, hard y early añaden -er y -est.", example: "Please speak more slowly. She works harder than anyone." },
+      ],
+    },
+    {
+      title: "Formas del verbo",
+      intro: "Las formas de un verbo con las que se construyen los tiempos verbales, la voz pasiva y muchas otras estructuras.",
+      items: [
+        { term: "Infinitivo (infinitive)", definition: "La forma base del verbo, con o sin to. Se usa to + verbo después de muchos verbos y adjetivos, y la forma base después de los verbos modales y de do.", example: "I want to learn English. It's easy to use. You should go. Did you see it?" },
+        { term: "Forma -ing (gerund)", definition: "El verbo + -ing. Forma los tiempos continuos y puede funcionar como sustantivo: de sujeto, de objeto o después de una preposición.", example: "I am working. Swimming is good exercise. I'm interested in learning French." },
+        { term: "Participio pasado (past participle)", definition: "La tercera forma del verbo (go, went, gone). Forma los tiempos perfectos y la voz pasiva, y puede ser adjetivo. En los verbos regulares termina en -ed, igual que el past simple.", example: "I have finished. The house was built in 1950. I'm tired." },
+        {
+          term: "Verbos regulares e irregulares (regular and irregular verbs)",
+          definition: "Los verbos regulares agregan -ed en el past simple y en el participio pasado. Los irregulares tienen formas propias que hay que aprender; muchos de los verbos más comunes son irregulares.",
+          example: "work → worked → worked / go → went → gone",
+          groups: [
+            { label: "Las tres formas iguales", words: "cut, put, let, hit, cost, set" },
+            { label: "Past simple y participio pasado iguales", words: "buy → bought, make → made, have → had, say → said, think → thought, find → found" },
+            { label: "Las tres formas distintas", words: "go → went → gone, see → saw → seen, take → took → taken, write → wrote → written, eat → ate → eaten, be → was/were → been" },
+            { label: "La -ed tiene tres sonidos", words: "/t/ worked, /d/ played, /ɪd/ wanted" },
+          ],
+        },
+        {
+          term: "-ing o to después de un verbo (verb + -ing or to)",
+          definition: "Cuando un verbo va después de otro, el primero decide la forma del segundo: -ing o to + verbo. Algunos verbos aceptan las dos, a veces con un cambio de significado.",
+          example: "I enjoy reading. I want to read. (no «I enjoy to read»)",
+          groups: [
+            { label: "Verbo + -ing", words: "enjoy, finish, mind, avoid, suggest, keep, practice, consider, can't stand" },
+            { label: "Verbo + to", words: "want, need, decide, hope, plan, learn, agree, promise, would like" },
+            { label: "Las dos, mismo significado", words: "like, love, hate, start, begin, continue" },
+            { label: "Las dos, distinto significado", words: "stop, remember, forget, try: I stopped smoking (dejé de fumar). I stopped to smoke (paré para fumar)." },
+          ],
+        },
+        {
+          term: "Verbos de estado (stative verbs)",
+          definition: "Verbos que expresan estados, no acciones: pensamientos, sentimientos, sentidos y posesión. Normalmente no se usan en los tiempos continuos.",
+          example: "I know the answer (no «I am knowing»). She wants a coffee. This bag belongs to me.",
+          groups: [
+            { label: "Pensar", words: "know, believe, understand, remember, mean, think (= creer)" },
+            { label: "Sentimientos", words: "like, love, hate, want, need, prefer" },
+            { label: "Sentidos y apariencia", words: "seem, look (= parecer), sound, taste, smell" },
+            { label: "Tener y ser", words: "have (= poseer), own, belong, contain, cost, be" },
+          ],
+        },
+        { term: "Used to y would (used to and would)", definition: "Used to + verbo expresa hábitos y estados del pasado que ya no son ciertos. Would también se usa para acciones repetidas en el pasado, pero no para estados. En español suele corresponder al imperfecto (solía, -aba). No se debe confundir con be used to + -ing (estar acostumbrado a).", example: "I used to live in Lima. As a child, I would visit my grandmother every Sunday. I'm used to getting up early." },
       ],
     },
     {
@@ -127,11 +201,41 @@ export const grammar: Dictionary["grammar"] = {
       intro: "Cómo encajan las partes principales de una oración.",
       items: [
         { term: "Sujeto (subject)", definition: "La persona o cosa que realiza la acción del verbo. En inglés siempre se necesita sujeto, aunque en español se omita.", example: "Ana reads. It is raining. (Llueve.)" },
+        { term: "Concordancia sujeto-verbo (subject-verb agreement)", definition: "El verbo debe concordar con su sujeto. En el present simple, un sujeto en tercera persona del singular (he, she, it, o una persona o cosa) lleva -s; be y have tienen formas propias (is, has).", example: "She works. My brother lives in Lima. He has a car. The students are here. (no «she work» ni «he have»)" },
         { term: "Complemento directo (direct object)", definition: "La persona o cosa que recibe la acción del verbo. Responde a «¿qué?» o «¿a quién?» después del verbo.", example: "Ana reads books. I called my mother." },
         { term: "Complemento indirecto (indirect object)", definition: "La persona que recibe el complemento directo, o para quien es la acción. Va antes del complemento directo, o después con «to» o «for». Algunos verbos, como explain, say y describe, siempre necesitan «to».", example: "She gave me the book. / She gave the book to me. Explain it to me (no «explain me»)." },
+        { term: "Verbos transitivos e intransitivos (transitive and intransitive verbs)", definition: "Un verbo transitivo necesita un complemento directo; uno intransitivo no lo lleva. Algunos verbos pueden ser las dos cosas.", example: "She bought a car (transitivo). He arrived late (intransitivo). I'm reading. / I'm reading a book. (los dos)" },
+        { term: "Verbos copulativos y atributo (linking verbs and complements)", definition: "Un verbo copulativo, como be, seem, become, look o feel, une el sujeto con una palabra que lo describe o lo nombra: el atributo. Después de un verbo copulativo va un adjetivo, no un adverbio.", example: "She is a teacher. He seems tired. You look great (no «greatly»). It got cold." },
         { term: "Orden de las palabras (word order)", definition: "Las oraciones en inglés suelen seguir el orden sujeto, verbo, objeto, y ese orden casi nunca cambia.", example: "She speaks English very well." },
+        {
+          term: "Tipos de oración (sentence types)",
+          definition: "Una oración puede ser simple, compuesta o compleja, según sus cláusulas.",
+          example: "I'm tired. / I'm tired, so I'm going home. / I'm going home because I'm tired.",
+          groups: [
+            { label: "Simple: una cláusula principal", words: "I study English every day." },
+            { label: "Compuesta: dos cláusulas principales unidas con and, but, or o so", words: "I study English, but my sister studies French." },
+            { label: "Compleja: una cláusula principal y una subordinada", words: "I study English because I want a better job." },
+          ],
+        },
         { term: "Voz activa y pasiva (active and passive voice)", definition: "Activa: el sujeto hace la acción. Pasiva: el sujeto la recibe.", example: "Jose corrected the test. / The test was corrected." },
         { term: "Estilo directo e indirecto (direct and reported speech)", definition: "El estilo directo cita las palabras exactas; el indirecto cuenta lo que alguien dijo.", example: "\"I'm tired,\" she said. / She said she was tired." },
+      ],
+    },
+    {
+      title: "Preguntas",
+      intro: "Cómo hacer preguntas en inglés. En la mayoría de las preguntas, un verbo auxiliar va antes del sujeto.",
+      items: [
+        { term: "Preguntas de sí o no (yes/no questions)", definition: "Preguntas que se responden con sí o no. El verbo auxiliar (be, do, have o un modal) va antes del sujeto; en el present simple y el past simple se agrega do, does o did. Las respuestas cortas repiten el auxiliar.", example: "Are you tired? Do you speak English? Can she swim? — Yes, I do. / No, she can't." },
+        {
+          term: "Preguntas con wh- (wh- questions)",
+          definition: "Preguntas con una palabra interrogativa. El orden es palabra interrogativa + auxiliar + sujeto + verbo. Cuando la palabra interrogativa es el sujeto, no se usa do.",
+          example: "Where do you live? What are you doing? Who called you? (no «Who did call you?»)",
+          groups: [
+            { label: "Palabras interrogativas", words: "what, which, who, whose, where, when, why, how" },
+            { label: "Con how", words: "how much, how many, how long, how often, how old, how far" },
+          ],
+        },
+        { term: "Preguntas coletilla (question tags)", definition: "Una pregunta corta al final de la oración para confirmar algo o pedir acuerdo, como «¿verdad?» o «¿no?». Una oración afirmativa lleva una coletilla negativa, y una negativa lleva una afirmativa.", example: "It's cold, isn't it? You live in Cusco, don't you? She can't swim, can she?" },
       ],
     },
     {
@@ -144,9 +248,11 @@ export const grammar: Dictionary["grammar"] = {
         { term: "His, her y their", definition: "En español «su» depende de la cosa poseída; en inglés his, her y their dependen del dueño.", example: "Juan and his sister. Ana and her brother. The students and their teacher." },
         { term: "Preguntas y negaciones con do", definition: "En el present simple y el past simple, las preguntas y las negaciones necesitan do, does o did. El español solo cambia la entonación o añade «no».", example: "Do you like coffee? (no «You like coffee?») I don't like it. (no «I no like it.»)" },
         { term: "Be, no have", definition: "Algunas expresiones que llevan «tener» en español usan be en inglés: la edad, el hambre, la sed, el frío, el calor, tener razón y tener miedo.", example: "I am 25 (no «I have 25 years»). I'm hungry. You're right. Are you cold?" },
+        { term: "There is y there are", definition: "«Hay» tiene varias formas en inglés: there is para una cosa o un sustantivo incontable, there are para plurales. En pasado es there was / there were. No se usa have.", example: "There is a bank near here. (Hay un banco cerca.) There are many people here (no «there is many people» ni «have many people»). There were two books on the table. (Había dos libros en la mesa.)" },
         { term: "Una sola negación", definition: "El inglés estándar usa una sola negación por cláusula; el español puede usar varias.", example: "I don't have anything. / I have nothing. (no «I don't have nothing»)" },
         { term: "-ing en vez del infinitivo", definition: "Después de una preposición, y cuando un verbo es el sujeto, el inglés usa la forma -ing donde el español usa el infinitivo.", example: "before going (antes de ir). Swimming is good exercise. (Nadar es buen ejercicio.)" },
         { term: "Present perfect para algo que continúa", definition: "Para algo que empezó en el pasado y sigue ahora, el inglés usa el present perfect con for o since, no el presente.", example: "I have lived here for two years. (Vivo aquí desde hace dos años.) No «I live here since 2024.»" },
+        { term: "For, since y ago", definition: "«Hace» tiene tres versiones en inglés. For + un periodo de tiempo y since + un punto de inicio van con el present perfect, para algo que continúa; ago va con el past simple, para algo terminado.", example: "I have lived here for three years / since 2023. (Vivo aquí desde hace tres años / desde 2023.) I arrived three years ago. (Llegué hace tres años.)" },
         { term: "Sustantivos incontables", definition: "Algunos sustantivos que son contables en español son incontables en inglés: no tienen plural ni llevan a o an.", example: "information, advice, furniture, news, homework: some advice (no «an advice» ni «advices»)" },
         { term: "Un verbo en español, dos en inglés", definition: "Algunos verbos comunes del español se traducen con verbos distintos según el significado.", example: "hacer → make (a cake) / do (homework); decir → say (something) / tell (someone); llevar → take / bring / wear" },
         { term: "People es plural", definition: "People es plural en inglés, aunque no termine en -s.", example: "People are friendly here. (no «people is»)" },
