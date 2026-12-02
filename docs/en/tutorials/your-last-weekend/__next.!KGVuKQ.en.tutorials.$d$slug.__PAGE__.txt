@@ -1,0 +1,118 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T1c10,<p>Answer each question in a full sentence.</p>
+<ul>
+<li>What did you do yesterday evening?</li>
+<li>What do you usually do on weekends?</li>
+<li>Where did you go on your last vacation?</li>
+</ul>
+<h2>Grammar goal</h2>
+<p>You will be able to use the past simple to talk about finished actions.</p>
+<ul>
+<li><strong>Regular verbs</strong> add -ed.<br><em>walk → walked, arrive → arrived, study → studied</em></li>
+<li><strong>Irregular verbs</strong> have their own past form.<br><em>go → went, see → saw, eat → ate, buy → bought, have → had</em></li>
+<li><strong>Negatives:</strong> <em>didn&#39;t</em> + base form.<br><em>We didn&#39;t swim.</em> (not <em>didn&#39;t swam</em>)</li>
+<li><strong>Questions and short answers:</strong> <em>Did</em> + subject + base form.<br><em>Did you go out? Yes, I did. / No, I didn&#39;t.</em></li>
+<li><strong>Wh- questions:</strong> question word + <em>did</em> + subject + base form.<br><em>Where did you go? What did you eat?</em></li>
+<li><strong>Time words:</strong><br><em>last weekend, yesterday, on Saturday, two days ago</em></li>
+</ul>
+<p>See <a href="/en/grammar/past-simple/">past simple</a> and <a href="/en/grammar/regular-and-irregular-verbs/">regular and irregular verbs</a>.</p>
+<h2>Conversation goal</h2>
+<p>You will be able to tell someone about your last weekend and ask about theirs.</p>
+<h3>1. Luis&#39;s weekend</h3>
+<p>Read the text, then answer each question in a full sentence.</p>
+<blockquote>
+<p>Last weekend I <strong>went</strong> to Paracas with my sister. We <strong>left</strong> Lima early on Saturday and <strong>arrived</strong> at ten. In the afternoon we <strong>took</strong> a boat to the Ballestas Islands and <strong>saw</strong> sea lions and penguins. In the evening we <strong>ate</strong> fish at a small restaurant near the beach. On Sunday it <strong>was</strong> very windy, so we <strong>didn&#39;t swim</strong>. We <strong>walked</strong> on the beach and <strong>bought</strong> some souvenirs. We <strong>got</strong> home late, but we <strong>had</strong> a great time.</p>
+</blockquote>
+<p>a) Who did Luis go with?<br>b) What did they see on the boat trip?<br>c) Did they swim on Sunday? Why not?<br>d) What did they buy?</p>
+<details>
+<summary>Answers</summary><p>a) He went with his sister.<br>b) They saw sea lions and penguins.<br>c) No, they didn&#39;t. It was very windy.<br>d) They bought some souvenirs.</p>
+</details><h3>2. Regular or irregular?</h3>
+<p>Find the past forms in the text. Which are regular (-ed) and which are irregular?</p>
+<details>
+<summary>Answers</summary><p>Regular: arrived, walked<br>Irregular: went (go), left (leave), took (take), saw (see), ate (eat), was (be), bought (buy), got (get), had (have)</p>
+</details><h3>3. Past forms</h3>
+<p>Say each sentence with the past simple.</p>
+<p>a) On Saturday I ___ (play) soccer with my friends.<br>b) We ___ (go) to the market in the morning.<br>c) My mother ___ (make) lunch for the family.<br>d) I ___ (watch) a movie on Sunday night.<br>e) They ___ (see) a concert in the park.<br>f) She ___ (study) for her exam.</p>
+<details>
+<summary>Answers</summary><p>a) played · b) went · c) made · d) watched · e) saw · f) studied</p>
+</details><h3>4. Negatives and questions</h3>
+<p>Make each sentence negative, then make a question.</p>
+<p>a) You went to the beach.<br>b) She bought a new phone.<br>c) They ate at a restaurant.<br>d) He saw the game.</p>
+<details>
+<summary>Answers</summary><p>a) You didn&#39;t go to the beach. / Did you go to the beach?<br>b) She didn&#39;t buy a new phone. / Did she buy a new phone?<br>c) They didn&#39;t eat at a restaurant. / Did they eat at a restaurant?<br>d) He didn&#39;t see the game. / Did he see the game?</p>
+</details><h3>5. Wh- questions</h3>
+<p>Make a question with the word in brackets, then answer it from Luis&#39;s text.</p>
+<p>a) Luis went to Paracas. (Where)<br>b) They left Lima on Saturday. (When)<br>c) They arrived at ten. (What time)<br>d) They saw sea lions and penguins. (What)<br>e) They ate fish. (What)<br>f) His sister went with him. (Who)</p>
+<p>Careful with f): <em>Who</em> is the subject, so there&#39;s no <em>did</em>.</p>
+<details>
+<summary>Answers</summary><p>a) Where did Luis go? To Paracas.<br>b) When did they leave Lima? On Saturday.<br>c) What time did they arrive? At ten.<br>d) What did they see? Sea lions and penguins.<br>e) What did they eat? Fish.<br>f) Who went with Luis? His sister.</p>
+</details><h3>6. Correct the mistake</h3>
+<p>Say each sentence correctly.</p>
+<p>a) Did you went to the party?<br>b) I no went to work yesterday.<br>c) She buyed a new phone.<br>d) We goed to the beach.<br>e) They didn&#39;t saw the game.<br>f) Where you went last weekend?</p>
+<details>
+<summary>Answers</summary><p>a) Did you go to the party?<br>b) I didn&#39;t go to work yesterday.<br>c) She bought a new phone.<br>d) We went to the beach.<br>e) They didn&#39;t see the game.<br>f) Where did you go last weekend?</p>
+</details><h3>7. A weekend at home</h3>
+<p>Complete the text with the words in the box, then read it aloud.</p>
+<p><strong>cleaned · cooked · met · stayed · visited · watched</strong></p>
+<p>Last weekend I (1) _____ at home in Lima. On Saturday morning I (2) _____ the whole house. In the afternoon I (3) _____ my grandmother, and we (4) _____ a movie together. On Sunday I (5) _____ lomo saltado for my family, and in the evening I (6) _____ a friend for coffee.</p>
+<details>
+<summary>Answers</summary><p>1 stayed · 2 cleaned · 3 visited · 4 watched · 5 cooked · 6 met</p>
+</details><h3>8. Pronunciation: -ed</h3>
+<p>-ed has three sounds. Most of the time it doesn&#39;t add a syllable: <em>walked</em> is &quot;walkt&quot;, one syllable. Only after t and d is it an extra syllable: <em>want-ed</em>.</p>
+<p>Say each verb, then say which sound it has: /t/, /d/ or /ɪd/.</p>
+<p><strong>arrived · cleaned · cooked · needed · played · visited · walked · wanted · watched</strong></p>
+<details>
+<summary>Answers</summary><p>/t/: cooked, walked, watched<br>/d/: arrived, cleaned, played<br>/ɪd/: needed, visited, wanted</p>
+</details><h3>9. Talk about you</h3>
+<p>Answer each question in full sentences, with one detail.</p>
+<ul>
+<li>What did you do last weekend?</li>
+<li>Where did you go, and who did you go with?</li>
+<li>What did you eat?</li>
+<li>What didn&#39;t you do that you wanted to do?</li>
+<li>What was the best part of your weekend?</li>
+<li>Who did you talk to on Sunday?</li>
+</ul>
+<h3>10. Check yourself</h3>
+<p>a) <em>Last weekend</em> is finished: past simple or present?<br>b) After <em>did</em> or <em>didn&#39;t</em>: <em>go</em> or <em>went</em>?<br>c) <em>Walked</em>: one syllable or two?</p>
+<details>
+<summary>Answers</summary><p>a) Past simple: <em>I went to the beach last weekend.</em><br>b) <em>go</em>: <em>Did you go? I didn&#39;t go.</em><br>c) One: &quot;walkt&quot;.</p>
+</details><p><strong>Remember:</strong></p>
+<ul>
+<li>Regular verbs add -ed; irregular verbs have their own past form (<em>go → went</em>).</li>
+<li>Questions and negatives: <em>did / didn&#39;t</em> + base form.</li>
+<li>-ed adds a syllable only after t and d.</li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/tutorials/","className":"underline hover:opacity-80","children":"← Tutorials"}]}],["$","header",null,{"className":"mb-8","children":[false,["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Talk about your last weekend using the past simple, with regular and irregular verbs and questions with \"did\""}],[["$","div",null,{"className":"flex flex-col gap-1.5 text-sm mb-3","children":[["$","p","Level",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Level",":"]}],[["$","span","A2 Elementary",{"title":"You can talk about your daily life, your family and where you live in simple sentences.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"A2 Elementary"}]]]}],["$","p","Topic",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Topic",":"]}],[["$","span","Free time",{"title":"Weekends, hobbies, sports and going out.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Free time"}],["$","span","Travel and vacations",{"title":"Trips, tours, hotels and getting around.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Travel and vacations"}]]]}]]}],["$","p",null,{"className":"text-lg","children":"Read about Luis's weekend in Paracas, practice the past simple with regular and irregular verbs, then tell someone about your own weekend."}],["$","div",null,{"className":"mt-3 flex flex-col gap-2","children":[["$","p",null,{"children":["Covers",":"," ",[["$","span","past-simple",{"children":[false,["$","$L10",null,{"href":"/en/grammar/past-simple/","className":"underline hover:opacity-80","children":"Past simple"}]]}],["$","span","regular-and-irregular-verbs",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/regular-and-irregular-verbs/","className":"underline hover:opacity-80","children":"Regular and irregular verbs"}]]}],["$","span","questions-and-negatives-with-do",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/questions-and-negatives-with-do/","className":"underline hover:opacity-80","children":"Questions and negatives with do"}]]}]]]}],[["$","p","Time",{"children":["Time",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"about 60 minutes"}}]]}],["$","p","Target language",{"children":["Target language",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"the past simple: regular verbs (-ed), common irregular verbs, and questions and negatives with <em>did</em>"}}]]}]],["$","div",null,{"children":[["$","p",null,{"children":["Watch out for",":"]}],["$","ul",null,{"className":"mt-1 flex flex-col gap-2 pl-4","children":[["$","li","0",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Did you went?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Did you go?</em>"}}]," ✓"]}]]}],["$","li","1",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I no went.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I didn&#39;t go.</em>"}}]," ✓"]}]]}],["$","li","2",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>walk-ed</em> (two syllables)"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>walked</em> (one syllable: &quot;walkt&quot;)"}}]," ✓"]}]]}]]}]]}]]}]]]}],false,["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"your-last-weekend","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"tutorials","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Talk about your last weekend using the past simple, with regular and irregular verbs and questions with \"did\" | Collas English"}],["$","meta","1",{"name":"description","content":"Read about Luis's weekend in Paracas, practice the past simple with regular and irregular verbs, then tell someone about your own weekend."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/tutorials/your-last-weekend/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/tu-ultimo-fin-de-semana/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/your-last-weekend/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/tu-ultimo-fin-de-semana/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"gVtvzlK7M0OJWZKlT62SM"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Talk about your last weekend using the past simple, with regular and irregular verbs and questions with \\\"did\\\"\",\"description\":\"Read about Luis's weekend in Paracas, practice the past simple with regular and irregular verbs, then tell someone about your own weekend.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/tutorials/your-last-weekend/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

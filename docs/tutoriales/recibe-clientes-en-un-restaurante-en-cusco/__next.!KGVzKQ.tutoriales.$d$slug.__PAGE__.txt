@@ -1,0 +1,161 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:"$Sreact.suspense"
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/tutoriales/","className":"underline hover:opacity-80","children":"← Tutoriales"}]}],["$","header",null,{"className":"mb-8","children":[false,["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Recibe a clientes en un restaurante en Cusco con frases corteses como «Would you like…?» y «Can I…?», «here is» y «here are», y precios"}],[["$","div",null,{"className":"flex flex-col gap-1.5 text-sm mb-3","children":[["$","p","Nivel",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Nivel",":"]}],[["$","span","A1 Principiante",{"title":"Puedes usar frases de todos los días, presentarte y hacer preguntas sencillas.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"A1 Principiante"}]]]}],["$","p","Tema",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Tema",":"]}],[["$","span","Restaurantes y comida",{"title":"Pedir, cocinar y hablar de comida.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Restaurantes y comida"}],["$","span","Trabajo",{"title":"Empleos, el lugar de trabajo, reuniones y hablar con colegas.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Trabajo"}]]]}]]}],["$","p",null,{"className":"text-lg","children":"Lee una conversación en un restaurante cerca de la Plaza de Armas, practica ofrecimientos, pedidos y precios, y luego actúa la atención a turistas desde la bienvenida hasta la cuenta."}],["$","div",null,{"className":"mt-3 flex flex-col gap-2","children":[["$","p",null,{"children":["Trata sobre",":"," ",[["$","span","imperativo",{"children":[false,["$","$Le",null,{"href":"/gramatica/imperativo/","className":"underline hover:opacity-80","children":"Imperativo"}]]}],["$","span","verbos-modales",{"children":[" · ",["$","$Le",null,{"href":"/gramatica/verbos-modales/","className":"underline hover:opacity-80","children":"Verbos modales"}]]}],["$","span","preguntas-de-si-o-no",{"children":[" · ",["$","$Le",null,{"href":"/gramatica/preguntas-de-si-o-no/","className":"underline hover:opacity-80","children":"Preguntas de sí o no"}]]}]]]}],[["$","p","Tiempo",{"children":["Tiempo",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"unos 60 minutos"}}]]}],["$","p","Lenguaje",{"children":["Lenguaje",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"frases corteses (<em>Good evening. Table for two? Follow me, please.</em>), ofrecimientos con <em>Would you like…?</em>, pedidos con <em>Can I…?</em> y <em>Can you…?</em>, <em>here is / here are</em> y precios (<em>That&#39;s 45.</em>)"}}]]}]],["$","div",null,{"children":[["$","p",null,{"children":["Cuidado con",":"]}],["$","ul",null,{"className":"mt-1 flex flex-col gap-2 pl-4","children":[["$","li","0",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>You want water?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Would you like some water?</em>"}}]," ✓"]}]]}],["$","li","1",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Is 45.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>It&#39;s 45.</em>"}}]," ✓"]}]]}],["$","li","2",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Here is your drinks.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Here are your drinks.</em>"}}]," ✓"]}]]}],["$","li","3",{"children":"$Lf"}]]}]]}]]}]]]}],false,"$L10",false,"$L11"]}],null,"$L12"]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"recibe-clientes-en-un-restaurante-en-cusco","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"tutoriales","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Recibe a clientes en un restaurante en Cusco con frases corteses como «Would you like…?» y «Can I…?», «here is» y «here are», y precios | Collas English"}],["$","meta","1",{"name":"description","content":"Lee una conversación en un restaurante cerca de la Plaza de Armas, practica ofrecimientos, pedidos y precios, y luego actúa la atención a turistas desde la bienvenida hasta la cuenta."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L19","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"gVtvzlK7M0OJWZKlT62SM"}
+1e:I[97367,["$4"],"OutletBoundary"]
+f:["$","span",null,{"dangerouslySetInnerHTML":{"__html":"Di <em>fifteen</em> y <em>fifty</em> con claridad: fif-TEEN, FIF-ty."}}]
+1d:T248a,<p>Responde cada pregunta en inglés, con una oración completa.</p>
+<ul>
+<li>What is your job?</li>
+<li>Where do you work?</li>
+<li>Do tourists come to your restaurant? Where are they from?</li>
+</ul>
+<h2>Objetivo de gramática</h2>
+<p>Vas a poder recibir a los clientes, ofrecerles comida y bebidas, y decir los precios.</p>
+<ul>
+<li><strong>Instrucciones corteses:</strong> verbo + <em>please</em>.<br><em>Follow me, please. Sit here, please.</em> (Sígame, por favor. Siéntese aquí, por favor.)</li>
+<li><strong>Ofrecimientos:</strong> <em>Would you like…?</em> (¿Desea…? ¿Le gustaría…?)<br><em>Would you like some water? Would you like to see the menu?</em></li>
+<li><strong>Pedidos:</strong> <em>Can I…?</em> (lo hago yo) / <em>Can you…?</em> (lo hace usted).<br><em>Can I take your order? Can you wait five minutes, please?</em></li>
+<li><strong>Respuestas cortas:</strong> <em>Yes, please. / No, thank you. / Yes, of course.</em></li>
+<li><strong>Here is</strong> para una cosa, <strong>here are</strong> para dos o más (Aquí tiene…).<br><em>Here is the menu. Here are your drinks.</em></li>
+<li><strong>Precios:</strong> <em>It&#39;s… / That&#39;s…</em> (Es… / Son…)<br><em>The soup is 18. That&#39;s 95, please.</em></li>
+</ul>
+<p>Mira <a href="/gramatica/imperativo/">imperativo</a>, <a href="/gramatica/verbos-modales/">verbos modales</a> y <a href="/gramatica/preguntas-de-si-o-no/">preguntas de sí o no</a>.</p>
+<h2>Objetivo de conversación</h2>
+<p>Vas a poder recibir a turistas, tomar un pedido sencillo y entregarles la cuenta.</p>
+<h3>1. El restaurante de Rosa</h3>
+<p>Rosa es mesera en un restaurante cerca de la Plaza de Armas de Cusco. Lee la conversación y luego responde cada pregunta en inglés, con una oración completa.</p>
+<blockquote>
+<p><strong>Rosa:</strong> Good evening! Welcome. Table for two?<br><strong>Tourist 1:</strong> Yes, please.<br><strong>Rosa:</strong> Follow me, please… Here is the menu. Would you like something to drink?<br><strong>Tourist 1:</strong> Yes. Can I have a coca tea, please?<br><strong>Rosa:</strong> Of course. And for you?<br><strong>Tourist 2:</strong> A chicha morada, please.<br><strong>Rosa:</strong> Here are your drinks. Are you ready to order?<br><strong>Tourist 1:</strong> Yes. Can I have the alpaca steak, please?<br><strong>Tourist 2:</strong> And the quinoa soup for me, please.<br><strong>Rosa:</strong> Very good… Here is your food. Enjoy your meal!<br><strong>Tourist 1:</strong> Thank you! … Can we have the bill, please?<br><strong>Rosa:</strong> Of course. Here you are. That&#39;s 77, please.<br><strong>Tourist 1:</strong> Can I pay by card?<br><strong>Rosa:</strong> Yes, of course. Thank you very much. Have a nice evening!</p>
+</blockquote>
+<p><em>(Rosa: ¡Buenas noches! Bienvenidos. ¿Mesa para dos? Turista 1: Sí, por favor. Rosa: Síganme, por favor… Aquí tienen la carta. ¿Desean algo de tomar? Turista 1: Sí. ¿Me trae un mate de coca, por favor? Rosa: Claro. ¿Y para usted? Turista 2: Una chicha morada, por favor. Rosa: Aquí tienen sus bebidas. ¿Ya están listos para pedir? Turista 1: Sí. ¿Me trae el lomo de alpaca, por favor? Turista 2: Y para mí la sopa de quinua, por favor. Rosa: Muy bien… Aquí tienen su comida. ¡Buen provecho! Turista 1: ¡Gracias! … ¿Nos trae la cuenta, por favor? Rosa: Claro. Aquí tiene. Son 77, por favor. Turista 1: ¿Puedo pagar con tarjeta? Rosa: Sí, claro. Muchas gracias. ¡Que tengan buena noche!)</em></p>
+<p>a) How many people are at the table?<br>b) What drinks do they order?<br>c) What food do they order?<br>d) How much is the bill?</p>
+<details>
+<summary>Respuestas</summary><p>a) There are two people at the table.<br>b) They order a coca tea and a chicha morada.<br>c) They order the alpaca steak and the quinoa soup.<br>d) The bill is 77.</p>
+</details><h3>2. ¿Mesero o cliente?</h3>
+<p>Lee cada oración. Di quién la dice: el mesero o el cliente.</p>
+<p>a) Table for two?<br>b) Can we have the bill, please?<br>c) Would you like something to drink?<br>d) Can I pay by card?<br>e) Enjoy your meal!<br>f) Are you ready to order?</p>
+<details>
+<summary>Respuestas</summary><p>a) mesero · b) cliente · c) mesero · d) cliente · e) mesero · f) mesero</p>
+</details><h3>3. Precios</h3>
+<p>Di cada precio en palabras, en inglés.</p>
+<p>a) 15<br>b) 50<br>c) 12<br>d) 38<br>e) 77<br>f) 120</p>
+<details>
+<summary>Respuestas</summary><p>a) fifteen · b) fifty · c) twelve · d) thirty-eight · e) seventy-seven · f) a hundred and twenty (o one hundred twenty)</p>
+</details><h3>4. Would you like…?</h3>
+<p>Haz un ofrecimiento con <em>Would you like</em>.</p>
+<p>a) some water<br>b) the menu<br>c) a table by the window<br>d) dessert<br>e) more bread<br>f) the bill</p>
+<details>
+<summary>Respuestas</summary><p>a) Would you like some water? · b) Would you like the menu? · c) Would you like a table by the window? · d) Would you like dessert? · e) Would you like more bread? · f) Would you like the bill?</p>
+</details><h3>5. ¿Can I…? o ¿Can you…?</h3>
+<p>Di cada pregunta con <em>Can I</em> o <em>Can you</em>.</p>
+<p>a) El mesero: &quot;___ take your order?&quot;<br>b) El cliente: &quot;___ bring me some water, please?&quot;<br>c) El cliente: &quot;___ pay by card?&quot;<br>d) El mesero: &quot;___ wait five minutes, please?&quot;<br>e) El mesero: &quot;___ help you?&quot;<br>f) El mesero: &quot;___ spell your name, please?&quot;</p>
+<details>
+<summary>Respuestas</summary><p>a) Can I · b) Can you · c) Can I · d) Can you · e) Can I · f) Can you</p>
+</details><h3>6. ¿Here is o here are?</h3>
+<p>Di cada oración con <em>here is</em> o <em>here are</em>.</p>
+<p>a) ___ the menu.<br>b) ___ your drinks.<br>c) ___ your soup.<br>d) ___ the bill.<br>e) ___ your forks and knives.<br>f) ___ your change.</p>
+<details>
+<summary>Respuestas</summary><p>a) Here is · b) Here are · c) Here is · d) Here is · e) Here are · f) Here is</p>
+</details><h3>7. Corrige el error</h3>
+<p>Di cada oración correctamente.</p>
+<p>a) You want water?<br>b) Is 45.<br>c) Can I to take your order?<br>d) Here is your drinks.<br>e) Do you can wait, please?<br>f) Would you like drink something?</p>
+<details>
+<summary>Respuestas</summary><p>a) Would you like some water? · b) It&#39;s 45. · c) Can I take your order? · d) Here are your drinks. · e) Can you wait, please? · f) Would you like something to drink?</p>
+</details><h3>8. Palabras del restaurante</h3>
+<p>Completa el texto con las palabras del recuadro y luego léelo en voz alta.</p>
+<p><strong>bill · dessert · drink · menu · table · waiter</strong></p>
+<p>Mario is a (1) _____ at a restaurant in San Blas, in Cusco. When guests arrive, he finds them a (2) _____ and gives them the (3) _____. First, they order a (4) _____, usually coca tea. After the meal, many guests have a (5) _____, and at the end Mario brings the (6) _____.</p>
+<details>
+<summary>Respuestas</summary><p>1 waiter (mesero) · 2 table (mesa) · 3 menu (carta) · 4 drink (bebida) · 5 dessert (postre) · 6 bill (cuenta)</p>
+</details><h3>9. Pronunciación: -teen y -ty</h3>
+<p>Los turistas suelen confundir <em>fifteen</em> y <em>fifty</em>. En los números con <em>-teen</em>, di fuerte el final: fif-<strong>TEEN</strong>. En los números con <em>-ty</em>, di fuerte el inicio: <strong>FIF</strong>-ty.</p>
+<p>Di cada par tres veces.</p>
+<p>a) thirteen · thirty<br>b) fourteen · forty<br>c) fifteen · fifty<br>d) sixteen · sixty<br>e) eighteen · eighty<br>f) nineteen · ninety</p>
+<h3>10. Juego de roles</h3>
+<p>Trabaja con un compañero. Uno es el mesero y el otro, el turista, y luego cambian de papel. Usen la carta.</p>
+<table>
+<thead>
+<tr>
+<th>Food and drinks</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Quinoa soup</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Chicken with rice</td>
+<td>32</td>
+</tr>
+<tr>
+<td>Alpaca steak</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Trout with potatoes</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Fruit salad</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Coca tea</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Chicha morada</td>
+<td>8</td>
+</tr>
+</tbody></table>
+<p>Recibe al cliente, ofrécele una bebida, toma el pedido, trae la comida (<em>Here is… / Here are…</em>) y entrega la cuenta con el total.</p>
+<h3>11. Habla de ti</h3>
+<p>Responde cada pregunta en inglés, con oraciones completas y un detalle.</p>
+<ul>
+<li>What is your job, and what do you do every day?</li>
+<li>What food does your restaurant have?</li>
+<li>What is the most popular dish?</li>
+<li>What do tourists like to drink?</li>
+<li>How much is your favorite dish?</li>
+<li>What do you say when guests arrive?</li>
+</ul>
+<h3>12. Compruébalo</h3>
+<p>a) ¿Qué es más cortés: <em>You want water?</em> o <em>Would you like some water?</em><br>b) ¿<em>Here is</em> o <em>here are</em> your drinks?<br>c) 50: ¿<em>fifteen</em> o <em>fifty</em>?</p>
+<details>
+<summary>Respuestas</summary><p>a) <em>Would you like some water?</em><br>b) <em>Here are your drinks</em>: <em>drinks</em> es plural.<br>c) <em>Fifty</em>: di fuerte el inicio, <strong>FIF</strong>-ty.</p>
+</details><p><strong>Recuerda:</strong></p>
+<ul>
+<li>Ofrece con <em>Would you like…?</em>; pide con <em>Can I…? / Can you…?</em></li>
+<li><em>Here is</em> para una cosa, <em>here are</em> para dos o más.</li>
+<li>Precios: <em>It&#39;s… / That&#39;s…</em></li>
+</ul>
+10:["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$1d"}}]
+11:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Recibe a clientes en un restaurante en Cusco con frases corteses como «Would you like…?» y «Can I…?», «here is» y «here are», y precios\",\"description\":\"Lee una conversación en un restaurante cerca de la Plaza de Armas, practica ofrecimientos, pedidos y precios, y luego actúa la atención a turistas desde la bienvenida hasta la cuenta.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/\"}"}}]
+12:["$","$L1e",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1c:true
+9:300
+1f:null
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+13:"$undefined"

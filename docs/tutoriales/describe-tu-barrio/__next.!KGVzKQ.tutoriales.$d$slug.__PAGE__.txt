@@ -1,0 +1,115 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T1e4d,<p>Responde cada pregunta en inglés, con una oración completa.</p>
+<ul>
+<li>Where do you live?</li>
+<li>Do you like your neighborhood? Why?</li>
+<li>What is your favorite place in your city?</li>
+</ul>
+<h2>Objetivo de gramática</h2>
+<p>Vas a poder usar <em>there is</em> y <em>there are</em> para decir qué hay en un lugar.</p>
+<ul>
+<li><strong>There is</strong> para una cosa o un sustantivo incontable.<br><em>There is a park. There is some water.</em></li>
+<li><strong>There are</strong> para dos o más.<br><em>There are two churches.</em></li>
+<li><strong>Negaciones:</strong> <em>there isn&#39;t</em> / <em>there aren&#39;t any</em>.<br><em>There isn&#39;t a cinema. There aren&#39;t any big stores.</em></li>
+<li><strong>Preguntas y respuestas cortas:</strong> <em>Is there…? / Are there any…?</em><br><em>Is there a bank? Yes, there is. / Are there any restaurants? No, there aren&#39;t.</em></li>
+<li><strong>No have:</strong> <em>hay</em> nunca es <em>have</em>.<br><em>There is a market.</em> (no <em>Have a market.</em>)</li>
+<li><strong>Palabras de lugar:</strong> <em>near</em> (cerca de), <em>next to</em> (al lado de), <em>across from</em> (frente a), <em>on my street</em> (en mi calle).<br><em>There is a bus stop next to the square.</em></li>
+</ul>
+<p>Mira <a href="/gramatica/there-is-y-there-are/">there is y there are</a>.</p>
+<h2>Objetivo de conversación</h2>
+<p>Vas a poder describir tu barrio y preguntarle a alguien por el suyo.</p>
+<h3>1. El barrio de Ana</h3>
+<p>Lee el texto y luego responde cada pregunta en inglés, con una oración completa.</p>
+<blockquote>
+<p>I live in Yanahuara, in Arequipa. It&#39;s a quiet neighborhood. <strong>There is</strong> a small square near my house, and <strong>there are</strong> two churches. <strong>There&#39;s</strong> a market on my street, so I buy fruit every morning. <strong>There are</strong> a lot of restaurants, but <strong>there isn&#39;t</strong> a cinema. <strong>There aren&#39;t</strong> any big stores here, but <strong>there is</strong> a bus stop next to the square, so the city center is very close.</p>
+</blockquote>
+<p><em>(Vivo en Yanahuara, en Arequipa. Es un barrio tranquilo. Hay una plazuela cerca de mi casa y hay dos iglesias. Hay un mercado en mi calle, así que compro fruta todas las mañanas. Hay muchos restaurantes, pero no hay cine. No hay tiendas grandes, pero hay un paradero al lado de la plaza, así que el centro está muy cerca.)</em></p>
+<p>a) Is there a market on Ana&#39;s street?<br>b) How many churches are there?<br>c) Is there a cinema?<br>d) Where is the bus stop?</p>
+<details>
+<summary>Respuestas</summary><p>a) Yes, there is. There&#39;s a market on her street.<br>b) There are two churches.<br>c) No, there isn&#39;t.<br>d) It&#39;s next to the square.</p>
+</details><h3>2. ¿Una o más?</h3>
+<p>Lee cada oración. Di por qué usa <em>is</em> o <em>are</em>.</p>
+<p>a) There is a small square near my house.<br>b) There are a lot of restaurants.<br>c) There isn&#39;t a cinema.<br>d) There aren&#39;t any big stores.</p>
+<details>
+<summary>Respuestas</summary><p>a) una plaza → <em>is</em><br>b) muchos restaurantes → <em>are</em><br>c) un cine → <em>isn&#39;t</em><br>d) más de una tienda → <em>aren&#39;t any</em></p>
+</details><h3>3. ¿Is o are?</h3>
+<p>Di cada oración con <em>is</em> o <em>are</em>.</p>
+<p>a) There ___ a pharmacy on my street.<br>b) There ___ three schools near my house.<br>c) There ___ a lot of people in the market.<br>d) There ___ a good restaurant next to the park.<br>e) There ___ two bus stops on this street.<br>f) There ___ some water in the bottle.</p>
+<details>
+<summary>Respuestas</summary><p>a) is · b) are · c) are (<em>people</em> es plural) · d) is · e) are · f) is (<em>water</em> es incontable)</p>
+</details><h3>4. Preguntas y respuestas cortas</h3>
+<p>Haz una pregunta con <em>Is there</em> o <em>Are there any</em> y luego respóndela sobre tu barrio.</p>
+<p>a) a bank<br>b) restaurants<br>c) a hospital<br>d) parks<br>e) a market<br>f) big stores</p>
+<details>
+<summary>Respuestas</summary><p>a) Is there a bank? · b) Are there any restaurants? · c) Is there a hospital? · d) Are there any parks? · e) Is there a market? · f) Are there any big stores?<br>Respuestas cortas: <em>Yes, there is. / No, there isn&#39;t. / Yes, there are. / No, there aren&#39;t.</em></p>
+</details><h3>5. Negaciones</h3>
+<p>Pon cada oración en negativo.</p>
+<p>a) There is a hospital.<br>b) There are some stores.<br>c) There is a cinema.<br>d) There are some parks.</p>
+<details>
+<summary>Respuestas</summary><p>a) There isn&#39;t a hospital. · b) There aren&#39;t any stores. · c) There isn&#39;t a cinema. · d) There aren&#39;t any parks.</p>
+</details><h3>6. Corrige el error</h3>
+<p>Di cada oración correctamente.</p>
+<p>a) Have a park near my house.<br>b) There is many people here.<br>c) There are a cinema?<br>d) Is a bank near here?<br>e) There aren&#39;t some stores.<br>f) There is two schools.</p>
+<details>
+<summary>Respuestas</summary><p>a) There is a park near my house. · b) There are many people here. · c) Is there a cinema? · d) Is there a bank near here? · e) There aren&#39;t any stores. · f) There are two schools.</p>
+</details><h3>7. Lugares</h3>
+<p>Completa el texto con las palabras del recuadro y luego léelo en voz alta.</p>
+<p><strong>bakery · bus stop · church · market · pharmacy · square</strong></p>
+<p>I live in San Blas, in Cusco. My street is small and very old. There is a (1) _____ on the corner, so I buy bread every morning. Next to it, there is a (2) _____ where I buy medicine. At the top of the street, there is a beautiful (3) _____ with an old (4) _____ in the middle. There isn&#39;t a big (5) _____ in San Blas, so I buy fruit in the city center. There is a (6) _____ near my house, but I usually walk.</p>
+<details>
+<summary>Respuestas</summary><p>1 bakery (panadería) · 2 pharmacy (farmacia) · 3 square (plaza) · 4 church (iglesia) · 5 market (mercado) · 6 bus stop (paradero)</p>
+</details><h3>8. Pronunciación: la <em>th</em> de <em>there</em></h3>
+<p><em>There</em> empieza con el sonido suave de <em>th</em> /ð/: pon la punta de la lengua entre los dientes. No es «der». <em>There&#39;s</em> suena como «therz», y <em>there are</em> se dice junto: «the-rar».</p>
+<p>Di cada oración tres veces, primero despacio y luego rápido.</p>
+<p>a) There&#39;s a park.<br>b) There are three churches.<br>c) Is there a bakery? Yes, there is.<br>d) There aren&#39;t any big stores.</p>
+<h3>9. Habla de ti</h3>
+<p>Responde cada pregunta en inglés, con oraciones completas y un detalle.</p>
+<ul>
+<li>What is there near your house?</li>
+<li>Is there a park in your neighborhood? What is it like?</li>
+<li>Are there any good restaurants? Which one do you like?</li>
+<li>Is there a market near you? What do you buy there?</li>
+<li>What isn&#39;t there in your neighborhood that you would like?</li>
+<li>Describe your street in three sentences.</li>
+</ul>
+<h3>10. Compruébalo</h3>
+<p>a) <em>People</em>: ¿<em>there is</em> o <em>there are</em>?<br>b) Después de <em>there aren&#39;t</em>, ¿usas <em>some</em> o <em>any</em>?<br>c) ¿Es correcto <em>Have a bank near here</em>?</p>
+<details>
+<summary>Respuestas</summary><p>a) <em>There are</em>: <em>people</em> es plural.<br>b) <em>any</em>: <em>There aren&#39;t any stores.</em><br>c) No: <em>There is a bank near here.</em></p>
+</details><p><strong>Recuerda:</strong></p>
+<ul>
+<li>Una cosa o un sustantivo incontable → <em>there is</em>; dos o más → <em>there are</em>.</li>
+<li>Preguntas: <em>Is there…? / Are there…?</em> Respuestas cortas: <em>Yes, there is. / No, there aren&#39;t.</em></li>
+<li>Nunca <em>have</em> para <em>hay</em>.</li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/tutoriales/","className":"underline hover:opacity-80","children":"← Tutoriales"}]}],["$","header",null,{"className":"mb-8","children":[false,["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Describe tu barrio con las frases «there is» y «there are»"}],[["$","div",null,{"className":"flex flex-col gap-1.5 text-sm mb-3","children":[["$","p","Nivel",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Nivel",":"]}],[["$","span","A1 Principiante",{"title":"Puedes usar frases de todos los días, presentarte y hacer preguntas sencillas.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"A1 Principiante"}],["$","span","A2 Básico",{"title":"Puedes hablar de tu vida diaria, tu familia y dónde vives con oraciones sencillas.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"A2 Básico"}]]]}],["$","p","Tema",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Tema",":"]}],[["$","span","Casa y barrio",{"title":"Donde vives: tu casa, tu calle y tu ciudad.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Casa y barrio"}]]]}]]}],["$","p",null,{"className":"text-lg","children":"Lee sobre el barrio de Ana en Arequipa, practica «there is» y «there are», y luego describe el lugar donde vives."}],["$","div",null,{"className":"mt-3 flex flex-col gap-2","children":[["$","p",null,{"children":["Trata sobre",":"," ",[["$","span","there-is-y-there-are",{"children":[false,["$","$Le",null,{"href":"/gramatica/there-is-y-there-are/","className":"underline hover:opacity-80","children":"There is y there are"}]]}],["$","span","plurales",{"children":[" · ",["$","$Le",null,{"href":"/gramatica/plurales/","className":"underline hover:opacity-80","children":"Plurales"}]]}],["$","span","preposicion",{"children":[" · ",["$","$Le",null,{"href":"/gramatica/preposicion/","className":"underline hover:opacity-80","children":"Preposición"}]]}]]]}],[["$","p","Tiempo",{"children":["Tiempo",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"unos 60 minutos"}}]]}],["$","p","Lenguaje",{"children":["Lenguaje",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>there is / there are</em> (afirmativa, negativa, preguntas y respuestas cortas) y las palabras de lugar <em>near, next to, across from</em>"}}]]}]],["$","div",null,{"children":[["$","p",null,{"children":["Cuidado con",":"]}],["$","ul",null,{"className":"mt-1 flex flex-col gap-2 pl-4","children":[["$","li","0",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Have a park.</em> (del español <em>hay</em>)"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>There is a park.</em>"}}]," ✓"]}]]}],["$","li","1",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>There is many people.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>There are many people.</em>"}}]," ✓"]}]]}]]}]]}]]}]]]}],false,["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"describe-tu-barrio","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"tutoriales","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Describe tu barrio con las frases «there is» y «there are» | Collas English"}],["$","meta","1",{"name":"description","content":"Lee sobre el barrio de Ana en Arequipa, practica «there is» y «there are», y luego describe el lugar donde vives."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/tutoriales/describe-tu-barrio/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/describe-tu-barrio/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/describe-your-neighborhood/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/describe-tu-barrio/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"gVtvzlK7M0OJWZKlT62SM"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Describe tu barrio con las frases «there is» y «there are»\",\"description\":\"Lee sobre el barrio de Ana en Arequipa, practica «there is» y «there are», y luego describe el lugar donde vives.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/tutoriales/describe-tu-barrio/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

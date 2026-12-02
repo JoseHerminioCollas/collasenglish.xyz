@@ -1,0 +1,116 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T1c1a,<p>Answer each question in a full sentence.</p>
+<ul>
+<li>Where do you live?</li>
+<li>Do you like your neighborhood? Why?</li>
+<li>What is your favorite place in your city?</li>
+</ul>
+<h2>Grammar goal</h2>
+<p>You will be able to use <em>there is</em> and <em>there are</em> to say what is in a place.</p>
+<ul>
+<li><strong>There is</strong> for one thing or an uncountable noun.<br><em>There is a park. There is some water.</em></li>
+<li><strong>There are</strong> for two or more.<br><em>There are two churches.</em></li>
+<li><strong>Negatives:</strong> <em>there isn&#39;t</em> / <em>there aren&#39;t any</em>.<br><em>There isn&#39;t a cinema. There aren&#39;t any big stores.</em></li>
+<li><strong>Questions and short answers:</strong> <em>Is there…? / Are there any…?</em><br><em>Is there a bank? Yes, there is. / Are there any restaurants? No, there aren&#39;t.</em></li>
+<li><strong>Not have:</strong> Spanish <em>hay</em> is never <em>have</em>.<br><em>There is a market.</em> (not <em>Have a market.</em>)</li>
+<li><strong>Place words:</strong> <em>near, next to, across from, on my street</em>.<br><em>There is a bus stop next to the square.</em></li>
+</ul>
+<p>See <a href="/en/grammar/there-is-and-there-are/">there is and there are</a>.</p>
+<h2>Conversation goal</h2>
+<p>You will be able to describe your neighborhood and ask someone about theirs.</p>
+<h3>1. Ana&#39;s neighborhood</h3>
+<p>Read the text, then answer each question in a full sentence.</p>
+<blockquote>
+<p>I live in Yanahuara, in Arequipa. It&#39;s a quiet neighborhood. <strong>There is</strong> a small square near my house, and <strong>there are</strong> two churches. <strong>There&#39;s</strong> a market on my street, so I buy fruit every morning. <strong>There are</strong> a lot of restaurants, but <strong>there isn&#39;t</strong> a cinema. <strong>There aren&#39;t</strong> any big stores here, but <strong>there is</strong> a bus stop next to the square, so the city center is very close.</p>
+</blockquote>
+<p>a) Is there a market on Ana&#39;s street?<br>b) How many churches are there?<br>c) Is there a cinema?<br>d) Where is the bus stop?</p>
+<details>
+<summary>Answers</summary><p>a) Yes, there is. There&#39;s a market on her street.<br>b) There are two churches.<br>c) No, there isn&#39;t.<br>d) It&#39;s next to the square.</p>
+</details><h3>2. One or more?</h3>
+<p>Read each sentence. Say why it uses <em>is</em> or <em>are</em>.</p>
+<p>a) There is a small square near my house.<br>b) There are a lot of restaurants.<br>c) There isn&#39;t a cinema.<br>d) There aren&#39;t any big stores.</p>
+<details>
+<summary>Answers</summary><p>a) one square → <em>is</em><br>b) many restaurants → <em>are</em><br>c) one cinema → <em>isn&#39;t</em><br>d) more than one store → <em>aren&#39;t any</em></p>
+</details><h3>3. Is or are?</h3>
+<p>Say each sentence with <em>is</em> or <em>are</em>.</p>
+<p>a) There ___ a pharmacy on my street.<br>b) There ___ three schools near my house.<br>c) There ___ a lot of people in the market.<br>d) There ___ a good restaurant next to the park.<br>e) There ___ two bus stops on this street.<br>f) There ___ some water in the bottle.</p>
+<details>
+<summary>Answers</summary><p>a) is · b) are · c) are (<em>people</em> is plural) · d) is · e) are · f) is (<em>water</em> is uncountable)</p>
+</details><h3>4. Questions and short answers</h3>
+<p>Make a question with <em>Is there</em> or <em>Are there any</em>, then answer it for your neighborhood.</p>
+<p>a) a bank<br>b) restaurants<br>c) a hospital<br>d) parks<br>e) a market<br>f) big stores</p>
+<details>
+<summary>Answers</summary><p>a) Is there a bank? · b) Are there any restaurants? · c) Is there a hospital? · d) Are there any parks? · e) Is there a market? · f) Are there any big stores?<br>Short answers: <em>Yes, there is. / No, there isn&#39;t. / Yes, there are. / No, there aren&#39;t.</em></p>
+</details><h3>5. Negatives</h3>
+<p>Make each sentence negative.</p>
+<p>a) There is a hospital.<br>b) There are some stores.<br>c) There is a cinema.<br>d) There are some parks.</p>
+<details>
+<summary>Answers</summary><p>a) There isn&#39;t a hospital. · b) There aren&#39;t any stores. · c) There isn&#39;t a cinema. · d) There aren&#39;t any parks.</p>
+</details><h3>6. Correct the mistake</h3>
+<p>Say each sentence correctly.</p>
+<p>a) Have a park near my house.<br>b) There is many people here.<br>c) There are a cinema?<br>d) Is a bank near here?<br>e) There aren&#39;t some stores.<br>f) There is two schools.</p>
+<details>
+<summary>Answers</summary><p>a) There is a park near my house. · b) There are many people here. · c) Is there a cinema? · d) Is there a bank near here? · e) There aren&#39;t any stores. · f) There are two schools.</p>
+</details><h3>7. Places</h3>
+<p>Complete the text with the words in the box, then read it aloud.</p>
+<p><strong>bakery · bus stop · church · market · pharmacy · square</strong></p>
+<p>I live in San Blas, in Cusco. My street is small and very old. There is a (1) _____ on the corner, so I buy bread every morning. Next to it, there is a (2) _____ where I buy medicine. At the top of the street, there is a beautiful (3) _____ with an old (4) _____ in the middle. There isn&#39;t a big (5) _____ in San Blas, so I buy fruit in the city center. There is a (6) _____ near my house, but I usually walk.</p>
+<details>
+<summary>Answers</summary><p>1 bakery · 2 pharmacy · 3 square · 4 church · 5 market · 6 bus stop</p>
+</details><h3>8. Pronunciation: the <em>th</em> in <em>there</em></h3>
+<p><em>There</em> starts with the soft <em>th</em> sound /ð/: put the tip of your tongue between your teeth. It isn&#39;t &quot;der&quot;. <em>There&#39;s</em> sounds like &quot;therz&quot;, and <em>there are</em> joins together: &quot;the-rare&quot;.</p>
+<p>Say each sentence three times, slowly, then fast.</p>
+<p>a) There&#39;s a park.<br>b) There are three churches.<br>c) Is there a bakery? Yes, there is.<br>d) There aren&#39;t any big stores.</p>
+<h3>9. Talk about you</h3>
+<p>Answer each question in full sentences, with one detail.</p>
+<ul>
+<li>What is there near your house?</li>
+<li>Is there a park in your neighborhood? What is it like?</li>
+<li>Are there any good restaurants? Which one do you like?</li>
+<li>Is there a market near you? What do you buy there?</li>
+<li>What isn&#39;t there in your neighborhood that you would like?</li>
+<li>Describe your street in three sentences.</li>
+</ul>
+<h3>10. Check yourself</h3>
+<p>a) <em>People</em>: <em>there is</em> or <em>there are</em>?<br>b) After <em>there aren&#39;t</em>, do you use <em>some</em> or <em>any</em>?<br>c) Is <em>Have a bank near here</em> correct?</p>
+<details>
+<summary>Answers</summary><p>a) <em>There are</em>: <em>people</em> is plural.<br>b) <em>any</em>: <em>There aren&#39;t any stores.</em><br>c) No: <em>There is a bank near here.</em></p>
+</details><p><strong>Remember:</strong></p>
+<ul>
+<li>One thing or an uncountable noun → <em>there is</em>; two or more → <em>there are</em>.</li>
+<li>Questions: <em>Is there…? / Are there…?</em> Short answers: <em>Yes, there is. / No, there aren&#39;t.</em></li>
+<li>Never <em>have</em> for <em>hay</em>.</li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/tutorials/","className":"underline hover:opacity-80","children":"← Tutorials"}]}],["$","header",null,{"className":"mb-8","children":[false,["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Describe your neighborhood using the phrases \"there is\" and \"there are\""}],[["$","div",null,{"className":"flex flex-col gap-1.5 text-sm mb-3","children":[["$","p","Level",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Level",":"]}],[["$","span","A1 Beginner",{"title":"You can use everyday phrases, introduce yourself and ask simple questions.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"A1 Beginner"}],["$","span","A2 Elementary",{"title":"You can talk about your daily life, your family and where you live in simple sentences.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"A2 Elementary"}]]]}],["$","p","Topic",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Topic",":"]}],[["$","span","Home and neighborhood",{"title":"Where you live: your home, your street and your city.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Home and neighborhood"}]]]}]]}],["$","p",null,{"className":"text-lg","children":"Read about Ana's neighborhood in Arequipa, practice \"there is\" and \"there are\", then describe the place where you live."}],["$","div",null,{"className":"mt-3 flex flex-col gap-2","children":[["$","p",null,{"children":["Covers",":"," ",[["$","span","there-is-and-there-are",{"children":[false,["$","$L10",null,{"href":"/en/grammar/there-is-and-there-are/","className":"underline hover:opacity-80","children":"There is and there are"}]]}],["$","span","plurals",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/plurals/","className":"underline hover:opacity-80","children":"Plurals"}]]}],["$","span","preposition",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/preposition/","className":"underline hover:opacity-80","children":"Preposition"}]]}]]]}],[["$","p","Time",{"children":["Time",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"about 60 minutes"}}]]}],["$","p","Target language",{"children":["Target language",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>there is / there are</em> (positive, negative, questions and short answers), and the place words <em>near, next to, across from</em>"}}]]}]],["$","div",null,{"children":[["$","p",null,{"children":["Watch out for",":"]}],["$","ul",null,{"className":"mt-1 flex flex-col gap-2 pl-4","children":[["$","li","0",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Have a park.</em> (from Spanish <em>hay</em>)"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>There is a park.</em>"}}]," ✓"]}]]}],["$","li","1",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>There is many people.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>There are many people.</em>"}}]," ✓"]}]]}]]}]]}]]}]]]}],false,["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"describe-your-neighborhood","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"tutorials","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Describe your neighborhood using the phrases \"there is\" and \"there are\" | Collas English"}],["$","meta","1",{"name":"description","content":"Read about Ana's neighborhood in Arequipa, practice \"there is\" and \"there are\", then describe the place where you live."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/tutorials/describe-your-neighborhood/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/describe-tu-barrio/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/describe-your-neighborhood/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/describe-tu-barrio/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"gVtvzlK7M0OJWZKlT62SM"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Describe your neighborhood using the phrases \\\"there is\\\" and \\\"there are\\\"\",\"description\":\"Read about Ana's neighborhood in Arequipa, practice \\\"there is\\\" and \\\"there are\\\", then describe the place where you live.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/tutorials/describe-your-neighborhood/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

@@ -1,0 +1,162 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/tutorials/","className":"underline hover:opacity-80","children":"← Tutorials"}]}],["$","header",null,{"className":"mb-8","children":[false,["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Welcome guests at a restaurant in Cusco using polite phrases like \"Would you like…?\" and \"Can I…?\", \"here is\" and \"here are\", and prices"}],[["$","div",null,{"className":"flex flex-col gap-1.5 text-sm mb-3","children":[["$","p","Level",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Level",":"]}],[["$","span","A1 Beginner",{"title":"You can use everyday phrases, introduce yourself and ask simple questions.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"A1 Beginner"}]]]}],["$","p","Topic",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Topic",":"]}],[["$","span","Restaurants and food",{"title":"Ordering, cooking and talking about food.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Restaurants and food"}],["$","span","Work",{"title":"Jobs, the workplace, meetings and talking with colleagues.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Work"}]]]}]]}],["$","p",null,{"className":"text-lg","children":"Read a conversation at a restaurant near the Plaza de Armas, practice offers, requests and prices, then role-play serving tourists from the welcome to the bill."}],["$","div",null,{"className":"mt-3 flex flex-col gap-2","children":[["$","p",null,{"children":["Covers",":"," ",[["$","span","imperative",{"children":[false,["$","$L10",null,{"href":"/en/grammar/imperative/","className":"underline hover:opacity-80","children":"Imperative"}]]}],["$","span","modal-verbs",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/modal-verbs/","className":"underline hover:opacity-80","children":"Modal verbs"}]]}],["$","span","yes-no-questions",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/yes-no-questions/","className":"underline hover:opacity-80","children":"Yes/no questions"}]]}]]]}],[["$","p","Time",{"children":["Time",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"about 60 minutes"}}]]}],["$","p","Target language",{"children":["Target language",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"polite phrases (<em>Good evening. Table for two? Follow me, please.</em>), offers with <em>Would you like…?</em>, requests with <em>Can I…?</em> and <em>Can you…?</em>, <em>here is / here are</em>, and prices (<em>That&#39;s 45.</em>)"}}]]}]],["$","div",null,{"children":[["$","p",null,{"children":["Watch out for",":"]}],["$","ul",null,{"className":"mt-1 flex flex-col gap-2 pl-4","children":[["$","li","0",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>You want water?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Would you like some water?</em>"}}]," ✓"]}]]}],["$","li","1",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Is 45.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>It&#39;s 45.</em>"}}]," ✓"]}]]}],["$","li","2",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Here is your drinks.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Here are your drinks.</em>"}}]," ✓"]}]]}],"$L11"]}]]}]]}]]]}],false,"$L12",false,"$L13"]}],null,"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"welcome-guests-at-a-restaurant-in-cusco","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"tutorials","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Welcome guests at a restaurant in Cusco using polite phrases like \"Would you like…?\" and \"Can I…?\", \"here is\" and \"here are\", and prices | Collas English"}],["$","meta","1",{"name":"description","content":"Read a conversation at a restaurant near the Plaza de Armas, practice offers, requests and prices, then role-play serving tourists from the welcome to the bill."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1b","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"a":"$@1d","u":"$@1e","b":"gVtvzlK7M0OJWZKlT62SM"}
+20:I[97367,["$4"],"OutletBoundary"]
+11:["$","li","3",{"children":["$","span",null,{"dangerouslySetInnerHTML":{"__html":"Say <em>fifteen</em> and <em>fifty</em> clearly: fif-TEEN, FIF-ty."}}]}]
+1f:T202f,<p>Answer each question in a full sentence.</p>
+<ul>
+<li>What is your job?</li>
+<li>Where do you work?</li>
+<li>Do tourists come to your restaurant? Where are they from?</li>
+</ul>
+<h2>Grammar goal</h2>
+<p>You will be able to welcome guests, offer food and drinks, and say prices.</p>
+<ul>
+<li><strong>Polite instructions:</strong> verb + <em>please</em>.<br><em>Follow me, please. Sit here, please.</em></li>
+<li><strong>Offers:</strong> <em>Would you like…?</em><br><em>Would you like some water? Would you like to see the menu?</em></li>
+<li><strong>Requests:</strong> <em>Can I…?</em> (I do it) / <em>Can you…?</em> (you do it).<br><em>Can I take your order? Can you wait five minutes, please?</em></li>
+<li><strong>Short answers:</strong> <em>Yes, please. / No, thank you. / Yes, of course.</em></li>
+<li><strong>Here is</strong> for one thing, <strong>here are</strong> for two or more.<br><em>Here is the menu. Here are your drinks.</em></li>
+<li><strong>Prices:</strong> <em>It&#39;s… / That&#39;s…</em><br><em>The soup is 18. That&#39;s 95, please.</em></li>
+</ul>
+<p>See <a href="/en/grammar/imperative/">imperative</a>, <a href="/en/grammar/modal-verbs/">modal verbs</a> and <a href="/en/grammar/yes-no-questions/">yes/no questions</a>.</p>
+<h2>Conversation goal</h2>
+<p>You will be able to welcome tourists, take a simple order and give them the bill.</p>
+<h3>1. Rosa&#39;s restaurant</h3>
+<p>Rosa is a waitress at a restaurant near the Plaza de Armas in Cusco. Read the conversation, then answer each question in a full sentence.</p>
+<blockquote>
+<p><strong>Rosa:</strong> Good evening! Welcome. Table for two?<br><strong>Tourist 1:</strong> Yes, please.<br><strong>Rosa:</strong> Follow me, please… Here is the menu. Would you like something to drink?<br><strong>Tourist 1:</strong> Yes. Can I have a coca tea, please?<br><strong>Rosa:</strong> Of course. And for you?<br><strong>Tourist 2:</strong> A chicha morada, please.<br><strong>Rosa:</strong> Here are your drinks. Are you ready to order?<br><strong>Tourist 1:</strong> Yes. Can I have the alpaca steak, please?<br><strong>Tourist 2:</strong> And the quinoa soup for me, please.<br><strong>Rosa:</strong> Very good… Here is your food. Enjoy your meal!<br><strong>Tourist 1:</strong> Thank you! … Can we have the bill, please?<br><strong>Rosa:</strong> Of course. Here you are. That&#39;s 77, please.<br><strong>Tourist 1:</strong> Can I pay by card?<br><strong>Rosa:</strong> Yes, of course. Thank you very much. Have a nice evening!</p>
+</blockquote>
+<p>a) How many people are at the table?<br>b) What drinks do they order?<br>c) What food do they order?<br>d) How much is the bill?</p>
+<details>
+<summary>Answers</summary><p>a) There are two people at the table.<br>b) They order a coca tea and a chicha morada.<br>c) They order the alpaca steak and the quinoa soup.<br>d) The bill is 77.</p>
+</details><h3>2. Waiter or guest?</h3>
+<p>Read each sentence. Say who says it: the waiter or the guest.</p>
+<p>a) Table for two?<br>b) Can we have the bill, please?<br>c) Would you like something to drink?<br>d) Can I pay by card?<br>e) Enjoy your meal!<br>f) Are you ready to order?</p>
+<details>
+<summary>Answers</summary><p>a) waiter · b) guest · c) waiter · d) guest · e) waiter · f) waiter</p>
+</details><h3>3. Prices</h3>
+<p>Say each price in words.</p>
+<p>a) 15<br>b) 50<br>c) 12<br>d) 38<br>e) 77<br>f) 120</p>
+<details>
+<summary>Answers</summary><p>a) fifteen · b) fifty · c) twelve · d) thirty-eight · e) seventy-seven · f) a hundred and twenty (or one hundred twenty)</p>
+</details><h3>4. Would you like…?</h3>
+<p>Make an offer with <em>Would you like</em>.</p>
+<p>a) some water<br>b) the menu<br>c) a table by the window<br>d) dessert<br>e) more bread<br>f) the bill</p>
+<details>
+<summary>Answers</summary><p>a) Would you like some water? · b) Would you like the menu? · c) Would you like a table by the window? · d) Would you like dessert? · e) Would you like more bread? · f) Would you like the bill?</p>
+</details><h3>5. Can I…? or Can you…?</h3>
+<p>Say each question with <em>Can I</em> or <em>Can you</em>.</p>
+<p>a) The waiter: &quot;___ take your order?&quot;<br>b) The guest: &quot;___ bring me some water, please?&quot;<br>c) The guest: &quot;___ pay by card?&quot;<br>d) The waiter: &quot;___ wait five minutes, please?&quot;<br>e) The waiter: &quot;___ help you?&quot;<br>f) The waiter: &quot;___ spell your name, please?&quot;</p>
+<details>
+<summary>Answers</summary><p>a) Can I · b) Can you · c) Can I · d) Can you · e) Can I · f) Can you</p>
+</details><h3>6. Here is or here are?</h3>
+<p>Say each sentence with <em>here is</em> or <em>here are</em>.</p>
+<p>a) ___ the menu.<br>b) ___ your drinks.<br>c) ___ your soup.<br>d) ___ the bill.<br>e) ___ your forks and knives.<br>f) ___ your change.</p>
+<details>
+<summary>Answers</summary><p>a) Here is · b) Here are · c) Here is · d) Here is · e) Here are · f) Here is</p>
+</details><h3>7. Correct the mistake</h3>
+<p>Say each sentence correctly.</p>
+<p>a) You want water?<br>b) Is 45.<br>c) Can I to take your order?<br>d) Here is your drinks.<br>e) Do you can wait, please?<br>f) Would you like drink something?</p>
+<details>
+<summary>Answers</summary><p>a) Would you like some water? · b) It&#39;s 45. · c) Can I take your order? · d) Here are your drinks. · e) Can you wait, please? · f) Would you like something to drink?</p>
+</details><h3>8. Restaurant words</h3>
+<p>Complete the text with the words in the box, then read it aloud.</p>
+<p><strong>bill · dessert · drink · menu · table · waiter</strong></p>
+<p>Mario is a (1) _____ at a restaurant in San Blas, in Cusco. When guests arrive, he finds them a (2) _____ and gives them the (3) _____. First, they order a (4) _____, usually coca tea. After the meal, many guests have a (5) _____, and at the end Mario brings the (6) _____.</p>
+<details>
+<summary>Answers</summary><p>1 waiter · 2 table · 3 menu · 4 drink · 5 dessert · 6 bill</p>
+</details><h3>9. Pronunciation: -teen and -ty</h3>
+<p>Tourists often mix up <em>fifteen</em> and <em>fifty</em>. In <em>-teen</em> numbers, say the end strong: fif-<strong>TEEN</strong>. In <em>-ty</em> numbers, say the start strong: <strong>FIF</strong>-ty.</p>
+<p>Say each pair three times.</p>
+<p>a) thirteen · thirty<br>b) fourteen · forty<br>c) fifteen · fifty<br>d) sixteen · sixty<br>e) eighteen · eighty<br>f) nineteen · ninety</p>
+<h3>10. Role-play</h3>
+<p>Work with a partner. One of you is the waiter and the other is the tourist, and then you change roles. Use the menu.</p>
+<table>
+<thead>
+<tr>
+<th>Food and drinks</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Quinoa soup</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Chicken with rice</td>
+<td>32</td>
+</tr>
+<tr>
+<td>Alpaca steak</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Trout with potatoes</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Fruit salad</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Coca tea</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Chicha morada</td>
+<td>8</td>
+</tr>
+</tbody></table>
+<p>Welcome the guest, offer a drink, take the order, bring the food (<em>Here is… / Here are…</em>) and give the bill with the total.</p>
+<h3>11. Talk about you</h3>
+<p>Answer each question in full sentences, with one detail.</p>
+<ul>
+<li>What is your job, and what do you do every day?</li>
+<li>What food does your restaurant have?</li>
+<li>What is the most popular dish?</li>
+<li>What do tourists like to drink?</li>
+<li>How much is your favorite dish?</li>
+<li>What do you say when guests arrive?</li>
+</ul>
+<h3>12. Check yourself</h3>
+<p>a) Which is polite: <em>You want water?</em> or <em>Would you like some water?</em><br>b) <em>Here is</em> or <em>here are</em> your drinks?<br>c) 50: <em>fifteen</em> or <em>fifty</em>?</p>
+<details>
+<summary>Answers</summary><p>a) <em>Would you like some water?</em><br>b) <em>Here are your drinks</em>: <em>drinks</em> is plural.<br>c) <em>Fifty</em>: say the start strong, <strong>FIF</strong>-ty.</p>
+</details><p><strong>Remember:</strong></p>
+<ul>
+<li>Offer with <em>Would you like…?</em>; ask with <em>Can I…? / Can you…?</em></li>
+<li><em>Here is</em> for one thing, <em>here are</em> for two or more.</li>
+<li>Prices: <em>It&#39;s… / That&#39;s…</em></li>
+</ul>
+12:["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$1f"}}]
+13:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Welcome guests at a restaurant in Cusco using polite phrases like \\\"Would you like…?\\\" and \\\"Can I…?\\\", \\\"here is\\\" and \\\"here are\\\", and prices\",\"description\":\"Read a conversation at a restaurant near the Plaza de Armas, practice offers, requests and prices, then role-play serving tourists from the welcome to the bill.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/\"}"}}]
+14:["$","$L20",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+1e:true
+9:300
+21:null
+9:C
+1d:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

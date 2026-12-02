@@ -1,0 +1,121 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T2027,<p>Answer each question in a full sentence.</p>
+<ul>
+<li>What is the most beautiful place you know in Peru?</li>
+<li>Where did you go on your last trip?</li>
+<li>Where would you like to travel next?</li>
+</ul>
+<h2>Grammar goal</h2>
+<p>You will be able to use the present perfect to talk about experiences, and the past simple to give the details.</p>
+<ul>
+<li><strong>Present perfect for experiences:</strong> <em>have / has</em> + past participle, with no time.<br><em>I have been to Puno. She has never tried cuy.</em></li>
+<li><strong>Ever</strong> in questions, <strong>never</strong> in negatives.<br><em>Have you ever seen the Colca Canyon? I have never been to Iquitos.</em></li>
+<li><strong>Short answers:</strong> <em>Yes, I have. / No, I haven&#39;t.</em></li>
+<li><strong>Past simple for the details:</strong> when you say when, or tell what happened.<br><em>I went there in 2023. We stayed for three days.</em></li>
+<li><strong>Been or gone:</strong> <em>been</em> = went and came back; <em>gone</em> = is still there.<br><em>She has been to Lima.</em> (she&#39;s back) <em>She has gone to Lima.</em> (she&#39;s there now)</li>
+<li><strong>Time words:</strong> present perfect: <em>ever, never, before, three times</em>; past simple: <em>last year, in 2023, two weeks ago, when I was a child</em>.</li>
+</ul>
+<p>See <a href="/en/grammar/present-perfect/">present perfect</a>, <a href="/en/grammar/past-simple/">past simple</a> and <a href="/en/grammar/past-participle/">past participle</a>.</p>
+<h2>Conversation goal</h2>
+<p>You will be able to talk about places you have been and things you have done, and ask other people about theirs.</p>
+<h3>1. Carmen&#39;s trips</h3>
+<p>Read the text, then answer each question in a full sentence.</p>
+<blockquote>
+<p>I love traveling around Peru. I <strong>have been</strong> to Cusco three times, and I <strong>have walked</strong> the Inca Trail once. I <strong>went</strong> in 2022 with my brother, and it <strong>took</strong> four days. I <strong>have</strong> also <strong>visited</strong> Lake Titicaca. We <strong>stayed</strong> with a family on Amantaní Island, and they <strong>cooked</strong> a delicious quinoa soup. But I <strong>have never been</strong> to the Amazon. My friends say Iquitos is amazing, so maybe next year! <strong>Have</strong> you ever <strong>traveled</strong> around Peru?</p>
+</blockquote>
+<p>a) How many times has Carmen been to Cusco?<br>b) When did she walk the Inca Trail, and who did she go with?<br>c) Where did she stay on Lake Titicaca?<br>d) Has she ever been to the Amazon?</p>
+<details>
+<summary>Answers</summary><p>a) She has been to Cusco three times.<br>b) She walked it in 2022, with her brother.<br>c) She stayed with a family on Amantaní Island.<br>d) No, she hasn&#39;t. She has never been to the Amazon.</p>
+</details><h3>2. Experience or detail?</h3>
+<p>Read each sentence. Say if it gives an experience (present perfect) or a detail (past simple).</p>
+<p>a) I have been to Cusco three times.<br>b) I went in 2022 with my brother.<br>c) I have never been to the Amazon.<br>d) They cooked a delicious quinoa soup.</p>
+<details>
+<summary>Answers</summary><p>a) experience · b) detail · c) experience · d) detail</p>
+</details><h3>3. Past participles</h3>
+<p>Say the past participle of each verb.</p>
+<p>a) see<br>b) eat<br>c) try<br>d) fly<br>e) swim<br>f) take</p>
+<details>
+<summary>Answers</summary><p>a) seen · b) eaten · c) tried · d) flown · e) swum · f) taken</p>
+</details><h3>4. Have you ever…?</h3>
+<p>Make a question with <em>Have you ever</em>, then answer it for you, with a short answer and one detail.</p>
+<p>a) see the Nazca Lines<br>b) eat ceviche for breakfast<br>c) fly in a small plane<br>d) swim in a lake<br>e) sleep in a tent<br>f) try sandboarding in Huacachina</p>
+<details>
+<summary>Answers</summary><p>a) Have you ever seen the Nazca Lines? · b) Have you ever eaten ceviche for breakfast? · c) Have you ever flown in a small plane? · d) Have you ever swum in a lake? · e) Have you ever slept in a tent? · f) Have you ever tried sandboarding in Huacachina?<br>Example answer: <em>Yes, I have. I saw them in 2019, from a small plane.</em></p>
+</details><h3>5. Present perfect or past simple?</h3>
+<p>Say each sentence with the correct form of the verb in brackets.</p>
+<p>a) I ___ (be) to Arequipa twice.<br>b) I ___ (go) there last year.<br>c) She ___ (never / try) alpaca meat.<br>d) We ___ (visit) the Sacred Valley in 2021.<br>e) ___ (you / ever / see) a condor?<br>f) When ___ (you / arrive) in Cusco?</p>
+<details>
+<summary>Answers</summary><p>a) have been · b) went · c) has never tried · d) visited · e) Have you ever seen · f) did you arrive</p>
+</details><h3>6. Been or gone?</h3>
+<p>Say each sentence with <em>been</em> or <em>gone</em>.</p>
+<p>a) My parents aren&#39;t home. They have ___ to the market.<br>b) I have ___ to Lima many times.<br>c) Ana isn&#39;t here. She has ___ to Cusco for a week.<br>d) Have you ever ___ to Máncora?</p>
+<details>
+<summary>Answers</summary><p>a) gone · b) been · c) gone · d) been</p>
+</details><h3>7. Correct the mistake</h3>
+<p>Say each sentence correctly.</p>
+<p>a) I have been to Cusco last year.<br>b) Did you ever eat cuy?<br>c) I have went to Puno.<br>d) She has visited Colca in 2020.<br>e) I never have been to Iquitos.<br>f) When have you arrived?</p>
+<details>
+<summary>Answers</summary><p>a) I went to Cusco last year. · b) Have you ever eaten cuy? · c) I have gone (been) to Puno. · d) She visited Colca in 2020. · e) I have never been to Iquitos. · f) When did you arrive?</p>
+</details><h3>8. Travel words</h3>
+<p>Complete the text with the words in the box, then read it aloud.</p>
+<p><strong>booked · guide · luggage · sightseeing · tour · trip</strong></p>
+<p>Last month I took a short (1) _____ to Huaraz. I (2) _____ a small hotel online before I left. I didn&#39;t bring much (3) _____, just a backpack. On the second day I joined a (4) _____ to Laguna 69 with a local (5) _____ who knew the name of every mountain. On the last day I went (6) _____ in the city and bought some presents.</p>
+<details>
+<summary>Answers</summary><p>1 trip · 2 booked · 3 luggage · 4 tour · 5 guide · 6 sightseeing</p>
+</details><h3>9. Pronunciation: short forms and weak forms</h3>
+<p>In conversation, <em>have</em> is usually short: <em>I&#39;ve</em> /aɪv/, <em>she&#39;s</em>, <em>we&#39;ve</em>. In questions, <em>have</em> is weak: <em>Have you ever…?</em> sounds like &quot;h&#39;v you ever&quot;. At the end of a short answer it&#39;s strong: <em>Yes, I <strong>have</strong>.</em></p>
+<p>Say each sentence three times, slowly, then fast.</p>
+<p>a) I&#39;ve been to Cusco three times.<br>b) She&#39;s never tried cuy.<br>c) Have you ever been to Puno? Yes, I have.<br>d) We&#39;ve never seen a condor.</p>
+<h3>10. Talk about you</h3>
+<p>Answer each question in full sentences: first the experience (present perfect), then one detail (past simple).</p>
+<ul>
+<li>Have you ever been to a place that surprised you? When did you go?</li>
+<li>What is the most unusual food you have ever tried? Where did you eat it?</li>
+<li>Have you ever had a problem on a trip? What happened?</li>
+<li>Which places in Peru have you never visited? Why not?</li>
+<li>Have you ever met a tourist from another country? Where was he or she from?</li>
+<li>What is the best trip you have ever taken?</li>
+</ul>
+<h3>11. Check yourself</h3>
+<p>a) Is <em>I have been to Cusco last year</em> correct?<br>b) An experience with no time: present perfect or past simple?<br>c) Ana is in Lima now. Has she <em>been</em> or <em>gone</em> to Lima?</p>
+<details>
+<summary>Answers</summary><p>a) No: <em>I went to Cusco last year.</em> <em>Last year</em> is a finished time, so use the past simple.<br>b) Present perfect: <em>I have been to Puno.</em><br>c) <em>Gone</em>: she is still there.</p>
+</details><p><strong>Remember:</strong></p>
+<ul>
+<li>An experience, with no time → present perfect: <em>I have been to Puno.</em></li>
+<li>A time or the details → past simple: <em>I went in 2023. It was amazing.</em></li>
+<li><em>Ever</em> in questions, <em>never</em> in negatives: <em>Have you ever…? I have never…</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/tutorials/","className":"underline hover:opacity-80","children":"← Tutorials"}]}],["$","header",null,{"className":"mb-8","children":[false,["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Talk about your travel experiences using the present perfect with \"ever\" and \"never\", and the past simple for the details"}],[["$","div",null,{"className":"flex flex-col gap-1.5 text-sm mb-3","children":[["$","p","Level",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Level",":"]}],[["$","span","B1 Intermediate",{"title":"You can handle most everyday situations and talk about your experiences and plans.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"B1 Intermediate"}]]]}],["$","p","Topic",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Topic",":"]}],[["$","span","Travel and vacations",{"title":"Trips, tours, hotels and getting around.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Travel and vacations"}]]]}]]}],["$","p",null,{"className":"text-lg","children":"Read about Carmen's trips around Peru, practice the present perfect for experiences and the past simple for details, then talk about the places you have been."}],["$","div",null,{"className":"mt-3 flex flex-col gap-2","children":[["$","p",null,{"children":["Covers",":"," ",[["$","span","present-perfect",{"children":[false,["$","$L10",null,{"href":"/en/grammar/present-perfect/","className":"underline hover:opacity-80","children":"Present perfect"}]]}],["$","span","past-simple",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/past-simple/","className":"underline hover:opacity-80","children":"Past simple"}]]}],["$","span","past-participle",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/past-participle/","className":"underline hover:opacity-80","children":"Past participle"}]]}]]]}],[["$","p","Time",{"children":["Time",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"about 60 minutes"}}]]}],["$","p","Target language",{"children":["Target language",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"the present perfect for experiences (<em>I have been</em>, <em>I have never tried</em>, <em>Have you ever…?</em>), and the past simple for the details (when, where, what happened)"}}]]}]],["$","div",null,{"children":[["$","p",null,{"children":["Watch out for",":"]}],["$","ul",null,{"className":"mt-1 flex flex-col gap-2 pl-4","children":[["$","li","0",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I have been to Cusco last year.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I went to Cusco last year.</em>"}}]," ✓"]}]]}],["$","li","1",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Did you ever go to Puno?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Have you ever been to Puno?</em>"}}]," ✓"]}]]}],["$","li","2",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I have went.</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I have gone.</em>"}}]," ✓"]}]]}]]}]]}]]}]]]}],false,["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"your-travel-experiences","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"tutorials","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Talk about your travel experiences using the present perfect with \"ever\" and \"never\", and the past simple for the details | Collas English"}],["$","meta","1",{"name":"description","content":"Read about Carmen's trips around Peru, practice the present perfect for experiences and the past simple for details, then talk about the places you have been."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/tutorials/your-travel-experiences/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/tus-experiencias-de-viaje/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/your-travel-experiences/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/tus-experiencias-de-viaje/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"gVtvzlK7M0OJWZKlT62SM"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Talk about your travel experiences using the present perfect with \\\"ever\\\" and \\\"never\\\", and the past simple for the details\",\"description\":\"Read about Carmen's trips around Peru, practice the present perfect for experiences and the past simple for details, then talk about the places you have been.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/tutorials/your-travel-experiences/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

@@ -1,0 +1,124 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+17:"ViewportBoundary"
+18:I[97367,["$4"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/tutorials/","className":"underline hover:opacity-80","children":"← Tutorials"}]}],["$","header",null,{"className":"mb-8","children":[false,["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Help customers in a clothing store using polite offers and requests, indirect questions like \"Could you tell me…?\", and offers with \"if\""}],[["$","div",null,{"className":"flex flex-col gap-1.5 text-sm mb-3","children":[["$","p","Level",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Level",":"]}],[["$","span","B2 Upper intermediate",{"title":"You can talk with native speakers with some ease and give your opinion on many topics.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"B2 Upper intermediate"}]]]}],["$","p","Topic",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Topic",":"]}],[["$","span","Shopping and selling",{"title":"Buying and selling: clothes, prices, sizes and helping customers.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Shopping and selling"}],["$","span","Work",{"title":"Jobs, the workplace, meetings and talking with colleagues.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Work"}]]]}]]}],["$","p",null,{"className":"text-lg","children":"Read a conversation in a clothing store in Miraflores, practice polite and indirect English, then role-play a sale from greeting to payment."}],["$","div",null,{"className":"mt-3 flex flex-col gap-2","children":[["$","p",null,{"children":["Covers",":"," ",[["$","span","modal-verbs",{"children":[false,["$","$L10",null,{"href":"/en/grammar/modal-verbs/","className":"underline hover:opacity-80","children":"Modal verbs"}]]}],["$","span","noun-clause",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/noun-clause/","className":"underline hover:opacity-80","children":"Noun clause"}]]}],["$","span","conditionals",{"children":[" · ",["$","$L10",null,{"href":"/en/grammar/conditionals/","className":"underline hover:opacity-80","children":"Conditionals"}]]}]]]}],[["$","p","Time",{"children":["Time",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"about 60 minutes"}}]]}],["$","p","Target language",{"children":["Target language",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"polite offers and requests (<em>Would you like…? Could you…? Would you mind…?</em>), recommendations (<em>I&#39;d recommend trying…</em>), indirect questions (<em>Could you tell me what size you need?</em>), and offers with the first conditional (<em>If it doesn&#39;t fit, you can exchange it.</em>)"}}]]}]],["$","div",null,{"children":[["$","p",null,{"children":["Watch out for",":"]}],["$","ul",null,{"className":"mt-1 flex flex-col gap-2 pl-4","children":[["$","li","0",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Can you tell me what size do you need?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Can you tell me what size you need?</em>"}}]," ✓"]}]]}],["$","li","1",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>You want help?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Would you like some help?</em>"}}]," ✓"]}]]}],["$","li","2",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I recommend you to try this.</em>"}}]," ✗"]}],"$L11"]}],"$L12"]}]]}]]}]]]}],false,"$L13",false,"$L14"]}],null,"$L15"]}],"p":"$@16","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"help-customers-in-a-clothing-store","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"tutorials","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Help customers in a clothing store using polite offers and requests, indirect questions like \"Could you tell me…?\", and offers with \"if\" | Collas English"}],["$","meta","1",{"name":"description","content":"Read a conversation in a clothing store in Miraflores, practice polite and indirect English, then role-play a sale from greeting to payment."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/tutorials/help-customers-in-a-clothing-store/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/help-customers-in-a-clothing-store/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1c","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$9"}},"a":"$@1e","u":"$@1f","b":"gVtvzlK7M0OJWZKlT62SM"}
+21:I[97367,["$4"],"OutletBoundary"]
+11:["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I&#39;d recommend trying this.</em>"}}]," ✓"]}]
+12:["$","li","3",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Would you mind to wait?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Would you mind waiting?</em>"}}]," ✓"]}]]}]
+20:T26de,<p>Answer each question in a full sentence.</p>
+<ul>
+<li>Where do you usually buy clothes, and why there?</li>
+<li>Have you ever had a very good or a very bad experience in a store?</li>
+<li>What makes a good salesperson?</li>
+</ul>
+<h2>Grammar goal</h2>
+<p>You will be able to speak to customers politely, ask indirect questions and make offers.</p>
+<ul>
+<li><strong>Polite offers:</strong> <em>Would you like…? / Shall I…? / Can I…?</em><br><em>Would you like to try it on? Shall I get you a smaller size?</em></li>
+<li><strong>Polite requests:</strong> <em>Could you…? / Would you mind + -ing?</em><br><em>Could you wait a moment, please? Would you mind waiting here?</em></li>
+<li><strong>Recommendations:</strong> <em>I&#39;d recommend + -ing / I&#39;d suggest + -ing / You might want to…</em><br><em>I&#39;d recommend trying the blue one. You might want to go one size up.</em></li>
+<li><strong>Indirect questions:</strong> <em>Could you tell me / Do you know</em> + question word (or <em>if</em>) + subject + verb. No <em>do</em>, and the subject goes before the verb.<br><em>What size do you need?</em> → <em>Could you tell me what size you need?</em><br><em>Does it come in black?</em> → <em>Do you know if it comes in black?</em></li>
+<li><strong>Offers with if</strong> (first conditional): <em>if</em> + present, then <em>can / will</em> + verb.<br><em>If it doesn&#39;t fit, you can exchange it. If you buy two, we&#39;ll give you 20% off.</em></li>
+</ul>
+<p>See <a href="/en/grammar/modal-verbs/">modal verbs</a>, <a href="/en/grammar/noun-clause/">noun clause</a> and <a href="/en/grammar/conditionals/">conditionals</a>.</p>
+<h2>Conversation goal</h2>
+<p>You will be able to serve a customer in a clothing store from start to finish: greet them, find out what they need, recommend, deal with a problem and close the sale.</p>
+<h3>1. In the store</h3>
+<p>Read the conversation, then answer each question in a full sentence.</p>
+<blockquote>
+<p><strong>Salesperson:</strong> Good afternoon! Would you like some help?<br><strong>Customer:</strong> Yes, please. I&#39;m looking for a jacket. It&#39;s getting cold in the mornings.<br><strong>Salesperson:</strong> Of course. Could you tell me what size you usually wear?<br><strong>Customer:</strong> Medium, I think. Do you know if this one comes in black?<br><strong>Salesperson:</strong> Let me check… Yes, it does. Would you like to try it on? The fitting rooms are just over there.<br><strong>Customer:</strong> Hmm, it&#39;s a little tight across the shoulders.<br><strong>Salesperson:</strong> Then I&#39;d recommend trying a large. This brand runs small. Shall I bring you one?<br><strong>Customer:</strong> Yes, please… This one is perfect. How much is it?<br><strong>Salesperson:</strong> It&#39;s usually 240, but it&#39;s on sale this week, so it&#39;s 190. And if it doesn&#39;t fit well at home, you can exchange it within 30 days.<br><strong>Customer:</strong> Great, I&#39;ll take it. Could I pay by card?<br><strong>Salesperson:</strong> Of course. Would you like a bag?</p>
+</blockquote>
+<p>a) What is the customer looking for, and why?<br>b) Why does the salesperson recommend a large?<br>c) How much does the customer pay?<br>d) What can the customer do if the jacket doesn&#39;t fit well at home?</p>
+<details>
+<summary>Answers</summary><p>a) A jacket, because it&#39;s getting cold in the mornings.<br>b) Because the medium is tight and the brand runs small.<br>c) 190, because the jacket is on sale.<br>d) The customer can exchange it within 30 days.</p>
+</details><h3>2. Direct or indirect?</h3>
+<p>Find the two indirect questions in the conversation. What are the direct questions?</p>
+<details>
+<summary>Answers</summary><p><em>Could you tell me what size you usually wear?</em> → <em>What size do you usually wear?</em><br><em>Do you know if this one comes in black?</em> → <em>Does this one come in black?</em></p>
+</details><h3>3. Make it polite</h3>
+<p>Say each sentence in a more polite way.</p>
+<p>a) You want help?<br>b) Wait here.<br>c) Try this one.<br>d) Give me your card.<br>e) You need a bigger size.<br>f) Come back tomorrow.</p>
+<details>
+<summary>Answers</summary><p>a) Would you like some help? · b) Could you wait here, please? / Would you mind waiting here? · c) Would you like to try this one? / I&#39;d recommend trying this one. · d) Could I have your card, please? · e) You might want to try a bigger size. · f) Would you mind coming back tomorrow?</p>
+</details><h3>4. Indirect questions</h3>
+<p>Make each question indirect. Start with the words in brackets.</p>
+<p>a) What size do you need? (Could you tell me…)<br>b) Where are the fitting rooms? (Do you know…)<br>c) Does this come in red? (Do you know if…)<br>d) How much is this shirt? (Could you tell me…)<br>e) When does the sale end? (Do you know…)<br>f) Did you keep the receipt? (Could you tell me if…)</p>
+<details>
+<summary>Answers</summary><p>a) Could you tell me what size you need? · b) Do you know where the fitting rooms are? · c) Do you know if this comes in red? · d) Could you tell me how much this shirt is? · e) Do you know when the sale ends? · f) Could you tell me if you kept the receipt?</p>
+</details><h3>5. Offers with if</h3>
+<p>Finish each offer with your own idea.</p>
+<p>a) If you buy two shirts, …<br>b) If it doesn&#39;t fit, …<br>c) If you can&#39;t find your size, …<br>d) If you&#39;d like to think about it, …<br>e) If it&#39;s a gift, …</p>
+<details>
+<summary>Answers</summary><p>Examples: a) …we&#39;ll give you 20% off the second one. · b) …you can exchange it within 30 days. · c) …I can order it from our other store. · d) …I can keep it for you until tomorrow. · e) …we can wrap it for you.</p>
+</details><h3>6. -ing after recommend, suggest and mind</h3>
+<p>Say each sentence with the -ing form of the verb in brackets.</p>
+<p>a) I&#39;d recommend ___ (try) a size up.<br>b) I&#39;d suggest ___ (wash) it in cold water.<br>c) Would you mind ___ (wait) a moment?<br>d) Have you thought about ___ (buy) the matching pants?<br>e) I&#39;d avoid ___ (put) it in the dryer.</p>
+<details>
+<summary>Answers</summary><p>a) trying · b) washing · c) waiting · d) buying · e) putting</p>
+</details><h3>7. Correct the mistake</h3>
+<p>Say each sentence correctly.</p>
+<p>a) Can you tell me what size do you need?<br>b) Do you know where is the fitting room?<br>c) I recommend you to try this one.<br>d) Would you mind to wait?<br>e) If it won&#39;t fit, you can change it.<br>f) Do you know does this come in blue?</p>
+<details>
+<summary>Answers</summary><p>a) Can you tell me what size you need? · b) Do you know where the fitting room is? · c) I&#39;d recommend trying this one. · d) Would you mind waiting? · e) If it doesn&#39;t fit, you can change it. · f) Do you know if this comes in blue?</p>
+</details><h3>8. Store words</h3>
+<p>Complete the text with the words in the box, then read it aloud.</p>
+<p><strong>exchange · fitting room · on sale · receipt · refund · size · tight</strong></p>
+<p>Yesterday a customer came back to the store with a dress. &quot;It&#39;s too (1) _____,&quot; she said. &quot;I&#39;d like to (2) _____ it for a bigger (3) _____.&quot; I asked her if she had the (4) _____, and she did. We didn&#39;t have a bigger one, so I offered her a (5) _____. In the end, she found another dress that was (6) _____, tried it on in the (7) _____ and loved it.</p>
+<details>
+<summary>Answers</summary><p>1 tight · 2 exchange · 3 size · 4 receipt · 5 refund · 6 on sale · 7 fitting room</p>
+</details><h3>9. Pronunciation: sounding polite</h3>
+<p>Polite English depends on the voice as much as the words. Start high and let your voice fall gently at the end; a flat voice can sound rude, even with <em>please</em>. Join the words: <em>Could you</em> sounds like &quot;cou-joo&quot;, and <em>Would you</em> like &quot;wou-joo&quot;.</p>
+<p>Say each sentence three times, slowly, then naturally.</p>
+<p>a) Could you tell me what size you need?<br>b) Would you like to try it on?<br>c) Would you mind waiting a moment?<br>d) If it doesn&#39;t fit, you can exchange it.</p>
+<h3>10. Role-play</h3>
+<p>Work with a partner. One of you is the salesperson and the other is the customer, and then you change roles. The salesperson greets the customer, asks indirect questions, recommends something, makes an offer with <em>if</em> and closes the sale.</p>
+<p>a) A customer wants a gift for their mother but doesn&#39;t know her size.<br>b) A customer wants to return a shirt but doesn&#39;t have the receipt.<br>c) A tourist likes an alpaca sweater but thinks it&#39;s too expensive.</p>
+<h3>11. Talk about you</h3>
+<p>Answer each question in full sentences, with one detail.</p>
+<ul>
+<li>Have you ever worked with customers? What was difficult?</li>
+<li>What do you say to a customer who is unhappy?</li>
+<li>Do you prefer shopping in stores or online? Why?</li>
+<li>What advice would you give a new salesperson?</li>
+<li>How do stores in your city attract customers during sales?</li>
+</ul>
+<h3>12. Check yourself</h3>
+<p>a) Is <em>Can you tell me where is the exit?</em> correct?<br>b) After <em>Would you mind</em>, do you use <em>-ing</em> or <em>to</em>?<br>c) Which is more polite: <em>You want a bag?</em> or <em>Would you like a bag?</em></p>
+<details>
+<summary>Answers</summary><p>a) No: <em>Can you tell me where the exit is?</em> In an indirect question, the subject goes before the verb.<br>b) <em>-ing</em>: <em>Would you mind waiting?</em><br>c) <em>Would you like a bag?</em></p>
+</details><p><strong>Remember:</strong></p>
+<ul>
+<li>Indirect questions use normal word order, with no <em>do</em>: <em>Could you tell me where the exit is?</em></li>
+<li><em>Would you mind</em>, <em>I&#39;d recommend</em> and <em>I&#39;d suggest</em> + -ing.</li>
+<li>Offers with <em>if</em>: <em>if</em> + present, then <em>can / will</em> + verb.</li>
+</ul>
+13:["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$20"}}]
+14:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Help customers in a clothing store using polite offers and requests, indirect questions like \\\"Could you tell me…?\\\", and offers with \\\"if\\\"\",\"description\":\"Read a conversation in a clothing store in Miraflores, practice polite and indirect English, then role-play a sale from greeting to payment.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/tutorials/help-customers-in-a-clothing-store/\"}"}}]
+15:["$","$L21",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+1f:true
+9:300
+22:null
+9:C
+1e:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1d:"$undefined"
+16:"$undefined"

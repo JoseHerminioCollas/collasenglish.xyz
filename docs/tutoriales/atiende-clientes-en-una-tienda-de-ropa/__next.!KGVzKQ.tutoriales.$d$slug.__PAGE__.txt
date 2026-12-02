@@ -1,0 +1,123 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/tutoriales/","className":"underline hover:opacity-80","children":"← Tutoriales"}]}],["$","header",null,{"className":"mb-8","children":[false,["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Atiende a clientes en una tienda de ropa con ofrecimientos y pedidos corteses, preguntas indirectas como «Could you tell me…?» y ofertas con «if»"}],[["$","div",null,{"className":"flex flex-col gap-1.5 text-sm mb-3","children":[["$","p","Nivel",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Nivel",":"]}],[["$","span","B2 Intermedio alto",{"title":"Puedes conversar con hablantes nativos con cierta soltura y dar tu opinión sobre muchos temas.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"B2 Intermedio alto"}]]]}],["$","p","Tema",{"className":"flex flex-wrap items-center gap-2","children":[["$","span",null,{"children":["Tema",":"]}],[["$","span","Compras y ventas",{"title":"Comprar y vender: ropa, precios, tallas y atender a clientes.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Compras y ventas"}],["$","span","Trabajo",{"title":"Empleos, el lugar de trabajo, reuniones y hablar con colegas.","className":"border border-foreground/30 rounded-full px-3 py-0.5","children":"Trabajo"}]]]}]]}],["$","p",null,{"className":"text-lg","children":"Lee una conversación en una tienda de ropa de Miraflores, practica el inglés cortés e indirecto, y luego actúa una venta desde el saludo hasta el pago."}],["$","div",null,{"className":"mt-3 flex flex-col gap-2","children":[["$","p",null,{"children":["Trata sobre",":"," ",[["$","span","verbos-modales",{"children":[false,["$","$Le",null,{"href":"/gramatica/verbos-modales/","className":"underline hover:opacity-80","children":"Verbos modales"}]]}],["$","span","clausula-sustantiva",{"children":[" · ",["$","$Le",null,{"href":"/gramatica/clausula-sustantiva/","className":"underline hover:opacity-80","children":"Cláusula sustantiva"}]]}],["$","span","condicionales",{"children":[" · ",["$","$Le",null,{"href":"/gramatica/condicionales/","className":"underline hover:opacity-80","children":"Condicionales"}]]}]]]}],[["$","p","Tiempo",{"children":["Tiempo",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"unos 60 minutos"}}]]}],["$","p","Lenguaje",{"children":["Lenguaje",": ",["$","span",null,{"dangerouslySetInnerHTML":{"__html":"ofrecimientos y pedidos corteses (<em>Would you like…? Could you…? Would you mind…?</em>), recomendaciones (<em>I&#39;d recommend trying…</em>), preguntas indirectas (<em>Could you tell me what size you need?</em>) y ofertas con el primer condicional (<em>If it doesn&#39;t fit, you can exchange it.</em>)"}}]]}]],["$","div",null,{"children":[["$","p",null,{"children":["Cuidado con",":"]}],["$","ul",null,{"className":"mt-1 flex flex-col gap-2 pl-4","children":[["$","li","0",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Can you tell me what size do you need?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Can you tell me what size you need?</em>"}}]," ✓"]}]]}],["$","li","1",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>You want help?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Would you like some help?</em>"}}]," ✓"]}]]}],["$","li","2",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I recommend you to try this.</em>"}}]," ✗"]}],"$Lf"]}],"$L10"]}]]}]]}]]]}],false,"$L11",false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"atiende-clientes-en-una-tienda-de-ropa","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"tutoriales","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Atiende a clientes en una tienda de ropa con ofrecimientos y pedidos corteses, preguntas indirectas como «Could you tell me…?» y ofertas con «if» | Collas English"}],["$","meta","1",{"name":"description","content":"Lee una conversación en una tienda de ropa de Miraflores, practica el inglés cortés e indirecto, y luego actúa una venta desde el saludo hasta el pago."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/help-customers-in-a-clothing-store/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"gVtvzlK7M0OJWZKlT62SM"}
+1f:I[97367,["$4"],"OutletBoundary"]
+f:["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>I&#39;d recommend trying this.</em>"}}]," ✓"]}]
+10:["$","li","3",{"children":[["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Would you mind to wait?</em>"}}]," ✗"]}],["$","span",null,{"className":"block","children":[["$","span",null,{"dangerouslySetInnerHTML":{"__html":"<em>Would you mind waiting?</em>"}}]," ✓"]}]]}]
+1e:T2bab,<p>Responde cada pregunta en inglés, con una oración completa.</p>
+<ul>
+<li>Where do you usually buy clothes, and why there?</li>
+<li>Have you ever had a very good or a very bad experience in a store?</li>
+<li>What makes a good salesperson?</li>
+</ul>
+<h2>Objetivo de gramática</h2>
+<p>Vas a poder hablar con los clientes de forma cortés, hacer preguntas indirectas y hacer ofertas.</p>
+<ul>
+<li><strong>Ofrecimientos corteses:</strong> <em>Would you like…? / Shall I…? / Can I…?</em><br><em>Would you like to try it on? Shall I get you a smaller size?</em> (¿Quiere probárselo? ¿Le traigo una talla más chica?)</li>
+<li><strong>Pedidos corteses:</strong> <em>Could you…? / Would you mind + -ing?</em><br><em>Could you wait a moment, please? Would you mind waiting here?</em></li>
+<li><strong>Recomendaciones:</strong> <em>I&#39;d recommend + -ing / I&#39;d suggest + -ing / You might want to…</em><br><em>I&#39;d recommend trying the blue one. You might want to go one size up.</em></li>
+<li><strong>Preguntas indirectas:</strong> <em>Could you tell me / Do you know</em> + palabra interrogativa (o <em>if</em>) + sujeto + verbo. Sin <em>do</em>, y el sujeto va antes del verbo.<br><em>What size do you need?</em> → <em>Could you tell me what size you need?</em><br><em>Does it come in black?</em> → <em>Do you know if it comes in black?</em></li>
+<li><strong>Ofertas con if</strong> (primer condicional): <em>if</em> + presente, luego <em>can / will</em> + verbo.<br><em>If it doesn&#39;t fit, you can exchange it. If you buy two, we&#39;ll give you 20% off.</em></li>
+</ul>
+<p>Mira <a href="/gramatica/verbos-modales/">verbos modales</a>, <a href="/gramatica/clausula-sustantiva/">cláusula sustantiva</a> y <a href="/gramatica/condicionales/">condicionales</a>.</p>
+<h2>Objetivo de conversación</h2>
+<p>Vas a poder atender a un cliente en una tienda de ropa de principio a fin: saludarlo, averiguar qué necesita, recomendarle algo, resolver un problema y cerrar la venta.</p>
+<h3>1. En la tienda</h3>
+<p>Lee la conversación y luego responde cada pregunta en inglés, con una oración completa.</p>
+<blockquote>
+<p><strong>Salesperson:</strong> Good afternoon! Would you like some help?<br><strong>Customer:</strong> Yes, please. I&#39;m looking for a jacket. It&#39;s getting cold in the mornings.<br><strong>Salesperson:</strong> Of course. Could you tell me what size you usually wear?<br><strong>Customer:</strong> Medium, I think. Do you know if this one comes in black?<br><strong>Salesperson:</strong> Let me check… Yes, it does. Would you like to try it on? The fitting rooms are just over there.<br><strong>Customer:</strong> Hmm, it&#39;s a little tight across the shoulders.<br><strong>Salesperson:</strong> Then I&#39;d recommend trying a large. This brand runs small. Shall I bring you one?<br><strong>Customer:</strong> Yes, please… This one is perfect. How much is it?<br><strong>Salesperson:</strong> It&#39;s usually 240, but it&#39;s on sale this week, so it&#39;s 190. And if it doesn&#39;t fit well at home, you can exchange it within 30 days.<br><strong>Customer:</strong> Great, I&#39;ll take it. Could I pay by card?<br><strong>Salesperson:</strong> Of course. Would you like a bag?</p>
+</blockquote>
+<p><em>(Vendedora: ¡Buenas tardes! ¿Le puedo ayudar en algo? Cliente: Sí, por favor. Busco una casaca. Está empezando a hacer frío en las mañanas. Vendedora: Claro. ¿Me podría decir qué talla usa normalmente? Cliente: Mediana, creo. ¿Sabe si esta viene en negro? Vendedora: Déjeme ver… Sí. ¿Quiere probársela? Los probadores están ahí nomás. Cliente: Mmm, me queda un poco apretada en los hombros. Vendedora: Entonces le recomiendo probarse una large. Esta marca viene chica. ¿Le traigo una? Cliente: Sí, por favor… Esta me queda perfecta. ¿Cuánto cuesta? Vendedora: Normalmente cuesta 240, pero esta semana está en oferta, así que son 190. Y si en casa no le queda bien, puede cambiarla en un plazo de 30 días. Cliente: Genial, me la llevo. ¿Puedo pagar con tarjeta? Vendedora: Claro. ¿Quiere una bolsa?)</em></p>
+<p>a) What is the customer looking for, and why?<br>b) Why does the salesperson recommend a large?<br>c) How much does the customer pay?<br>d) What can the customer do if the jacket doesn&#39;t fit well at home?</p>
+<details>
+<summary>Respuestas</summary><p>a) A jacket, because it&#39;s getting cold in the mornings.<br>b) Because the medium is tight and the brand runs small.<br>c) 190, because the jacket is on sale.<br>d) The customer can exchange it within 30 days.</p>
+</details><h3>2. ¿Directa o indirecta?</h3>
+<p>Busca las dos preguntas indirectas de la conversación. ¿Cuáles son las preguntas directas?</p>
+<details>
+<summary>Respuestas</summary><p><em>Could you tell me what size you usually wear?</em> → <em>What size do you usually wear?</em><br><em>Do you know if this one comes in black?</em> → <em>Does this one come in black?</em></p>
+</details><h3>3. Dilo con cortesía</h3>
+<p>Di cada oración de una forma más cortés.</p>
+<p>a) You want help?<br>b) Wait here.<br>c) Try this one.<br>d) Give me your card.<br>e) You need a bigger size.<br>f) Come back tomorrow.</p>
+<details>
+<summary>Respuestas</summary><p>a) Would you like some help? · b) Could you wait here, please? / Would you mind waiting here? · c) Would you like to try this one? / I&#39;d recommend trying this one. · d) Could I have your card, please? · e) You might want to try a bigger size. · f) Would you mind coming back tomorrow?</p>
+</details><h3>4. Preguntas indirectas</h3>
+<p>Convierte cada pregunta en indirecta. Empieza con las palabras entre paréntesis.</p>
+<p>a) What size do you need? (Could you tell me…)<br>b) Where are the fitting rooms? (Do you know…)<br>c) Does this come in red? (Do you know if…)<br>d) How much is this shirt? (Could you tell me…)<br>e) When does the sale end? (Do you know…)<br>f) Did you keep the receipt? (Could you tell me if…)</p>
+<details>
+<summary>Respuestas</summary><p>a) Could you tell me what size you need? · b) Do you know where the fitting rooms are? · c) Do you know if this comes in red? · d) Could you tell me how much this shirt is? · e) Do you know when the sale ends? · f) Could you tell me if you kept the receipt?</p>
+</details><h3>5. Ofertas con if</h3>
+<p>Termina cada oferta con tu propia idea.</p>
+<p>a) If you buy two shirts, …<br>b) If it doesn&#39;t fit, …<br>c) If you can&#39;t find your size, …<br>d) If you&#39;d like to think about it, …<br>e) If it&#39;s a gift, …</p>
+<details>
+<summary>Respuestas</summary><p>Ejemplos: a) …we&#39;ll give you 20% off the second one. · b) …you can exchange it within 30 days. · c) …I can order it from our other store. · d) …I can keep it for you until tomorrow. · e) …we can wrap it for you.</p>
+</details><h3>6. -ing después de recommend, suggest y mind</h3>
+<p>Di cada oración con la forma -ing del verbo entre paréntesis.</p>
+<p>a) I&#39;d recommend ___ (try) a size up.<br>b) I&#39;d suggest ___ (wash) it in cold water.<br>c) Would you mind ___ (wait) a moment?<br>d) Have you thought about ___ (buy) the matching pants?<br>e) I&#39;d avoid ___ (put) it in the dryer.</p>
+<details>
+<summary>Respuestas</summary><p>a) trying · b) washing · c) waiting · d) buying · e) putting</p>
+</details><h3>7. Corrige el error</h3>
+<p>Di cada oración correctamente.</p>
+<p>a) Can you tell me what size do you need?<br>b) Do you know where is the fitting room?<br>c) I recommend you to try this one.<br>d) Would you mind to wait?<br>e) If it won&#39;t fit, you can change it.<br>f) Do you know does this come in blue?</p>
+<details>
+<summary>Respuestas</summary><p>a) Can you tell me what size you need? · b) Do you know where the fitting room is? · c) I&#39;d recommend trying this one. · d) Would you mind waiting? · e) If it doesn&#39;t fit, you can change it. · f) Do you know if this comes in blue?</p>
+</details><h3>8. Palabras de la tienda</h3>
+<p>Completa el texto con las palabras del recuadro y luego léelo en voz alta.</p>
+<p><strong>exchange · fitting room · on sale · receipt · refund · size · tight</strong></p>
+<p>Yesterday a customer came back to the store with a dress. &quot;It&#39;s too (1) _____,&quot; she said. &quot;I&#39;d like to (2) _____ it for a bigger (3) _____.&quot; I asked her if she had the (4) _____, and she did. We didn&#39;t have a bigger one, so I offered her a (5) _____. In the end, she found another dress that was (6) _____, tried it on in the (7) _____ and loved it.</p>
+<details>
+<summary>Respuestas</summary><p>1 tight (apretado) · 2 exchange (cambiar) · 3 size (talla) · 4 receipt (boleta) · 5 refund (devolución del dinero) · 6 on sale (en oferta) · 7 fitting room (probador)</p>
+</details><h3>9. Pronunciación: sonar cortés</h3>
+<p>En inglés, la cortesía depende tanto de la voz como de las palabras. Empieza alto y deja que la voz baje suavemente al final; una voz plana puede sonar descortés, aunque digas <em>please</em>. Une las palabras: <em>Could you</em> se dice casi como una sola palabra, «cúyu», y <em>Would you</em> como «wúyu».</p>
+<p>Di cada oración tres veces, primero despacio y luego con naturalidad.</p>
+<p>a) Could you tell me what size you need?<br>b) Would you like to try it on?<br>c) Would you mind waiting a moment?<br>d) If it doesn&#39;t fit, you can exchange it.</p>
+<h3>10. Juego de roles</h3>
+<p>Trabaja con un compañero. Uno es el vendedor y el otro, el cliente, y luego cambian de papel. El vendedor saluda, hace preguntas indirectas, recomienda algo, hace una oferta con <em>if</em> y cierra la venta.</p>
+<p>a) A customer wants a gift for their mother but doesn&#39;t know her size.<br>b) A customer wants to return a shirt but doesn&#39;t have the receipt.<br>c) A tourist likes an alpaca sweater but thinks it&#39;s too expensive.</p>
+<h3>11. Habla de ti</h3>
+<p>Responde cada pregunta en inglés, con oraciones completas y un detalle.</p>
+<ul>
+<li>Have you ever worked with customers? What was difficult?</li>
+<li>What do you say to a customer who is unhappy?</li>
+<li>Do you prefer shopping in stores or online? Why?</li>
+<li>What advice would you give a new salesperson?</li>
+<li>How do stores in your city attract customers during sales?</li>
+</ul>
+<h3>12. Compruébalo</h3>
+<p>a) ¿Es correcto <em>Can you tell me where is the exit?</em>?<br>b) Después de <em>Would you mind</em>, ¿va <em>-ing</em> o <em>to</em>?<br>c) ¿Qué es más cortés: <em>You want a bag?</em> o <em>Would you like a bag?</em></p>
+<details>
+<summary>Respuestas</summary><p>a) No: <em>Can you tell me where the exit is?</em> En una pregunta indirecta, el sujeto va antes del verbo.<br>b) <em>-ing</em>: <em>Would you mind waiting?</em><br>c) <em>Would you like a bag?</em></p>
+</details><p><strong>Recuerda:</strong></p>
+<ul>
+<li>Las preguntas indirectas usan el orden normal, sin <em>do</em>: <em>Could you tell me where the exit is?</em></li>
+<li><em>Would you mind</em>, <em>I&#39;d recommend</em> e <em>I&#39;d suggest</em> + -ing.</li>
+<li>Ofertas con <em>if</em>: <em>if</em> + presente, luego <em>can / will</em> + verbo.</li>
+</ul>
+11:["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$1e"}}]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Atiende a clientes en una tienda de ropa con ofrecimientos y pedidos corteses, preguntas indirectas como «Could you tell me…?» y ofertas con «if»\",\"description\":\"Lee una conversación en una tienda de ropa de Miraflores, practica el inglés cortés e indirecto, y luego actúa una venta desde el saludo hasta el pago.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/\"}"}}]
+13:["$","$L1f",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1d:true
+9:300
+20:null
+9:C
+1c:0
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"
