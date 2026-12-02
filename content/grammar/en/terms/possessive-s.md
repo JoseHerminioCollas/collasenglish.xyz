@@ -6,8 +6,8 @@ examples:
   - sentence: "The **children's** toys are everywhere."
   - sentence: "Is this your **brother's** car?"
   - sentence: "We had lunch at **Maria's**."
-  - sentence: "**Today's** class is cancelled."
-updated: 2026-12-01
+  - sentence: "**Today's** class is canceled."
+updated: 2026-12-02
 ---
 
 The possessive **'s** shows who something belongs to. English puts the owner **first**, where Spanish uses *de*: ***Ana's** book* = el libro **de Ana**.
@@ -35,7 +35,7 @@ The possessive **'s** shows who something belongs to. English puts the owner **f
 
 ## Common mistakes
 
-- ✗ *the house of my parents* ✓ *my parents' house*
+- *the house of my parents* is correct but sounds unnatural: ✓ *my parents' house*
 - ✗ *the car of Juan* ✓ *Juan's car*
 - ✗ *my parents's house* ✓ *my parents' house*
-- ✗ *the table's leg* (thing) ✓ *the leg **of** the table* / *the table leg*
+- *the table's leg* is correct but sounds unnatural for a thing: ✓ *the leg **of** the table* / *the table leg*

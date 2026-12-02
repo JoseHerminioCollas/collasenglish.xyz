@@ -13,7 +13,7 @@ examples:
     translation: "¿Has comido?"
   - sentence: "He **wrote** a letter to his mother."
     translation: "Le escribió una carta a su mamá."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 Todo verbo en inglés tiene tres formas principales: **forma base**, **pasado simple** y **participio pasado**. Los verbos regulares siguen una regla; los irregulares no.
@@ -24,7 +24,7 @@ Se agrega **-ed** para el pasado simple y el participio pasado: *work → worked
 
 - Terminados en -e: agrega **-d**: *live → lived*
 - Consonante + y: **-ied**: *study → studied* (pero *play → played*)
-- Vocal corta acentuada + consonante: se duplica: *stop → stopped, plan → planned*
+- Vocal corta tónica + consonante: se duplica: *stop → stopped, plan → planned* (pero nunca w, x ni y: *fix → fixed, play → played*)
 
 ## Cómo se pronuncia -ed
 

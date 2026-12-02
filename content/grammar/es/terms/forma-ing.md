@@ -13,7 +13,7 @@ examples:
     translation: "Gracias por venir."
   - sentence: "Before **leaving**, close the window."
     translation: "Antes de salir, cierra la ventana."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 La forma -ing es el verbo + **-ing**: *work → working*. Tiene dos trabajos principales: formar los tiempos continuos y funcionar como sustantivo (entonces se suele llamar **gerund**).
@@ -38,7 +38,7 @@ Aquí el español suele usar el infinitivo:
 
 - La mayoría: agrega **-ing**: *work → working, study → studying*
 - **-e** muda: se quita: *make → making* (pero *be → being, see → seeing*)
-- Una vocal acentuada + una consonante: se duplica: *run → running, begin → beginning*
+- Una vocal tónica + una consonante: se duplica: *run → running, begin → beginning* (pero nunca w, x ni y: *fix → fixing, play → playing*)
 - **-ie** → **-ying**: *lie → lying, die → dying*
 
 ## Errores comunes

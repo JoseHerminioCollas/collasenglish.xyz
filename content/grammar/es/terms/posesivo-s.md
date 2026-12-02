@@ -11,9 +11,9 @@ examples:
     translation: "¿Es el carro de tu hermano?"
   - sentence: "We had lunch at **Maria's**."
     translation: "Almorzamos en la casa de María."
-  - sentence: "**Today's** class is cancelled."
+  - sentence: "**Today's** class is canceled."
     translation: "La clase de hoy está cancelada."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 El posesivo **'s** indica de quién es algo. El inglés pone primero al **dueño**, donde el español usa *de*: ***Ana's** book* = el libro **de Ana**.
@@ -41,7 +41,7 @@ El posesivo **'s** indica de quién es algo. El inglés pone primero al **dueño
 
 ## Errores comunes
 
-- ✗ *the house of my parents* ✓ *my parents' house*
+- *the house of my parents* es correcto, pero suena poco natural: ✓ *my parents' house*
 - ✗ *the car of Juan* ✓ *Juan's car*
 - ✗ *my parents's house* ✓ *my parents' house*
-- ✗ *the table's leg* (cosa) ✓ *the leg **of** the table* / *the table leg*
+- *the table's leg* es correcto, pero suena poco natural con una cosa: ✓ *the leg **of** the table* / *the table leg*

@@ -7,7 +7,7 @@ examples:
   - sentence: "It's **getting cold**."
   - sentence: "This soup **tastes delicious**."
   - sentence: "She **became** a **doctor**."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 A linking verb doesn't describe an action. It joins the subject to a word that describes or names it, called the **complement**: *She **is** a teacher. He **seems** tired.*
@@ -38,10 +38,10 @@ Spanish often uses a reflexive (*ponerse, volverse, hacerse*) for a change of st
 
 ## Ser and estar
 
-English has one verb, *be*, for both *ser* and *estar*: *She **is** a doctor* (es). *She **is** tired* (está). See [auxiliary verb](/en/grammar/auxiliary-verb/) for *be* as a helper.
+English has one verb, *be*, for both *ser* and *estar*: *She **is** a doctor* (es). *She **is** tired* (está). Some Spanish expressions with *tener* also use *be*: see [be, not have](/en/grammar/be-not-have/).
 
 ## Common mistakes
 
 - ✗ *The soup tastes deliciously.* ✓ *The soup tastes **delicious**.*
 - ✗ *I feel badly.* ✓ *I feel **bad**.*
-- ✗ *She is very tiredly.* ✓ *She is very **tired**.*
+- ✗ *She speaks English good.* ✓ *She speaks English **well**.* (*speak* is an action, not a linking verb, so it takes an adverb)

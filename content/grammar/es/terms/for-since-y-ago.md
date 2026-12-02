@@ -13,7 +13,7 @@ examples:
     translation: "Está aquí desde el lunes."
   - sentence: "When did you start? Two months **ago**."
     translation: "¿Cuándo empezaste? Hace dos meses."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 *Hace* (y *desde*) tiene tres versiones en inglés. La elección depende de si la situación **sigue** o **ya terminó**.
@@ -36,7 +36,7 @@ Un momento: *since 2023, since Monday, since 8 a.m., since I was a child*. Sobre
 
 ## Ago
 
-Va **después** del tiempo: *two days **ago*** (no *ago two days*). Siempre con el [pasado simple](/gramatica/pasado-simple/): *I **saw** her a week ago.*
+Va **después** del tiempo: *two days **ago*** (no *ago two days*). Con un tiempo pasado, normalmente el [pasado simple](/gramatica/pasado-simple/): *I **saw** her a week ago.* (También *I was living in Lima two years ago.*)
 
 ## Preguntas
 

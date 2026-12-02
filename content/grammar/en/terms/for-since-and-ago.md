@@ -7,7 +7,7 @@ examples:
   - sentence: "We waited **for** an hour."
   - sentence: "She's been here **since** Monday."
   - sentence: "When did you start? Two months **ago**."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 Spanish *hace* (and *desde*) has three English versions. The choice depends on whether the situation **continues** or is **finished**.
@@ -30,7 +30,7 @@ A point in time: *since 2023, since Monday, since 8 a.m., since I was a child*. 
 
 ## Ago
 
-Goes **after** the time: *two days **ago*** (not *ago two days*). Always with the [past simple](/en/grammar/past-simple/): *I **saw** her a week ago.*
+Goes **after** the time: *two days **ago*** (not *ago two days*). With a past tense, usually the [past simple](/en/grammar/past-simple/): *I **saw** her a week ago.* (Also *I was living in Lima two years ago.*)
 
 ## Questions
 

@@ -7,7 +7,7 @@ examples:
   - sentence: "Do you **mind waiting**?"
   - sentence: "I **stopped smoking** last year."
   - sentence: "**Remember to call** your mother."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 When one verb follows another, the first verb decides the form of the second: **-ing** or **to + base form**. Spanish always uses the infinitive (*disfruto cocinar, quiero viajar*), so English needs some memorizing.
@@ -39,7 +39,7 @@ When one verb follows another, the first verb decides the form of the second: **
 | stop | stop an activity: *I stopped **smoking**.* (dejé de fumar) | stop in order to: *I stopped **to smoke**.* (paré para fumar) |
 | remember | remember the past: *I remember **meeting** her.* (recuerdo haberla conocido) | remember a task: *Remember **to call**.* (acuérdate de llamar) |
 | forget | forget the past (mostly in *I'll never forget*) | forget a task: *I forgot **to lock** the door.* |
-| try | experiment: *Try **adding** salt.* (prueba a agregar sal) | make an effort: *I tried **to open** it.* (intenté abrirlo) |
+| try | experiment: *Try **adding** salt.* (prueba agregándole sal) | make an effort: *I tried **to open** it.* (intenté abrirlo) |
 
 ## Common mistakes
 

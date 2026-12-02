@@ -13,7 +13,7 @@ examples:
     translation: "Dejé de fumar el año pasado."
   - sentence: "**Remember to call** your mother."
     translation: "Acuérdate de llamar a tu mamá."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 Cuando un verbo va después de otro, el primero decide la forma del segundo: **-ing** o **to + forma base**. El español siempre usa el infinitivo (*disfruto cocinar, quiero viajar*), así que en inglés hay que memorizar algunos.
@@ -45,7 +45,7 @@ Cuando un verbo va después de otro, el primero decide la forma del segundo: **-
 | stop | dejar una actividad: *I stopped **smoking**.* (dejé de fumar) | parar para: *I stopped **to smoke**.* (paré para fumar) |
 | remember | recordar el pasado: *I remember **meeting** her.* (recuerdo haberla conocido) | acordarse de una tarea: *Remember **to call**.* (acuérdate de llamar) |
 | forget | olvidar el pasado (sobre todo en *I'll never forget*) | olvidarse de una tarea: *I forgot **to lock** the door.* |
-| try | probar: *Try **adding** salt.* (prueba a agregar sal) | intentar: *I tried **to open** it.* (intenté abrirlo) |
+| try | probar: *Try **adding** salt.* (prueba agregándole sal) | intentar: *I tried **to open** it.* (intenté abrirlo) |
 
 ## Errores comunes
 

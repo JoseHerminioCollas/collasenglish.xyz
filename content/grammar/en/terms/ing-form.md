@@ -7,7 +7,7 @@ examples:
   - sentence: "She's good at **cooking**."
   - sentence: "Thanks for **coming**."
   - sentence: "Before **leaving**, close the window."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 The -ing form is the verb + **-ing**: *work → working*. It has two big jobs: making the continuous tenses, and working like a noun (then it's often called a **gerund**).
@@ -32,7 +32,7 @@ Here Spanish usually uses the infinitive:
 
 - Most verbs: add **-ing**: *work → working, study → studying*
 - Silent **-e**: drop it: *make → making* (but *be → being, see → seeing*)
-- One stressed vowel + one consonant: double it: *run → running, begin → beginning*
+- One stressed vowel + one consonant: double it: *run → running, begin → beginning* (but never w, x or y: *fix → fixing, play → playing*)
 - **-ie** → **-ying**: *lie → lying, die → dying*
 
 ## Common mistakes

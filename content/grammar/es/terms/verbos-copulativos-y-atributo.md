@@ -8,12 +8,12 @@ examples:
   - sentence: "You **look great**."
     translation: "Te ves muy bien."
   - sentence: "It's **getting cold**."
-    translation: "Está haciendo frío."
+    translation: "Está empezando a hacer frío."
   - sentence: "This soup **tastes delicious**."
     translation: "Esta sopa está deliciosa."
   - sentence: "She **became** a **doctor**."
     translation: "Se hizo doctora."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 Un verbo copulativo no describe una acción. Une el sujeto con una palabra que lo describe o lo nombra, llamada **atributo**: *She **is** a teacher. He **seems** tired.*
@@ -44,10 +44,10 @@ El español suele usar un reflexivo (*ponerse, volverse, hacerse*) para un cambi
 
 ## Ser y estar
 
-El inglés tiene un solo verbo, *be*, para *ser* y *estar*: *She **is** a doctor* (es). *She **is** tired* (está). Mira [verbo auxiliar](/gramatica/verbo-auxiliar/) para *be* como auxiliar.
+El inglés tiene un solo verbo, *be*, para *ser* y *estar*: *She **is** a doctor* (es). *She **is** tired* (está). Algunas expresiones con *tener* en español también usan *be*: mira [be, no have](/gramatica/be-no-have/).
 
 ## Errores comunes
 
 - ✗ *The soup tastes deliciously.* ✓ *The soup tastes **delicious**.*
 - ✗ *I feel badly.* ✓ *I feel **bad**.*
-- ✗ *She is very tiredly.* ✓ *She is very **tired**.*
+- ✗ *She speaks English good.* ✓ *She speaks English **well**.* (*speak* es una acción, no un verbo copulativo, así que lleva adverbio)

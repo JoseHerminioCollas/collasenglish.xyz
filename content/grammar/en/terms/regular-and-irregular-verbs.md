@@ -7,7 +7,7 @@ examples:
   - sentence: "I **bought** a new phone."
   - sentence: "Have you **eaten**?"
   - sentence: "He **wrote** a letter to his mother."
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 Every English verb has three main forms: **base form**, **past simple** and **past participle**. Regular verbs follow one rule; irregular verbs don't.
@@ -18,7 +18,7 @@ Add **-ed** for both the past simple and the past participle: *work → worked �
 
 - Ending in -e: add **-d**: *live → lived*
 - Consonant + y: **-ied**: *study → studied* (but *play → played*)
-- Short stressed vowel + consonant: double it: *stop → stopped, plan → planned*
+- Short stressed vowel + consonant: double it: *stop → stopped, plan → planned* (but never w, x or y: *fix → fixed, play → played*)
 
 ## How to say -ed
 
