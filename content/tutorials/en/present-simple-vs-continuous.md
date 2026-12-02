@@ -1,9 +1,11 @@
 ---
-title: "Present simple vs. present continuous: I work or I'm working"
-description: "In Spanish, «trabajo» covers both. In English you have to choose between the present simple and the present continuous. When to use each, with the mistakes Spanish speakers often make."
+title: "Present simple vs. present continuous: \"I work\" or \"I'm working\""
+description: "In Spanish, \"trabajo\" covers both. In English you have to choose between the present simple and the present continuous."
 pair: present-simple-vs-continuous
 terms: [present-simple, present-continuous]
-order: 1
+levels: [a2, b1]
+topics: [daily-life, work]
+order: 3
 updated: 2026-12-01
 ---
 

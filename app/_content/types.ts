@@ -50,6 +50,25 @@ export type SectionContent = {
   tutorialsTitle: string;
 };
 
+/** Language levels (CEFR) a tutorial can have, set in its `levels` front matter. */
+export const TUTORIAL_LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"] as const;
+export type TutorialLevel = (typeof TUTORIAL_LEVELS)[number];
+
+/**
+ * Topics a tutorial can have, set in its `topics` front matter. To add one,
+ * add it here and give it a name and hover text in both tutorials.ts files.
+ */
+export const TUTORIAL_TOPICS = [
+  "daily-life",
+  "home-and-neighborhood",
+  "free-time",
+  "travel-and-vacations",
+  "restaurants-and-food",
+  "shopping-and-selling",
+  "work",
+] as const;
+export type TutorialTopic = (typeof TUTORIAL_TOPICS)[number];
+
 /** Text for the tutorials list page and the tutorial pages. */
 export type TutorialsContent = {
   metaTitle: string;
@@ -60,4 +79,27 @@ export type TutorialsContent = {
   covers: string;
   /** Tutorial page: link back to the list. */
   backToIndex: string;
+  /** Label before a tutorial's levels. */
+  levelsLabel: string;
+  /**
+   * Each level's label; what it means (hover text on the label, and the
+   * levels section of the list page); and who should start there.
+   */
+  levels: Record<TutorialLevel, { name: string; title: string; start: string }>;
+  /** Labels for a lesson's points in the tutorial header (front matter time, target, watch). */
+  timeLabel: string;
+  targetLabel: string;
+  watchLabel: string;
+  /** Label before a tutorial's topics. */
+  topicsLabel: string;
+  /** Each topic's label, and hover text that explains it. */
+  topics: Record<TutorialTopic, { name: string; title: string }>;
+  /** List page: section that explains the levels and where to start. */
+  levelsTitle: string;
+  /** Hover text on the levels title, which opens and closes the section. */
+  levelsToggle: string;
+  levelsIntro: string;
+  /** Advice for readers who don't know their level, then a link to the contact page. */
+  levelsNotSure: string;
+  levelsNotSureLink: string;
 };

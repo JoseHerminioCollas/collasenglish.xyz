@@ -4,7 +4,13 @@ import path from "node:path";
 import matter from "gray-matter";
 import { marked } from "marked";
 import { getDictionary } from "../_content";
-import type { Term } from "../_content/types";
+import {
+  TUTORIAL_LEVELS,
+  TUTORIAL_TOPICS,
+  type Term,
+  type TutorialLevel,
+  type TutorialTopic,
+} from "../_content/types";
 import { makeAnchors } from "./anchors";
 import {
   SECTIONS,
@@ -34,7 +40,10 @@ import {
  *   Tutorials: their own section (/tutoriales/, /en/tutorials/), and listed
  *   on the page of each grammar term they cover. Front matter: title,
  *   description, pair (same in both languages), terms (link names of the
- *   grammar terms it covers, in this language), optional order, updated.
+ *   grammar terms it covers, in this language), levels (from
+ *   TUTORIAL_LEVELS, e.g. [a1, a2]), topics (from TUTORIAL_TOPICS),
+ *   optional time, target, watch (lesson points shown in the header;
+ *   inline Markdown), optional order, updated.
  */
 const CONTENT_DIR = path.join(process.cwd(), "content");
 const LOCALES = ["es", "en"] as const;
@@ -68,6 +77,10 @@ export type Tutorial = Common & {
   title: string;
   pair: string;
   terms: string[];
+  levels: TutorialLevel[];
+  topics: TutorialTopic[];
+  /** Lesson points shown in the header, as HTML (from inline Markdown). Optional. */
+  points: { time?: string; target?: string; watch?: string };
   order: number;
 };
 
@@ -183,6 +196,24 @@ export function getTermCounterpart(page: TermPage): TermPage | undefined {
   );
 }
 
+/** Inline Markdown (e.g. *italics*) from a front matter string, as HTML. */
+function inline(value: unknown): string | undefined {
+  return value ? (marked.parseInline(String(value), { async: false }) as string) : undefined;
+}
+
+/** A front matter list whose entries must all come from a fixed list. */
+function fromList<T extends string>(where: string, key: string, value: unknown, allowed: readonly T[]): T[] {
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new Error(`${where}: "${key}" must list at least one of ${allowed.join(", ")}`);
+  }
+  for (const entry of value) {
+    if (!allowed.includes(entry)) {
+      throw new Error(`${where}: "${key}" lists "${entry}"; use one of ${allowed.join(", ")}`);
+    }
+  }
+  return value as T[];
+}
+
 export function getTutorials(locale: Locale): Tutorial[] {
   return cached(`tutorials:${locale}`, () => {
     const terms = guideTerms(TUTORIAL_TERMS, locale);
@@ -197,12 +228,21 @@ export function getTutorials(locale: Locale): Tutorial[] {
             throw new Error(`${where}: "terms" lists "${name}", which is not a term's link name in the guide`);
           }
         }
+        const levels = fromList(where, "levels", required("levels"), TUTORIAL_LEVELS);
+        const topics = fromList(where, "topics", required("topics"), TUTORIAL_TOPICS);
         return {
           ...common,
           kind: "tutorial" as const,
           title: String(required("title")),
           pair: String(required("pair")),
           terms: covered.map(String),
+          levels,
+          topics,
+          points: {
+            time: inline(data.time),
+            target: inline(data.target),
+            watch: inline(data.watch),
+          },
           order: Number(data.order ?? Number.MAX_SAFE_INTEGER),
         };
       })

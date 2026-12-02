@@ -1,4 +1,5 @@
 import Link from "next/link";
+import TutorialThemes from "./TutorialThemes";
 import TermDetails from "./TermDetails";
 import { getDictionary } from "../_content";
 import { SITE_URL, sectionPath, termPath, tutorialPath, tutorialsPath } from "../_lib/i18n";
@@ -73,18 +74,36 @@ export default function SectionPageView({ page }: { page: TermPage | Tutorial })
           </dl>
         ) : (
           <>
+            <TutorialThemes locale={locale} tutorial={page} className="mb-3" />
             <p className="text-lg">{page.description}</p>
-            <p className="mt-3">
-              {tu.covers}:{" "}
-              {terms.map((t, i) => (
-                <span key={t.slug}>
-                  {i > 0 && " · "}
-                  <Link href={termHref(t)} className="underline hover:opacity-80">
-                    {shortName(t.item.term)}
-                  </Link>
-                </span>
-              ))}
-            </p>
+            <div className="mt-3 flex flex-col gap-2">
+              <p>
+                {tu.covers}:{" "}
+                {terms.map((t, i) => (
+                  <span key={t.slug}>
+                    {i > 0 && " · "}
+                    <Link href={termHref(t)} className="underline hover:opacity-80">
+                      {shortName(t.item.term)}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+              {(
+                [
+                  [tu.timeLabel, page.points.time],
+                  [tu.targetLabel, page.points.target],
+                  [tu.watchLabel, page.points.watch],
+                ] as const
+              ).map(
+                ([label, html]) =>
+                  html && (
+                    // HTML comes from our own front matter (inline Markdown).
+                    <p key={label}>
+                      {label}: <span dangerouslySetInnerHTML={{ __html: html }} />
+                    </p>
+                  ),
+              )}
+            </div>
           </>
         )}
       </header>

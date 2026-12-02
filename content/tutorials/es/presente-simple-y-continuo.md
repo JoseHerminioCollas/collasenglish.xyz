@@ -1,9 +1,11 @@
 ---
-title: "Presente simple y presente continuo: I work o I'm working"
-description: "En español, «trabajo» sirve para todo. En inglés tienes que elegir entre presente simple y presente continuo. Cuándo usar cada uno, con los errores típicos de los hispanohablantes."
+title: "Presente simple y presente continuo: «I work» o «I'm working»"
+description: "En español, «trabajo» sirve para todo. En inglés tienes que elegir entre presente simple y presente continuo."
 pair: present-simple-vs-continuous
 terms: [presente-simple, presente-continuo]
-order: 1
+levels: [a2, b1]
+topics: [daily-life, work]
+order: 3
 updated: 2026-12-01
 ---
 

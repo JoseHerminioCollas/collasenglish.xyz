@@ -34,6 +34,9 @@ body {
 .lesson th, .lesson td { border: 1px solid color-mix(in srgb, var(--foreground) 25%, transparent); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
 .lesson th { font-weight: 700; }
 .lesson code { font-family: var(--font-geist-mono), monospace; font-size: 0.95em; }
+.lesson details { border: 1px solid color-mix(in srgb, var(--foreground) 25%, transparent); border-radius: 0.5rem; padding: 0.5rem 1rem; }
+.lesson summary { cursor: pointer; font-weight: 600; }
+.lesson details[open] summary { margin-bottom: 0.5rem; }
 
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

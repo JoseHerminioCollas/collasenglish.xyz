@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { shortName } from "./SectionPageView";
+import TutorialThemes from "./TutorialThemes";
+import { ContactCta } from "./TrackedLink";
+import { TUTORIAL_LEVELS } from "../_content/types";
 import { getDictionary } from "../_content";
-import { sectionPath, termPath, tutorialPath, type Locale } from "../_lib/i18n";
+import { localePath, sectionPath, termPath, tutorialPath, type Locale } from "../_lib/i18n";
 import { getTutorials, guideTerm } from "../_lib/sectionPages";
 
 /** List of all tutorials in one language, each with the grammar terms it covers. */
@@ -16,6 +19,45 @@ export default function TutorialsIndexView({ locale }: { locale: Locale }) {
         <p className="text-lg">{tu.intro}</p>
       </section>
 
+      {/* Closed by default; the arrow turns when it opens. */}
+      <details className="group border border-foreground/20 rounded-lg p-5">
+        <summary
+          title={tu.levelsToggle}
+          className="flex items-center gap-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden"
+        >
+          <span aria-hidden className="text-xl transition-transform group-open:rotate-90">
+            ▶
+          </span>
+          <h2 className="text-2xl font-bold">{tu.levelsTitle}</h2>
+        </summary>
+        <p className="mt-4 mb-4">{tu.levelsIntro}</p>
+        <dl className="flex flex-col gap-4 mb-4">
+          {TUTORIAL_LEVELS.map((level) => (
+            <div key={level}>
+              <dt>
+                <span className="inline-block border border-foreground/30 rounded-full px-3 py-0.5 text-sm font-semibold">
+                  {tu.levels[level].name}
+                </span>
+              </dt>
+              <dd className="mt-1">
+                {tu.levels[level].title} <strong>{tu.levels[level].start}</strong>
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <p>
+          {tu.levelsNotSure}{" "}
+          <ContactCta
+            href={localePath(locale, "/contact/")}
+            location="tutorials_levels"
+            className="underline hover:opacity-80"
+          >
+            {tu.levelsNotSureLink}
+          </ContactCta>
+          .
+        </p>
+      </details>
+
       <ul className="flex flex-col gap-5">
         {tutorials.map((t) => (
           <li key={t.slug} className="border border-foreground/20 rounded-lg p-5">
@@ -25,6 +67,7 @@ export default function TutorialsIndexView({ locale }: { locale: Locale }) {
             >
               {t.title}
             </Link>
+            <TutorialThemes locale={locale} tutorial={t} className="mb-2" />
             <p className="mb-2">{t.description}</p>
             <p className="text-sm">
               {tu.covers}:{" "}
