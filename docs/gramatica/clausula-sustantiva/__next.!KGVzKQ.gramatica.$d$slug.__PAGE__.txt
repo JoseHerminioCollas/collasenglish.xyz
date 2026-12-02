@@ -1,0 +1,53 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T767,<p>Una cláusula sustantiva funciona como un sustantivo: de sujeto o de objeto en la oración. Empieza con <em>that</em>, con una palabra interrogativa (<em>what, where, who, how, why, when</em>), o con <em>if / whether</em>.</p>
+<h2>Con that</h2>
+<p>Después de verbos de pensar y decir: <em>I think <strong>(that)</strong> she&#39;s right. He said <strong>(that)</strong> he was tired.</em> Al hablar, <em>that</em> se suele omitir.</p>
+<h2>Con palabras interrogativas: preguntas indirectas</h2>
+<p>Cuando una pregunta va dentro de otra oración, usa el <strong>orden normal</strong> (sujeto + verbo), no el orden de pregunta, y sin <em>do</em>:</p>
+<ul>
+<li><em>Where <strong>is</strong> the bank?</em> → <em>Can you tell me where <strong>the bank is</strong>?</em></li>
+<li><em>What <strong>does</strong> he want?</em> → <em>I don&#39;t know what <strong>he wants</strong>.</em></li>
+<li><em>When <strong>did</strong> they arrive?</em> → <em>Do you know when <strong>they arrived</strong>?</em></li>
+</ul>
+<p>Las preguntas indirectas son una forma cortés de preguntar: <em>Could you tell me what time <strong>it is</strong>?</em></p>
+<h2>Con if o whether</h2>
+<p>Para preguntas de sí o no: <em>Is it going to rain?</em> → <em>I wonder <strong>if</strong> it&#39;s going to rain.</em> (si)</p>
+<h2>Como sujeto</h2>
+<p><em><strong>What you said</strong> is true.</em> (Lo que dijiste…) <em>Lo que</em> en español = <strong>what</strong> en inglés: <em>I like <strong>what</strong> you did.</em></p>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>I don&#39;t know what does he want.</em> ✓ <em>I don&#39;t know what <strong>he wants</strong>.</em></li>
+<li>✗ <em>Can you tell me where is the bank?</em> ✓ <em>Can you tell me where <strong>the bank is</strong>?</em></li>
+<li>✗ <em>The that you said is true.</em> ✓ <em><strong>What</strong> you said is true.</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#clausula-sustantiva","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[8,". ","Cláusulas"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Cláusula sustantiva (noun clause)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Cláusula que funciona como un sustantivo, de sujeto o de objeto. Suele empezar con that, what, where o whether."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I think **that she's right**.",{"children":[["$","span",null,{"className":"block","children":["I think ",["$","strong","1",{"children":"that she's right"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Creo que tiene razón."}]]}],["$","li","I don't know **what he wants**.",{"children":[["$","span",null,{"className":"block","children":["I don't know ",["$","strong","1",{"children":"what he wants"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"No sé qué quiere."}]]}],["$","li","Can you tell me **where the bank is**?",{"children":[["$","span",null,{"className":"block","children":["Can you tell me ",["$","strong","1",{"children":"where the bank is"}],"?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Me puede decir dónde está el banco?"}]]}],["$","li","I wonder **if it will rain**.",{"children":[["$","span",null,{"className":"block","children":["I wonder ",["$","strong","1",{"children":"if it will rain"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Me pregunto si va a llover."}]]}],["$","li","**What you said** is true.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"What you said"}]," is true."]}],["$","span",null,{"className":"block opacity-70","children":"Lo que dijiste es verdad."}]]}],["$","li","She asked me **whether I was ready**.",{"children":[["$","span",null,{"className":"block","children":["She asked me ",["$","strong","1",{"children":"whether I was ready"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Me preguntó si estaba lista."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"clausula-sustantiva","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cláusula sustantiva (noun clause) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Las cláusulas sustantivas en inglés: cláusulas con that, what, where, whether e if que funcionan como sujeto u objeto, y el orden de las palabras en preguntas indirectas."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/clausula-sustantiva/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/clausula-sustantiva/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/noun-clause/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/clausula-sustantiva/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Cláusula sustantiva (noun clause)\",\"description\":\"Las cláusulas sustantivas en inglés: cláusulas con that, what, where, whether e if que funcionan como sujeto u objeto, y el orden de las palabras en preguntas indirectas.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/clausula-sustantiva/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

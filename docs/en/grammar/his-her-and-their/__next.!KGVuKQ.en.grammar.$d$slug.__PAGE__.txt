@@ -1,0 +1,84 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T783,<p>Spanish <em>su</em> can mean <em>his, her, its, their</em> or <em>your</em> (usted), and it agrees with the <strong>thing owned</strong> (<em>su hermana, sus llaves</em>). English possessives depend on the <strong>owner</strong>.</p>
+<h2>Choose by the owner</h2>
+<table>
+<thead>
+<tr>
+<th>Owner</th>
+<th>Possessive</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>a man</td>
+<td><strong>his</strong></td>
+<td><em>Juan and <strong>his</strong> sister</em></td>
+</tr>
+<tr>
+<td>a woman</td>
+<td><strong>her</strong></td>
+<td><em>Ana and <strong>her</strong> brother</em></td>
+</tr>
+<tr>
+<td>a thing, animal, company</td>
+<td><strong>its</strong></td>
+<td><em>The company changed <strong>its</strong> name.</em></td>
+</tr>
+<tr>
+<td>more than one</td>
+<td><strong>their</strong></td>
+<td><em>The students and <strong>their</strong> teacher</em></td>
+</tr>
+<tr>
+<td>you</td>
+<td><strong>your</strong></td>
+<td><em>Is this <strong>your</strong> bag?</em></td>
+</tr>
+</tbody></table>
+<h2>No plural</h2>
+<p>The possessive doesn&#39;t change if the thing is plural: <em>María lost <strong>her</strong> keys</em> (not <em>hers keys</em>). <em>Carlos is visiting <strong>his</strong> parents.</em></p>
+<h2>Its and it&#39;s</h2>
+<ul>
+<li><strong>its</strong> = possessive (su): <em>The dog wagged <strong>its</strong> tail.</em></li>
+<li><strong>it&#39;s</strong> = <em>it is</em> or <em>it has</em>: <em><strong>It&#39;s</strong> cold.</em></li>
+</ul>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>Ana and his brother.</em> ✓ <em>Ana and <strong>her</strong> brother.</em></li>
+<li>✗ <em>Juan loves her mother.</em> (his own mother) ✓ <em>Juan loves <strong>his</strong> mother.</em></li>
+<li>✗ <em>The students and his teacher.</em> ✓ <em>The students and <strong>their</strong> teacher.</em></li>
+<li>✗ <em>The company changed it&#39;s name.</em> ✓ <em>The company changed <strong>its</strong> name.</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#his-her-and-their","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[11,". ","English compared with Spanish"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"His, her and their"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Spanish \"su\" depends on the thing owned; English his, her and their depend on the owner."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","Juan and **his** sister.",{"children":[["$","span",null,{"className":"block","children":["Juan and ",["$","strong","1",{"children":"his"}]," sister."]}],"$undefined"]}],["$","li","Ana and **her** brother.",{"children":[["$","span",null,{"className":"block","children":["Ana and ",["$","strong","1",{"children":"her"}]," brother."]}],"$undefined"]}],["$","li","The students and **their** teacher.",{"children":[["$","span",null,{"className":"block","children":["The students and ",["$","strong","1",{"children":"their"}]," teacher."]}],"$undefined"]}],["$","li","María lost **her** keys.",{"children":[["$","span",null,{"className":"block","children":["María lost ",["$","strong","1",{"children":"her"}]," keys."]}],"$undefined"]}],["$","li","Carlos is visiting **his** parents.",{"children":[["$","span",null,{"className":"block","children":["Carlos is visiting ",["$","strong","1",{"children":"his"}]," parents."]}],"$undefined"]}],["$","li","The company changed **its** name.",{"children":[["$","span",null,{"className":"block","children":["The company changed ",["$","strong","1",{"children":"its"}]," name."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"his-her-and-their","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"His, her and their | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"His, her and their for Spanish speakers: why English possessives depend on the owner, not the thing owned, unlike Spanish su."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/his-her-and-their/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/his-her-y-their/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/his-her-and-their/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/his-her-y-their/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"His, her and their\",\"description\":\"His, her and their for Spanish speakers: why English possessives depend on the owner, not the thing owned, unlike Spanish su.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/his-her-and-their/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

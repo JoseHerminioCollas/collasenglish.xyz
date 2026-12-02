@@ -1,0 +1,81 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:Tab5,<p>The present perfect connects the past with the present. It looks like Spanish <em>he trabajado</em>, but it&#39;s used differently: often where Spanish uses the present (<em>vivo aquí desde…</em>) or the simple past (<em>ya se fueron</em>).</p>
+<h2>Form</h2>
+<p><strong>subject + have / has + past participle</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Affirmative</th>
+<th>Negative</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>I / you / we / they</td>
+<td>I <strong>have worked</strong> (I&#39;ve)</td>
+<td>I <strong>haven&#39;t worked</strong></td>
+<td><strong>Have</strong> you worked?</td>
+</tr>
+<tr>
+<td>he / she / it</td>
+<td>she <strong>has worked</strong> (she&#39;s)</td>
+<td>she <strong>hasn&#39;t worked</strong></td>
+<td><strong>Has</strong> she worked?</td>
+</tr>
+</tbody></table>
+<p>See <a href="/en/grammar/past-participle/">past participle</a> for irregular forms: <em>been, gone, seen, done</em>.</p>
+<h2>When to use it</h2>
+<ul>
+<li><strong>Experiences</strong> in your life, without saying when: <em>I&#39;ve <strong>been</strong> to Machu Picchu. Have you <strong>ever</strong> eaten cuy?</em></li>
+<li><strong>Recent news</strong> with a result now: <em>She&#39;s <strong>just</strong> arrived. I&#39;ve <strong>lost</strong> my keys.</em></li>
+<li><strong>Situations that continue</strong> to now, with <em>for</em> and <em>since</em>: <em>I&#39;ve <strong>lived</strong> here <strong>for</strong> five years / <strong>since</strong> 2020.</em> See <a href="/en/grammar/present-perfect-for-unfinished-time/">present perfect for unfinished time</a>.</li>
+<li><strong>Unfinished time</strong>: <em>I&#39;ve drunk three coffees <strong>today</strong>.</em></li>
+</ul>
+<h2>Time words</h2>
+<p><em>ever, never, just, already, yet, so far, recently, for, since</em></p>
+<ul>
+<li><em>already</em> (ya) in positive sentences; <em>yet</em> (todavía, ya) in negatives and questions, at the end: <em>Have you finished <strong>yet</strong>? I haven&#39;t finished <strong>yet</strong>.</em></li>
+</ul>
+<h2>Not with a finished time</h2>
+<p>With <em>yesterday, last week, in 2019, ago</em> and other finished times, use the <a href="/en/grammar/past-simple/">past simple</a>: ✓ <em>I <strong>saw</strong> her yesterday.</em> ✗ <em>I have seen her yesterday.</em></p>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>I live here since 2020.</em> ✓ <em>I&#39;<strong>ve lived</strong> here since 2020.</em></li>
+<li>✗ <em>I have visited Lima last year.</em> ✓ <em>I <strong>visited</strong> Lima last year.</em></li>
+<li>✗ <em>She has went.</em> ✓ <em>She has <strong>gone</strong>.</em></li>
+<li>✗ <em>I haven&#39;t finished still.</em> ✓ <em>I haven&#39;t finished <strong>yet</strong>.</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#present-perfect","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[5,". ","Tenses"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Present perfect"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Past actions or experiences connected to the present."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I **have been** to Machu Picchu twice.",{"children":[["$","span",null,{"className":"block","children":["I ",["$","strong","1",{"children":"have been"}]," to Machu Picchu twice."]}],"$undefined"]}],["$","li","She **has just arrived**.",{"children":[["$","span",null,{"className":"block","children":["She ",["$","strong","1",{"children":"has just arrived"}],"."]}],"$undefined"]}],["$","li","**Have** you ever **eaten** cuy?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Have"}]," you ever ",["$","strong","3",{"children":"eaten"}]," cuy?"]}],"$undefined"]}],["$","li","We **haven't finished** yet.",{"children":[["$","span",null,{"className":"block","children":["We ",["$","strong","1",{"children":"haven't finished"}]," yet."]}],"$undefined"]}],["$","li","**I've lived** here for five years.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"I've lived"}]," here for five years."]}],"$undefined"]}],["$","li","**They've already left**.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"They've already left"}],"."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"present-perfect","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Present perfect | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"How to form and use the present perfect in English: experiences, recent news, and situations that continue to now, with ever, never, already, yet, for and since."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/present-perfect/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/presente-perfecto/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/present-perfect/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/presente-perfecto/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Present perfect\",\"description\":\"How to form and use the present perfect in English: experiences, recent news, and situations that continue to now, with ever, never, already, yet, for and since.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/present-perfect/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

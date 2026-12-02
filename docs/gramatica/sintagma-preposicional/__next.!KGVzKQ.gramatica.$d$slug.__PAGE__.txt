@@ -1,0 +1,59 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T734,<p>Un sintagma preposicional es una <a href="/gramatica/preposicion/">preposición</a> seguida de un sintagma nominal (o un pronombre, o una forma -ing): <em>on <strong>the table</strong>, with <strong>me</strong>, before <strong>leaving</strong></em>.</p>
+<h2>Qué indica</h2>
+<ul>
+<li><strong>Dónde</strong>: <em>in the kitchen, on the wall, at the station</em></li>
+<li><strong>Cuándo</strong>: <em>in the morning, on Monday, at 6, after class</em></li>
+<li><strong>Cómo</strong>: <em>by bus, with a pen, in English</em></li>
+<li><strong>Cuál</strong> (después de un sustantivo): <em>the girl <strong>with the red bag</strong>, the book <strong>on the table</strong></em></li>
+</ul>
+<h2>Posición</h2>
+<ul>
+<li>Al final de la oración, normalmente: <em>We met <strong>in Cusco</strong> <strong>in 2020</strong>.</em> El lugar suele ir antes que el tiempo.</li>
+<li>Después de un sustantivo, para describirlo: <em>the house <strong>on the corner</strong></em></li>
+<li>Al principio, para dar énfasis: <em><strong>In the morning</strong>, I go running.</em></li>
+</ul>
+<h2>La preposición al final</h2>
+<p>En preguntas y oraciones de relativo, el inglés suele poner la preposición al final, algo que choca a los hispanohablantes:</p>
+<ul>
+<li><em>Who did you talk <strong>to</strong>?</em> (¿Con quién hablaste?)</li>
+<li><em>What are you looking <strong>for</strong>?</em> (¿Qué estás buscando?)</li>
+<li><em>the house I live <strong>in</strong></em> (la casa en la que vivo)</li>
+</ul>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>With who did you talk?</em> (muy formal) ✓ <em>Who did you talk <strong>to</strong>?</em></li>
+<li>✗ <em>I go to work in bus.</em> ✓ <em>I go to work <strong>by</strong> bus.</em></li>
+<li>✗ <em>the girl of the red bag</em> ✓ <em>the girl <strong>with</strong> the red bag</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#sintagma-preposicional","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[7,". ","Sintagmas"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Sintagma preposicional (prepositional phrase)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Una preposición seguida de un sintagma nominal. Dice dónde, cuándo, cómo o cuál."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","The keys are **on the table**.",{"children":[["$","span",null,{"className":"block","children":["The keys are ",["$","strong","1",{"children":"on the table"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Las llaves están en la mesa."}]]}],["$","li","We'll meet **in the morning**.",{"children":[["$","span",null,{"className":"block","children":["We'll meet ",["$","strong","1",{"children":"in the morning"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Nos vemos en la mañana."}]]}],["$","li","The girl **with the red bag** is my cousin.",{"children":[["$","span",null,{"className":"block","children":["The girl ",["$","strong","1",{"children":"with the red bag"}]," is my cousin."]}],["$","span",null,{"className":"block opacity-70","children":"La chica de la cartera roja es mi prima."}]]}],["$","li","She went to Lima **by bus**.",{"children":[["$","span",null,{"className":"block","children":["She went to Lima ",["$","strong","1",{"children":"by bus"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Fue a Lima en bus."}]]}],["$","li","I'm looking **for my glasses**.",{"children":[["$","span",null,{"className":"block","children":["I'm looking ",["$","strong","1",{"children":"for my glasses"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Estoy buscando mis lentes."}]]}],["$","li","Who did you talk **to**?",{"children":[["$","span",null,{"className":"block","children":["Who did you talk ",["$","strong","1",{"children":"to"}],"?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Con quién hablaste?"}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"sintagma-preposicional","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sintagma preposicional (prepositional phrase) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"El sintagma preposicional en inglés: una preposición más un sintagma nominal, cómo dice dónde, cuándo, cómo o cuál, y dónde va en la oración."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/sintagma-preposicional/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/sintagma-preposicional/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/prepositional-phrase/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/sintagma-preposicional/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Sintagma preposicional (prepositional phrase)\",\"description\":\"El sintagma preposicional en inglés: una preposición más un sintagma nominal, cómo dice dónde, cuándo, cómo o cuál, y dónde va en la oración.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/sintagma-preposicional/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

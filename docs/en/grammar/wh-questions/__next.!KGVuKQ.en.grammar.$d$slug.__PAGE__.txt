@@ -1,0 +1,108 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:Ta77,<p>Wh- questions ask for information with a question word. The order is: <strong>question word + auxiliary + subject + verb</strong>.</p>
+<h2>Question words</h2>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Spanish</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>what</em></td>
+<td>qué, cuál</td>
+<td><em><strong>What</strong> do you want?</em></td>
+</tr>
+<tr>
+<td><em>which</em></td>
+<td>cuál (from a set)</td>
+<td><em><strong>Which</strong> bus goes to the center?</em></td>
+</tr>
+<tr>
+<td><em>who</em></td>
+<td>quién</td>
+<td><em><strong>Who</strong> is she?</em></td>
+</tr>
+<tr>
+<td><em>whose</em></td>
+<td>de quién</td>
+<td><em><strong>Whose</strong> bag is this?</em></td>
+</tr>
+<tr>
+<td><em>where</em></td>
+<td>dónde</td>
+<td><em><strong>Where</strong> do you live?</em></td>
+</tr>
+<tr>
+<td><em>when</em></td>
+<td>cuándo</td>
+<td><em><strong>When</strong> does it start?</em></td>
+</tr>
+<tr>
+<td><em>why</em></td>
+<td>por qué</td>
+<td><em><strong>Why</strong> are you late?</em></td>
+</tr>
+<tr>
+<td><em>how</em></td>
+<td>cómo</td>
+<td><em><strong>How</strong> do you say this?</em></td>
+</tr>
+</tbody></table>
+<p>With <em>how</em>: <em>how much</em> (cuánto), <em>how many</em> (cuántos), <em>how long</em> (cuánto tiempo), <em>how often</em> (cada cuánto), <em>how old</em> (qué edad), <em>how far</em> (qué tan lejos).</p>
+<h2>Word order</h2>
+<p>Same as <a href="/en/grammar/yes-no-questions/">yes/no questions</a>, with the question word in front:</p>
+<ul>
+<li><em>Where <strong>do you</strong> live?</em> (not <em>Where you live?</em>)</li>
+<li><em>What <strong>is she</strong> doing?</em></li>
+<li><em>Why <strong>didn&#39;t you</strong> come?</em></li>
+</ul>
+<h2>Subject questions: no do</h2>
+<p>When <em>who</em> or <em>what</em> is the <strong>subject</strong>, there&#39;s no <em>do</em> and the verb keeps its normal form:</p>
+<ul>
+<li><em><strong>Who called</strong> you?</em> (someone called you) vs. <em>Who <strong>did you call</strong>?</em> (you called someone)</li>
+<li><em><strong>What happened</strong>?</em> (not <em>What did happen?</em>)</li>
+</ul>
+<h2>Prepositions at the end</h2>
+<p><em>Who are you talking <strong>to</strong>? Where are you <strong>from</strong>? What is it <strong>for</strong>?</em></p>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>Where you live?</em> ✓ <em>Where <strong>do you</strong> live?</em></li>
+<li>✗ <em>Who did call you?</em> ✓ <em>Who <strong>called</strong> you?</em></li>
+<li>✗ <em>What means this word?</em> ✓ <em>What <strong>does</strong> this word <strong>mean</strong>?</em></li>
+<li>✗ <em>How many years do you have?</em> ✓ <em>How <strong>old are</strong> you?</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#wh-questions","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[10,". ","Questions"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Wh- questions"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Questions with a question word. The word order is question word + auxiliary + subject + verb. When the question word is the subject, there is no do."}],false,["$","dd",null,{"className":"pl-6 mt-2","children":["$","ul",null,{"className":"list-disc pl-5 flex flex-col gap-1","children":[["$","li","Question words",{"children":[["$","span",null,{"className":"font-semibold","children":["Question words",":"]}]," ",["$","span",null,{"className":"","children":"what, which, who, whose, where, when, why, how"}]]}],["$","li","With how",{"children":[["$","span",null,{"className":"font-semibold","children":["With how",":"]}]," ",["$","span",null,{"className":"","children":"how much, how many, how long, how often, how old, how far"}]]}]]}]}]]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**Where do** you live?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Where do"}]," you live?"]}],"$undefined"]}],["$","li","**What are** you doing?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"What are"}]," you doing?"]}],"$undefined"]}],["$","li","**Who called** you?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Who called"}]," you?"]}],"$undefined"]}],["$","li","**How long have** you lived here?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"How long have"}]," you lived here?"]}],"$undefined"]}],["$","li","**Why didn't** you come?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Why didn't"}]," you come?"]}],"$undefined"]}],["$","li","**Who are** you talking **to**?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Who are"}]," you talking ",["$","strong","3",{"children":"to"}],"?"]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"wh-questions","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Wh- questions | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"Wh- questions in English: question words (what, where, who, how…), word order with auxiliaries, subject questions without do, and prepositions at the end."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/wh-questions/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/preguntas-con-wh/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/wh-questions/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/preguntas-con-wh/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Wh- questions\",\"description\":\"Wh- questions in English: question words (what, where, who, how…), word order with auxiliaries, subject questions without do, and prepositions at the end.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/wh-questions/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

@@ -1,0 +1,77 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T938,<p>El pasado continuo es para una acción <strong>en curso en un momento del pasado</strong>. Equivale a <em>estaba trabajando</em>, y muchas veces a <em>trabajaba</em> (imperfecto) cuando describe una escena.</p>
+<h2>Forma</h2>
+<p><strong>sujeto + was / were + verbo base + -ing</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Afirmativa</th>
+<th>Negativa</th>
+<th>Pregunta</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>I / he / she / it</td>
+<td>she <strong>was working</strong></td>
+<td>she <strong>wasn&#39;t working</strong></td>
+<td><strong>Was</strong> she working?</td>
+</tr>
+<tr>
+<td>you / we / they</td>
+<td>they <strong>were working</strong></td>
+<td>they <strong>weren&#39;t working</strong></td>
+<td><strong>Were</strong> they working?</td>
+</tr>
+</tbody></table>
+<h2>Cuándo se usa</h2>
+<ul>
+<li><strong>En curso en un momento</strong>: <em>At 8 o&#39;clock I <strong>was having</strong> dinner.</em> (A las 8 estaba cenando.)</li>
+<li><strong>Interrumpida</strong> por una acción más corta en <a href="/gramatica/pasado-simple/">pasado simple</a>: <em>I <strong>was working</strong> <strong>when</strong> you <strong>called</strong>.</em></li>
+<li><strong>Dos acciones al mismo tiempo</strong>, con <em>while</em>: <em><strong>While</strong> she <strong>was cooking</strong>, he <strong>was cleaning</strong>.</em></li>
+<li><strong>Describir la escena</strong> en una historia: <em>It <strong>was raining</strong> and people <strong>were hurrying</strong> home.</em></li>
+</ul>
+<h2>When y while</h2>
+<ul>
+<li><em>when</em> + pasado simple (la acción corta): <em>I was sleeping <strong>when</strong> the phone <strong>rang</strong>.</em></li>
+<li><em>while</em> + pasado continuo (la acción larga): <em>The phone rang <strong>while</strong> I <strong>was sleeping</strong>.</em></li>
+</ul>
+<h2>No con verbos de estado</h2>
+<p>Los <a href="/gramatica/verbos-de-estado/">verbos de estado</a> quedan en simple: <em>I <strong>knew</strong> the answer</em> (no <em>was knowing</em>).</p>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>I was work when you called.</em> ✓ <em>I was <strong>working</strong> when you called.</em></li>
+<li>✗ <em>They was playing.</em> ✓ <em>They <strong>were</strong> playing.</em></li>
+<li>✗ <em>When I was arriving, she left.</em> ✓ <em>When I <strong>arrived</strong>, she <strong>was leaving</strong>.</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#pasado-continuo","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[5,". ","Tiempos verbales"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Pasado continuo (past continuous)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Una acción en curso en un momento del pasado."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I **was working** when you called.",{"children":[["$","span",null,{"className":"block","children":["I ",["$","strong","1",{"children":"was working"}]," when you called."]}],["$","span",null,{"className":"block opacity-70","children":"Estaba trabajando cuando llamaste."}]]}],["$","li","What **were** you **doing** at 8 last night?",{"children":[["$","span",null,{"className":"block","children":["What ",["$","strong","1",{"children":"were"}]," you ",["$","strong","3",{"children":"doing"}]," at 8 last night?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Qué estabas haciendo anoche a las 8?"}]]}],["$","li","It **was raining** all morning.",{"children":[["$","span",null,{"className":"block","children":["It ",["$","strong","1",{"children":"was raining"}]," all morning."]}],["$","span",null,{"className":"block opacity-70","children":"Estuvo lloviendo toda la mañana."}]]}],["$","li","While she **was cooking**, he **was cleaning**.",{"children":[["$","span",null,{"className":"block","children":["While she ",["$","strong","1",{"children":"was cooking"}],", he ",["$","strong","3",{"children":"was cleaning"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Mientras ella cocinaba, él limpiaba."}]]}],["$","li","We **weren't sleeping**.",{"children":[["$","span",null,{"className":"block","children":["We ",["$","strong","1",{"children":"weren't sleeping"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"No estábamos durmiendo."}]]}],["$","li","The sun **was shining** and the birds **were singing**.",{"children":[["$","span",null,{"className":"block","children":["The sun ",["$","strong","1",{"children":"was shining"}]," and the birds ",["$","strong","3",{"children":"were singing"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Brillaba el sol y cantaban los pájaros."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"pasado-continuo","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pasado continuo (past continuous) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Cómo se forma y se usa el pasado continuo en inglés: acciones en curso en un momento del pasado, acciones interrumpidas con when y while, y descripciones en una historia."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/pasado-continuo/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/pasado-continuo/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/past-continuous/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/pasado-continuo/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Pasado continuo (past continuous)\",\"description\":\"Cómo se forma y se usa el pasado continuo en inglés: acciones en curso en un momento del pasado, acciones interrumpidas con when y while, y descripciones en una historia.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/pasado-continuo/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

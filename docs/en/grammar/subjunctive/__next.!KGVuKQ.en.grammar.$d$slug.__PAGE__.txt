@@ -1,0 +1,87 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T8e4,<p>Spanish uses the subjunctive constantly (<em>espero que vengas, cuando llegues, ojalá tuviera</em>). English has only a few subjunctive forms, and they are much less common. Most of the time English uses other structures.</p>
+<h2>The English subjunctive</h2>
+<ul>
+<li><strong>were</strong> for all persons in unreal situations: <em>If I <strong>were</strong> you… I wish she <strong>were</strong> here.</em> (In speech, <em>was</em> is also common: <em>If I was you</em>.)</li>
+<li><strong>The base form</strong> after formal verbs like <em>suggest, recommend, insist</em> and phrases like <em>it&#39;s important that</em>: <em>I suggest that he <strong>go</strong>. It&#39;s essential that she <strong>be</strong> on time.</em> This is formal; in everyday speech people say <em>I suggest he goes</em> or <em>He should go</em>.</li>
+</ul>
+<h2>How English says what Spanish says with the subjunctive</h2>
+<table>
+<thead>
+<tr>
+<th>Spanish</th>
+<th>English</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>quiero que vengas</em></td>
+<td>object + infinitive</td>
+<td><em>I want <strong>you to come</strong>.</em></td>
+</tr>
+<tr>
+<td><em>espero que venga</em></td>
+<td>present simple</td>
+<td><em>I hope she <strong>comes</strong>.</em></td>
+</tr>
+<tr>
+<td><em>cuando llegues</em></td>
+<td>present simple</td>
+<td><em>When you <strong>arrive</strong>…</em></td>
+</tr>
+<tr>
+<td><em>ojalá tuviera</em></td>
+<td><em>I wish</em> + past</td>
+<td><em>I <strong>wish</strong> I <strong>had</strong> more time.</em></td>
+</tr>
+<tr>
+<td><em>si tuviera dinero</em></td>
+<td>second <a href="/en/grammar/conditionals/">conditional</a></td>
+<td><em>If I <strong>had</strong> money…</em></td>
+</tr>
+<tr>
+<td><em>para que entiendas</em></td>
+<td><em>so (that)</em> + can</td>
+<td><em>…<strong>so you can</strong> understand.</em></td>
+</tr>
+</tbody></table>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>I want that you come.</em> ✓ <em>I want <strong>you to come</strong>.</em></li>
+<li>✗ <em>When you will arrive…</em> ✓ <em>When you <strong>arrive</strong>…</em></li>
+<li>✗ <em>I wish I have more time.</em> ✓ <em>I wish I <strong>had</strong> more time.</em></li>
+<li>✗ <em>If I would be you…</em> ✓ <em>If I <strong>were</strong> you…</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#subjunctive","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[6,". ","Moods and modality"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Subjunctive"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Wishes, imaginary situations and formal suggestions. Much less common in English than in Spanish."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","If I **were** you, I'd take the job.",{"children":[["$","span",null,{"className":"block","children":["If I ",["$","strong","1",{"children":"were"}]," you, I'd take the job."]}],"$undefined"]}],["$","li","I wish I **had** more time.",{"children":[["$","span",null,{"className":"block","children":["I wish I ",["$","strong","1",{"children":"had"}]," more time."]}],"$undefined"]}],["$","li","I want **you to come**.",{"children":[["$","span",null,{"className":"block","children":["I want ",["$","strong","1",{"children":"you to come"}],"."]}],"$undefined"]}],["$","li","It's important that he **be** on time.",{"children":[["$","span",null,{"className":"block","children":["It's important that he ",["$","strong","1",{"children":"be"}]," on time."]}],"$undefined"]}],["$","li","I hope you **feel** better.",{"children":[["$","span",null,{"className":"block","children":["I hope you ",["$","strong","1",{"children":"feel"}]," better."]}],"$undefined"]}],["$","li","She suggested that we **leave** early.",{"children":[["$","span",null,{"className":"block","children":["She suggested that we ",["$","strong","1",{"children":"leave"}]," early."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"subjunctive","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Subjunctive | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"The subjunctive in English: the few forms that exist (if I were you, I suggest that he go), and how English expresses what Spanish does with the subjunctive."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/subjunctive/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/subjuntivo/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/subjunctive/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/subjuntivo/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Subjunctive\",\"description\":\"The subjunctive in English: the few forms that exist (if I were you, I suggest that he go), and how English expresses what Spanish does with the subjunctive.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/subjunctive/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

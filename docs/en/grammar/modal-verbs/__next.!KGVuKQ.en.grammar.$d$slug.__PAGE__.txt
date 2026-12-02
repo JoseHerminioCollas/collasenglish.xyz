@@ -1,0 +1,104 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T9f9,<p>Modal verbs go before a main verb to add meaning: ability, permission, possibility, obligation, advice. They work differently from other verbs.</p>
+<h2>Rules</h2>
+<ul>
+<li><strong>Base form after them, no <em>to</em></strong>: <em>I can <strong>swim</strong>.</em> (not <em>can to swim</em>)</li>
+<li><strong>No -s</strong> with he, she, it: <em>She <strong>can</strong> swim.</em> (not <em>cans</em>)</li>
+<li><strong>Questions and negatives without do</strong>: <em><strong>Can</strong> you swim? I <strong>can&#39;t</strong> swim.</em></li>
+</ul>
+<h2>The main modals</h2>
+<table>
+<thead>
+<tr>
+<th>Modal</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>can</td>
+<td>ability, permission, requests</td>
+<td><em>I <strong>can</strong> swim. <strong>Can</strong> I sit here?</em></td>
+</tr>
+<tr>
+<td>could</td>
+<td>past ability, polite requests, possibility</td>
+<td><em>I <strong>could</strong> read at four. <strong>Could</strong> you help me?</em></td>
+</tr>
+<tr>
+<td>may</td>
+<td>permission (formal), possibility</td>
+<td><em><strong>May</strong> I come in? It <strong>may</strong> rain.</em></td>
+</tr>
+<tr>
+<td>might</td>
+<td>possibility (less sure)</td>
+<td><em>It <strong>might</strong> rain later.</em></td>
+</tr>
+<tr>
+<td>must</td>
+<td>strong obligation, logical certainty</td>
+<td><em>You <strong>must</strong> stop. She <strong>must</strong> be tired.</em></td>
+</tr>
+<tr>
+<td>should</td>
+<td>advice</td>
+<td><em>You <strong>should</strong> rest.</em></td>
+</tr>
+<tr>
+<td>would</td>
+<td>polite offers, imaginary situations</td>
+<td><em><strong>Would</strong> you like tea? I <strong>would</strong> go.</em></td>
+</tr>
+<tr>
+<td>will</td>
+<td>future, promises</td>
+<td><em>I <strong>will</strong> call you.</em></td>
+</tr>
+</tbody></table>
+<h2>Must and have to</h2>
+<p>Both mean obligation (tener que, deber). <em>Have to</em> is more common in speech: <em>I <strong>have to</strong> work tomorrow.</em> But in the negative they differ:</p>
+<ul>
+<li><em>You <strong>mustn&#39;t</strong> smoke here.</em> = it&#39;s not allowed (no debes)</li>
+<li><em>You <strong>don&#39;t have to</strong> come.</em> = it&#39;s not necessary (no tienes que)</li>
+</ul>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>I can to swim.</em> ✓ <em>I can <strong>swim</strong>.</em></li>
+<li>✗ <em>She cans drive.</em> ✓ <em>She <strong>can</strong> drive.</em></li>
+<li>✗ <em>Do you can help me?</em> ✓ <em><strong>Can</strong> you help me?</em></li>
+<li>✗ <em>You must to go.</em> ✓ <em>You must <strong>go</strong>.</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#modal-verbs","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[6,". ","Moods and modality"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Modal verbs"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Verbs that add ability, permission, possibility, obligation or advice to a main verb."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I **can** swim.",{"children":[["$","span",null,{"className":"block","children":["I ",["$","strong","1",{"children":"can"}]," swim."]}],"$undefined"]}],["$","li","**Could** you help me, please?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Could"}]," you help me, please?"]}],"$undefined"]}],["$","li","It **might** rain later.",{"children":[["$","span",null,{"className":"block","children":["It ",["$","strong","1",{"children":"might"}]," rain later."]}],"$undefined"]}],["$","li","You **should** see a doctor.",{"children":[["$","span",null,{"className":"block","children":["You ",["$","strong","1",{"children":"should"}]," see a doctor."]}],"$undefined"]}],["$","li","You **must** wear a seat belt.",{"children":[["$","span",null,{"className":"block","children":["You ",["$","strong","1",{"children":"must"}]," wear a seat belt."]}],"$undefined"]}],["$","li","**Would** you like some coffee?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Would"}]," you like some coffee?"]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"modal-verbs","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Modal verbs | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"English modal verbs for Spanish speakers: can, could, may, might, must, should, would and will, what each one means, and why they never take to or -s."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/modal-verbs/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/verbos-modales/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/modal-verbs/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/verbos-modales/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Modal verbs\",\"description\":\"English modal verbs for Spanish speakers: can, could, may, might, must, should, would and will, what each one means, and why they never take to or -s.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/modal-verbs/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

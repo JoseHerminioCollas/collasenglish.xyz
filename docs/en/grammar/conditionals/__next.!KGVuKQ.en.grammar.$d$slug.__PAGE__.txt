@@ -1,0 +1,89 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:Ta27,<p>Conditional sentences have two parts: the <strong>if</strong> part (the condition) and the result. Either part can go first; when <em>if</em> goes first, use a comma.</p>
+<h2>The four types</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Use</th>
+<th>If part</th>
+<th>Result part</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Zero</td>
+<td>general truths</td>
+<td>present</td>
+<td>present</td>
+</tr>
+<tr>
+<td>First</td>
+<td>real future</td>
+<td>present</td>
+<td><em>will</em> + base</td>
+</tr>
+<tr>
+<td>Second</td>
+<td>imaginary present or future</td>
+<td>past</td>
+<td><em>would</em> + base</td>
+</tr>
+<tr>
+<td>Third</td>
+<td>imaginary past</td>
+<td>past perfect</td>
+<td><em>would have</em> + participle</td>
+</tr>
+</tbody></table>
+<h2>Zero: always true</h2>
+<p><em>If you <strong>heat</strong> water, it <strong>boils</strong>. If I <strong>drink</strong> coffee at night, I <strong>can&#39;t</strong> sleep.</em> (<em>if</em> = <em>when</em>)</p>
+<h2>First: real possibility</h2>
+<p><em>If it <strong>rains</strong>, <strong>we&#39;ll stay</strong> home. If you <strong>study</strong>, <strong>you&#39;ll pass</strong>.</em> Use the present after <em>if</em>, not <em>will</em>: ✗ <em>If it will rain</em>.</p>
+<h2>Second: imaginary or unlikely</h2>
+<p><em>If I <strong>had</strong> more money, I <strong>would travel</strong>.</em> (Si tuviera…, viajaría.) <em>If I <strong>were</strong> you, <strong>I&#39;d</strong> call her.</em> The past here doesn&#39;t mean past time; it means &quot;not real&quot;.</p>
+<h2>Third: the past that didn&#39;t happen</h2>
+<p><em>If I <strong>had known</strong>, I <strong>would have come</strong>.</em> (Si hubiera sabido, habría venido.) Often for regrets: <em>If we <strong>had left</strong> earlier, we <strong>wouldn&#39;t have missed</strong> the bus.</em></p>
+<h2>Mixed</h2>
+<p>A past condition with a present result: <em>If I <strong>had studied</strong> medicine, I <strong>would be</strong> a doctor now.</em></p>
+<h2>Other words</h2>
+<p><em>unless</em> (= if not): <em>I won&#39;t go <strong>unless</strong> you come.</em> <em>as long as, in case, when</em>.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>If it will rain, we stay home.</em> ✓ <em>If it <strong>rains</strong>, <strong>we&#39;ll stay</strong> home.</em></li>
+<li>✗ <em>If I would have money, I would travel.</em> ✓ <em>If I <strong>had</strong> money, I would travel.</em></li>
+<li>✗ <em>If I would have known…</em> ✓ <em>If I <strong>had known</strong>…</em></li>
+<li>✗ <em>If I was you</em> (informal) ✓ <em>If I <strong>were</strong> you</em> (preferred)</li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#conditionals","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[6,". ","Moods and modality"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Conditionals"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"If-sentences: zero (general facts), first (real future), second (imaginary present or future), third (imaginary past)."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**If** you **heat** water, it **boils**.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"If"}]," you ",["$","strong","3",{"children":"heat"}]," water, it ",["$","strong","5",{"children":"boils"}],"."]}],"$undefined"]}],["$","li","**If** it **rains**, **we'll stay** home.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"If"}]," it ",["$","strong","3",{"children":"rains"}],", ",["$","strong","5",{"children":"we'll stay"}]," home."]}],"$undefined"]}],["$","li","**If** I **had** more money, I **would travel**.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"If"}]," I ",["$","strong","3",{"children":"had"}]," more money, I ",["$","strong","5",{"children":"would travel"}],"."]}],"$undefined"]}],["$","li","**If** I **were** you, **I'd call** her.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"If"}]," I ",["$","strong","3",{"children":"were"}]," you, ",["$","strong","5",{"children":"I'd call"}]," her."]}],"$undefined"]}],["$","li","**If** I **had known**, I **would have come**.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"If"}]," I ",["$","strong","3",{"children":"had known"}],", I ",["$","strong","5",{"children":"would have come"}],"."]}],"$undefined"]}],["$","li","What **would** you **do if** you **won** the lottery?",{"children":[["$","span",null,{"className":"block","children":["What ",["$","strong","1",{"children":"would"}]," you ",["$","strong","3",{"children":"do if"}]," you ",["$","strong","5",{"children":"won"}]," the lottery?"]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"conditionals","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Conditionals | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"English conditionals for Spanish speakers: zero, first, second and third conditional, which tenses go in each part, and mixed conditionals."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/conditionals/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/condicionales/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/conditionals/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/condicionales/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Conditionals\",\"description\":\"English conditionals for Spanish speakers: zero, first, second and third conditional, which tenses go in each part, and mixed conditionals.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/conditionals/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

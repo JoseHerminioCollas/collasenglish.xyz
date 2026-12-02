@@ -1,0 +1,107 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T916,<p>Un phrasal verb es un verbo + una palabra corta (una <strong>partícula</strong>: <em>up, out, on, off, in, down, away, back</em>…) que juntos tienen un significado propio, muchas veces difícil de adivinar por las partes. Están en todas partes en el inglés hablado.</p>
+<h2>Phrasal verbs comunes</h2>
+<table>
+<thead>
+<tr>
+<th>Phrasal verb</th>
+<th>Significado</th>
+<th>Español</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>get up</em></td>
+<td>salir de la cama</td>
+<td>levantarse</td>
+</tr>
+<tr>
+<td><em>give up</em></td>
+<td>dejar de intentar</td>
+<td>rendirse, dejar</td>
+</tr>
+<tr>
+<td><em>look after</em></td>
+<td>ocuparse de</td>
+<td>cuidar</td>
+</tr>
+<tr>
+<td><em>look for</em></td>
+<td>tratar de encontrar</td>
+<td>buscar</td>
+</tr>
+<tr>
+<td><em>find out</em></td>
+<td>descubrir</td>
+<td>averiguar</td>
+</tr>
+<tr>
+<td><em>turn on / off</em></td>
+<td>prender / parar un aparato</td>
+<td>prender / apagar</td>
+</tr>
+<tr>
+<td><em>run out of</em></td>
+<td>no tener más</td>
+<td>acabarse</td>
+</tr>
+<tr>
+<td><em>pick up</em></td>
+<td>ir a buscar</td>
+<td>recoger</td>
+</tr>
+<tr>
+<td><em>put on / take off</em></td>
+<td>ropa</td>
+<td>ponerse / quitarse</td>
+</tr>
+<tr>
+<td><em>come back</em></td>
+<td>regresar</td>
+<td>volver</td>
+</tr>
+</tbody></table>
+<h2>Separables o no</h2>
+<ul>
+<li><strong>Separables</strong>: el objeto puede ir en el medio, y un <strong>pronombre tiene que</strong> ir en el medio: <em>Turn <strong>the light</strong> off</em> / <em>Turn off <strong>the light</strong></em> / <em>Turn <strong>it</strong> off</em> (no <em>turn off it</em>).</li>
+<li><strong>Inseparables</strong>: el objeto siempre va después: <em>Look <strong>after</strong> the children. Look after <strong>them</strong>.</em></li>
+</ul>
+<p>Un buen diccionario indica cuáles son separables (muchas veces escrito <em>turn sth off</em>).</p>
+<h2>Cómo aprenderlos</h2>
+<p>Apréndelos como vocabulario, en una oración y con su objeto: <em>run out <strong>of milk</strong>, look <strong>for my keys</strong></em>.</p>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>Turn off it.</em> ✓ <em>Turn <strong>it</strong> off.</em></li>
+<li>✗ <em>I&#39;m looking my keys.</em> ✓ <em>I&#39;m looking <strong>for</strong> my keys.</em></li>
+<li>✗ <em>We ran out milk.</em> ✓ <em>We ran out <strong>of</strong> milk.</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#phrasal-verb","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[7,". ","Sintagmas"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Phrasal verb"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Un verbo más una palabra corta (up, out, on, off…) que juntos tienen un significado nuevo, a menudo difícil de adivinar. Son muy comunes en el inglés de todos los días."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I **gave up** smoking.",{"children":[["$","span",null,{"className":"block","children":["I ",["$","strong","1",{"children":"gave up"}]," smoking."]}],["$","span",null,{"className":"block opacity-70","children":"Dejé de fumar."}]]}],["$","li","Can you **look after** my dog?",{"children":[["$","span",null,{"className":"block","children":["Can you ",["$","strong","1",{"children":"look after"}]," my dog?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Puedes cuidar a mi perro?"}]]}],["$","li","**Turn off** the light, please.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Turn off"}]," the light, please."]}],["$","span",null,{"className":"block opacity-70","children":"Apaga la luz, por favor."}]]}],["$","li","I need to **find out** the price.",{"children":[["$","span",null,{"className":"block","children":["I need to ",["$","strong","1",{"children":"find out"}]," the price."]}],["$","span",null,{"className":"block opacity-70","children":"Tengo que averiguar el precio."}]]}],["$","li","We **ran out of** milk.",{"children":[["$","span",null,{"className":"block","children":["We ",["$","strong","1",{"children":"ran out of"}]," milk."]}],["$","span",null,{"className":"block opacity-70","children":"Se nos acabó la leche."}]]}],["$","li","She **gets up** at six.",{"children":[["$","span",null,{"className":"block","children":["She ",["$","strong","1",{"children":"gets up"}]," at six."]}],["$","span",null,{"className":"block opacity-70","children":"Se levanta a las seis."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"phrasal-verb","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Phrasal verb | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Los phrasal verbs en inglés: combinaciones de verbo + partícula como give up y look after, si se pueden separar, y los más comunes del día a día."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/phrasal-verb/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/phrasal-verb/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/phrasal-verb/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/phrasal-verb/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Phrasal verb\",\"description\":\"Los phrasal verbs en inglés: combinaciones de verbo + partícula como give up y look after, si se pueden separar, y los más comunes del día a día.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/phrasal-verb/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

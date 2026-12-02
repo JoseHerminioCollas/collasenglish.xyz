@@ -1,0 +1,92 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T907,<p>La mayoría de los sustantivos en inglés forman el plural con <strong>-s</strong>. Solo los contables tienen plural; mira <a href="/gramatica/contables-e-incontables/">contables e incontables</a>.</p>
+<h2>Escritura</h2>
+<ul>
+<li>La mayoría: agrega <strong>-s</strong>: <em>book → books, car → cars</em></li>
+<li><strong>-s, -ss, -sh, -ch, -x</strong>: agrega <strong>-es</strong>: <em>bus → buses, class → classes, dish → dishes, watch → watches, box → boxes</em></li>
+<li>Consonante + <strong>y</strong>: cambia la y por <strong>-ies</strong>: <em>city → cities, baby → babies</em> (pero vocal + y: <em>day → days, boy → boys</em>)</li>
+<li><strong>-f / -fe</strong>: a menudo <strong>-ves</strong>: <em>knife → knives, wife → wives, half → halves</em> (pero <em>roof → roofs, chef → chefs</em>)</li>
+<li><strong>-o</strong>: suele ser <strong>-es</strong> después de consonante: <em>potato → potatoes, tomato → tomatoes</em> (pero <em>photo → photos, piano → pianos</em>)</li>
+</ul>
+<h2>Plurales irregulares</h2>
+<table>
+<thead>
+<tr>
+<th>Singular</th>
+<th>Plural</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>man</td>
+<td>men</td>
+</tr>
+<tr>
+<td>woman</td>
+<td>women</td>
+</tr>
+<tr>
+<td>child</td>
+<td>children</td>
+</tr>
+<tr>
+<td>person</td>
+<td>people</td>
+</tr>
+<tr>
+<td>foot</td>
+<td>feet</td>
+</tr>
+<tr>
+<td>tooth</td>
+<td>teeth</td>
+</tr>
+<tr>
+<td>mouse</td>
+<td>mice</td>
+</tr>
+</tbody></table>
+<p>Algunos son iguales en singular y plural: <em>one sheep, two sheep; one fish, two fish</em>.</p>
+<h2>Cómo se pronuncia la -s</h2>
+<ul>
+<li>/s/ después de sonidos como p, t, k, f: <em>books, cats</em></li>
+<li>/z/ después de casi todos los demás: <em>dogs, cars, days</em></li>
+<li>/ɪz/ después de los sonidos s, z, sh, ch, j (una sílaba más): <em>buses, watches, pages</em></li>
+</ul>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>two childs</em> ✓ <em>two <strong>children</strong></em></li>
+<li>✗ <em>The people is nice.</em> ✓ <em>The people <strong>are</strong> nice.</em> Mira <a href="/gramatica/people-es-plural/">people es plural</a>.</li>
+<li>✗ <em>three citys</em> ✓ <em>three <strong>cities</strong></em></li>
+<li>✗ <em>two beautifuls houses</em> ✓ <em>two <strong>beautiful</strong> houses</em> (los adjetivos nunca llevan -s)</li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#plurales","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[2,". ","Sustantivos y cantidades"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Plurales (plurals)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"La mayoría de los sustantivos agregan -s en plural. Algunos cambian su escritura y unos pocos muy comunes son irregulares."}],false,["$","dd",null,{"className":"pl-6 mt-2","children":["$","ul",null,{"className":"list-disc pl-5 flex flex-col gap-1","children":[["$","li","La mayoría: agrega -s",{"children":[["$","span",null,{"className":"font-semibold","children":["La mayoría: agrega -s",":"]}]," ",["$","span",null,{"className":"","children":"book → books, teacher → teachers"}]]}],["$","li","-s, -sh, -ch, -x: agrega -es",{"children":[["$","span",null,{"className":"font-semibold","children":["-s, -sh, -ch, -x: agrega -es",":"]}]," ",["$","span",null,{"className":"","children":"bus → buses, dish → dishes, watch → watches, box → boxes"}]]}],["$","li","Consonante + y: cambia la y por -ies",{"children":[["$","span",null,{"className":"font-semibold","children":["Consonante + y: cambia la y por -ies",":"]}]," ",["$","span",null,{"className":"","children":"city → cities, family → families (pero day → days)"}]]}],["$","li","-f o -fe: a menudo cambia a -ves",{"children":[["$","span",null,{"className":"font-semibold","children":["-f o -fe: a menudo cambia a -ves",":"]}]," ",["$","span",null,{"className":"","children":"knife → knives, life → lives, wife → wives"}]]}],["$","li","Irregulares",{"children":[["$","span",null,{"className":"font-semibold","children":["Irregulares",":"]}]," ",["$","span",null,{"className":"","children":"man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice"}]]}]]}]}]]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I have three **cats**.",{"children":[["$","span",null,{"className":"block","children":["I have three ",["$","strong","1",{"children":"cats"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Tengo tres gatos."}]]}],["$","li","The **buses** are full.",{"children":[["$","span",null,{"className":"block","children":["The ",["$","strong","1",{"children":"buses"}]," are full."]}],["$","span",null,{"className":"block opacity-70","children":"Los buses están llenos."}]]}],["$","li","Big **cities** are expensive.",{"children":[["$","span",null,{"className":"block","children":["Big ",["$","strong","1",{"children":"cities"}]," are expensive."]}],["$","span",null,{"className":"block opacity-70","children":"Las ciudades grandes son caras."}]]}],["$","li","My **children** go to school here.",{"children":[["$","span",null,{"className":"block","children":["My ",["$","strong","1",{"children":"children"}]," go to school here."]}],["$","span",null,{"className":"block opacity-70","children":"Mis hijos van al colegio aquí."}]]}],["$","li","These **knives** are sharp.",{"children":[["$","span",null,{"className":"block","children":["These ",["$","strong","1",{"children":"knives"}]," are sharp."]}],["$","span",null,{"className":"block opacity-70","children":"Estos cuchillos están afilados."}]]}],["$","li","Many **people** speak Quechua.",{"children":[["$","span",null,{"className":"block","children":["Many ",["$","strong","1",{"children":"people"}]," speak Quechua."]}],["$","span",null,{"className":"block opacity-70","children":"Mucha gente habla quechua."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"plurales","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Plurales (plurals) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Cómo se forma el plural en inglés: agregar -s o -es, cambios de escritura (-ies, -ves), plurales irregulares como children y people, y cómo se pronuncia la -s."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/plurales/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/plurales/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/plurals/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/plurales/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Plurales (plurals)\",\"description\":\"Cómo se forma el plural en inglés: agregar -s o -es, cambios de escritura (-ies, -ves), plurales irregulares como children y people, y cómo se pronuncia la -s.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/plurales/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

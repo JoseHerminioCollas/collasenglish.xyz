@@ -1,0 +1,81 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T70d,<p>A subordinate clause (or dependent clause) has a subject and a verb but <strong>can&#39;t stand alone</strong>: it depends on a <a href="/en/grammar/main-clause/">main clause</a>. It starts with a subordinating word.</p>
+<h2>Common subordinating words</h2>
+<table>
+<thead>
+<tr>
+<th>Meaning</th>
+<th>Words</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Time</td>
+<td><em>when, while, before, after, until, as soon as, since</em></td>
+</tr>
+<tr>
+<td>Reason</td>
+<td><em>because, since, as</em></td>
+</tr>
+<tr>
+<td>Condition</td>
+<td><em>if, unless, as long as, in case</em></td>
+</tr>
+<tr>
+<td>Contrast</td>
+<td><em>although, even though, while, whereas</em></td>
+</tr>
+<tr>
+<td>Purpose</td>
+<td><em>so that</em></td>
+</tr>
+</tbody></table>
+<h2>Comma rule</h2>
+<ul>
+<li>Subordinate clause <strong>first</strong>: comma. <em><strong>When I finish work</strong>, I&#39;ll call you.</em></li>
+<li>Main clause first: usually no comma. <em>I&#39;ll call you <strong>when I finish work</strong>.</em></li>
+</ul>
+<h2>The present for the future</h2>
+<p>After <em>when, if, before, after, until, as soon as</em>, English uses the <strong>present</strong> to talk about the future, where Spanish uses the subjunctive (<em>cuando termine</em>):</p>
+<ul>
+<li><em>I&#39;ll call you when I <strong>finish</strong>.</em> (not <em>when I will finish</em>)</li>
+<li><em>Wait here until I <strong>come back</strong>.</em> (hasta que vuelva)</li>
+</ul>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>When I will finish, I&#39;ll call you.</em> ✓ <em>When I <strong>finish</strong>, I&#39;ll call you.</em></li>
+<li>✗ <em>Although it was expensive, but we bought it.</em> ✓ <em>Although it was expensive, we bought it.</em></li>
+<li>✗ <em>Because I was tired.</em> (alone) ✓ <em>I went to bed because I was tired.</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#subordinate-clause","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[8,". ","Clauses"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Subordinate clause"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"A clause that depends on a main clause. It starts with a word like because, when, if, although, before or after."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**When I finish work**, I'll call you.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"When I finish work"}],", I'll call you."]}],"$undefined"]}],["$","li","I'll call you **when I finish work**.",{"children":[["$","span",null,{"className":"block","children":["I'll call you ",["$","strong","1",{"children":"when I finish work"}],"."]}],"$undefined"]}],["$","li","We stayed home **because it was raining**.",{"children":[["$","span",null,{"className":"block","children":["We stayed home ",["$","strong","1",{"children":"because it was raining"}],"."]}],"$undefined"]}],["$","li","**Although it was expensive**, we bought it.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Although it was expensive"}],", we bought it."]}],"$undefined"]}],["$","li","**If you need help**, ask me.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"If you need help"}],", ask me."]}],"$undefined"]}],["$","li","Wait here **until I come back**.",{"children":[["$","span",null,{"className":"block","children":["Wait here ",["$","strong","1",{"children":"until I come back"}],"."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"subordinate-clause","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Subordinate clause | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"The subordinate clause in English: clauses with because, when, if, although and others, the comma rule, and the present tense after when and if for the future."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/subordinate-clause/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/clausula-subordinada/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/subordinate-clause/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/clausula-subordinada/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Subordinate clause\",\"description\":\"The subordinate clause in English: clauses with because, when, if, although and others, the comma rule, and the present tense after when and if for the future.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/subordinate-clause/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

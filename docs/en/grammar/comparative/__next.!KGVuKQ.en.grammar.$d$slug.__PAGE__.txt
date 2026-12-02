@@ -1,0 +1,86 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T815,<p>The comparative compares two things. Spanish uses <em>más … que</em>; English uses <strong>-er than</strong> or <strong>more … than</strong>, depending on the length of the adjective.</p>
+<h2>Short or long adjective</h2>
+<table>
+<thead>
+<tr>
+<th>Adjective</th>
+<th>Rule</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>One syllable</td>
+<td>add <strong>-er</strong></td>
+<td><em>tall → taller, cheap → cheaper</em></td>
+</tr>
+<tr>
+<td>One syllable, short vowel + consonant</td>
+<td>double the consonant</td>
+<td><em>big → bigger, hot → hotter</em></td>
+</tr>
+<tr>
+<td>Ending in -e</td>
+<td>add <strong>-r</strong></td>
+<td><em>nice → nicer, large → larger</em></td>
+</tr>
+<tr>
+<td>Two syllables ending in -y</td>
+<td><strong>-ier</strong></td>
+<td><em>happy → happier, easy → easier</em></td>
+</tr>
+<tr>
+<td>Two or more syllables</td>
+<td><strong>more</strong> + adjective</td>
+<td><em>modern → more modern, expensive → more expensive</em></td>
+</tr>
+</tbody></table>
+<p>Some adjectives are irregular: <em>good → better, bad → worse</em>. See <a href="/en/grammar/irregular-comparisons/">irregular comparisons</a>.</p>
+<h2>Than</h2>
+<p><em>Than</em> introduces the second thing: <em>Lima is bigger <strong>than</strong> Cusco.</em> After <em>than</em>, use an object pronoun or a full clause: <em>taller than <strong>me</strong></em> / <em>taller than <strong>I am</strong></em>.</p>
+<h2>Stronger or weaker</h2>
+<ul>
+<li>Bigger difference: <em><strong>much / a lot / far</strong> cheaper</em></li>
+<li>Smaller difference: <em><strong>a bit / a little / slightly</strong> cheaper</em></li>
+<li>Not <em>very</em>: ✗ <em>very cheaper</em></li>
+</ul>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>more taller</em> ✓ <em><strong>taller</strong></em> (use -er or more, not both)</li>
+<li>✗ <em>bigger that Cusco</em> ✓ <em>bigger <strong>than</strong> Cusco</em></li>
+<li>✗ <em>more good</em> ✓ <em><strong>better</strong></em></li>
+<li>✗ <em>very more expensive</em> ✓ <em><strong>much</strong> more expensive</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#comparative","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[3,". ","Comparison"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Comparative"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Compares two things, usually with \"than\". Use -er or more, never both (not \"more taller\"), and \"than\", not \"that\"."}],false,["$","dd",null,{"className":"pl-6 mt-2","children":["$","ul",null,{"className":"list-disc pl-5 flex flex-col gap-1","children":[["$","li","One syllable: add -er",{"children":[["$","span",null,{"className":"font-semibold","children":["One syllable: add -er",":"]}]," ",["$","span",null,{"className":"","children":"tall → taller, cheap → cheaper, big → bigger (double the last consonant after a short vowel)"}]]}],["$","li","Two syllables ending in -y: change y to -ier",{"children":[["$","span",null,{"className":"font-semibold","children":["Two syllables ending in -y: change y to -ier",":"]}]," ",["$","span",null,{"className":"","children":"happy → happier, easy → easier, busy → busier"}]]}],["$","li","Two or more syllables: more + adjective",{"children":[["$","span",null,{"className":"font-semibold","children":["Two or more syllables: more + adjective",":"]}]," ",["$","span",null,{"className":"","children":"modern → more modern, expensive → more expensive"}]]}]]}]}]]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","Lima is **bigger than** Cusco.",{"children":[["$","span",null,{"className":"block","children":["Lima is ",["$","strong","1",{"children":"bigger than"}]," Cusco."]}],"$undefined"]}],["$","li","This book is **more interesting than** the movie.",{"children":[["$","span",null,{"className":"block","children":["This book is ",["$","strong","1",{"children":"more interesting than"}]," the movie."]}],"$undefined"]}],["$","li","My brother is **taller than** me.",{"children":[["$","span",null,{"className":"block","children":["My brother is ",["$","strong","1",{"children":"taller than"}]," me."]}],"$undefined"]}],["$","li","Today is **hotter than** yesterday.",{"children":[["$","span",null,{"className":"block","children":["Today is ",["$","strong","1",{"children":"hotter than"}]," yesterday."]}],"$undefined"]}],["$","li","The bus is **much cheaper than** a taxi.",{"children":[["$","span",null,{"className":"block","children":["The bus is ",["$","strong","1",{"children":"much cheaper than"}]," a taxi."]}],"$undefined"]}],["$","li","Could you speak **a bit slower**?",{"children":[["$","span",null,{"className":"block","children":["Could you speak ",["$","strong","1",{"children":"a bit slower"}],"?"]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"comparative","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Comparative | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"How to compare two things in English: -er or more, than (not that), spelling rules, and making comparisons stronger with much and a bit."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/comparative/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/comparativo/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/comparative/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/comparativo/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Comparative\",\"description\":\"How to compare two things in English: -er or more, than (not that), spelling rules, and making comparisons stronger with much and a bit.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/comparative/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

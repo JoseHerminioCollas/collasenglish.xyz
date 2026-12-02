@@ -1,0 +1,92 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:Tc61,<p>The present continuous (also called the present progressive) is for things in progress: happening right now, or around now for a limited time. Spanish often uses the simple present here (<em>¿Qué haces? Trabajo.</em>) or <em>estar</em> + gerund (<em>estoy trabajando</em>).</p>
+<h2>When to use it</h2>
+<ul>
+<li><strong>Right now, while you speak:</strong> <em><strong>I&#39;m cooking</strong>. Can I call you back?</em></li>
+<li><strong>Around now, for a limited time:</strong> <em><strong>I&#39;m reading</strong> a great book this month. <strong>She&#39;s living</strong> with her sister until she finds an apartment.</em></li>
+<li><strong>Changing situations:</strong> <em>Your English <strong>is getting</strong> better. Prices <strong>are going</strong> up.</em></li>
+<li><strong>Fixed plans for the future</strong>, with a time or date: <em><strong>I&#39;m meeting</strong> Ana tomorrow at 10. <strong>We&#39;re flying</strong> to Lima on Friday.</em></li>
+</ul>
+<h2>Form</h2>
+<p><strong>subject + am / is / are + base verb + -ing</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Affirmative</th>
+<th>Negative</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>I</td>
+<td><strong>I&#39;m working</strong></td>
+<td><strong>I&#39;m not working</strong></td>
+<td><strong>Am</strong> I working?</td>
+</tr>
+<tr>
+<td>he / she / it</td>
+<td><strong>she&#39;s working</strong></td>
+<td>she <strong>isn&#39;t working</strong></td>
+<td><strong>Is</strong> she working?</td>
+</tr>
+<tr>
+<td>you / we / they</td>
+<td><strong>they&#39;re working</strong></td>
+<td>they <strong>aren&#39;t working</strong></td>
+<td><strong>Are</strong> they working?</td>
+</tr>
+</tbody></table>
+<p>Questions and negatives use <strong>be</strong>, not do: <em>Are you working?</em>, not <em>Do you working?</em></p>
+<h2>Spelling of the -ing</h2>
+<ul>
+<li>Most verbs: add <strong>-ing</strong>: <em>work → working, study → studying</em></li>
+<li>Silent <strong>-e</strong>: drop the e: <em>make → making, write → writing</em> (but <em>be → being, see → seeing</em>)</li>
+<li>One stressed vowel + one consonant: double the consonant: <em>run → running, sit → sitting, begin → beginning</em></li>
+<li><strong>-ie</strong>: change to <strong>-y</strong>: <em>lie → lying, die → dying</em></li>
+</ul>
+<h2>Time words</h2>
+<p><em>now, right now, at the moment, today, this week, this month, currently, these days</em></p>
+<h2>Verbs that are rarely continuous</h2>
+<p>Verbs for states, like <em>know, like, want, need, understand, believe</em> and <em>own</em>, usually stay in the present simple, even when you mean &quot;now&quot;: ✓ <em>I <strong>know</strong>.</em> ✗ <em>I&#39;m knowing.</em> See <a href="/en/grammar/#stative-verbs">stative verbs</a>.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>I working now.</em> ✓ <em><strong>I&#39;m</strong> working now.</em> (don&#39;t forget be)</li>
+<li>✗ <em>Do you working?</em> ✓ <em><strong>Are</strong> you working?</em></li>
+<li>✗ <em>I&#39;m work.</em> ✓ <em>I&#39;m <strong>working</strong>.</em></li>
+<li>✗ <em>I&#39;m wanting a coffee.</em> ✓ <em>I <strong>want</strong> a coffee.</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#present-continuous","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[5,". ","Tenses"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Present continuous"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Actions happening now, temporary situations and fixed plans."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**I'm cooking** dinner right now.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"I'm cooking"}]," dinner right now."]}],"$undefined"]}],["$","li","**She's talking** on the phone.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"She's talking"}]," on the phone."]}],"$undefined"]}],["$","li","**We're learning** English this year.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"We're learning"}]," English this year."]}],"$undefined"]}],["$","li","**It's raining** again.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"It's raining"}]," again."]}],"$undefined"]}],["$","li","They **aren't working** today.",{"children":[["$","span",null,{"className":"block","children":["They ",["$","strong","1",{"children":"aren't working"}]," today."]}],"$undefined"]}],["$","li","**I'm not sleeping** well these days.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"I'm not sleeping"}]," well these days."]}],"$undefined"]}],["$","li","**Are** you **listening** to me?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Are"}]," you ",["$","strong","3",{"children":"listening"}]," to me?"]}],"$undefined"]}],["$","li","What **are** you **doing** tonight?",{"children":[["$","span",null,{"className":"block","children":["What ",["$","strong","1",{"children":"are"}]," you ",["$","strong","3",{"children":"doing"}]," tonight?"]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],"$L12","$L13"]}],null,"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"present-continuous","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Present continuous | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"How to form and use the present continuous in English: actions happening now, temporary situations, changes and fixed plans, with am, is, are and the -ing form."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/present-continuous/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/presente-continuo/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/present-continuous/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/presente-continuo/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1b","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"a":"$@1d","u":"$@1e","b":"293E5Ko77NQuYtTPTCZ8w"}
+1f:I[97367,["$4"],"OutletBoundary"]
+12:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Tutorials"}],["$","ul",null,{"className":"flex flex-col gap-4","children":[["$","li","present-simple-vs-continuous",{"children":["$","$L10",null,{"href":"/en/tutorials/present-simple-vs-continuous/","className":"block border border-foreground/20 rounded-lg p-5 hover:border-foreground transition","children":[["$","span",null,{"className":"block text-xl font-semibold mb-1","children":"Present simple vs. present continuous: I work or I'm working"}],["$","span",null,{"className":"block","children":"In Spanish, «trabajo» covers both. In English you have to choose between the present simple and the present continuous. When to use each, with the mistakes Spanish speakers often make."}]]}]}]]}]]}]
+13:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Present continuous\",\"description\":\"How to form and use the present continuous in English: actions happening now, temporary situations, changes and fixed plans, with am, is, are and the -ing form.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/present-continuous/\"}"}}]
+14:["$","$L1f",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1e:true
+9:300
+20:null
+9:C
+1d:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

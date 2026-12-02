@@ -1,0 +1,55 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T6f1,<p>Un adjetivo describe a un sustantivo: su tamaño, color, edad, cualidad, etc.</p>
+<h2>Posición</h2>
+<p>Los adjetivos van <strong>antes</strong> del sustantivo, al revés que en español: <em>a <strong>red</strong> car</em> (un carro rojo). También van después de <em>be</em> y de otros <a href="/gramatica/verbos-copulativos-y-atributo/">verbos copulativos</a>: <em>The car is <strong>red</strong>. You look <strong>tired</strong>.</em></p>
+<h2>Sin concordancia</h2>
+<p>Los adjetivos en inglés nunca cambian por plural ni por género: <em>a tall man, two <strong>tall</strong> women</em>. Mira <a href="/gramatica/adjetivos-posicion-y-concordancia/">adjetivos: posición y concordancia</a>.</p>
+<h2>Orden de varios adjetivos</h2>
+<p>Cuando hay varios, el orden habitual es: opinión, tamaño, edad, forma, color, origen, material, uso.</p>
+<ul>
+<li><em>a <strong>beautiful old</strong> house</em></li>
+<li><em>a <strong>small black</strong> bag</em></li>
+<li><em>an <strong>expensive Italian leather</strong> jacket</em></li>
+</ul>
+<h2>Adjetivos en -ed y en -ing</h2>
+<ul>
+<li><strong>-ed</strong> describe cómo se siente alguien: <em>I&#39;m <strong>bored</strong>. She&#39;s <strong>interested</strong>.</em> (Estoy aburrido. Está interesada.)</li>
+<li><strong>-ing</strong> describe lo que causa el sentimiento: <em>The class is <strong>boring</strong>. The book is <strong>interesting</strong>.</em> (La clase es aburrida. El libro es interesante.)</li>
+</ul>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>a car red</em> ✓ <em>a <strong>red</strong> car</em></li>
+<li>✗ <em>They are tireds.</em> ✓ <em>They are <strong>tired</strong>.</em></li>
+<li>✗ <em>I&#39;m boring in this class.</em> ✓ <em>I&#39;m <strong>bored</strong> in this class.</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#adjetivo","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[1,". ","Clases de palabras"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Adjetivo (adjective)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Palabra que describe a un sustantivo. Normalmente va antes del sustantivo y nunca cambia en plural."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","She has a **new** car.",{"children":[["$","span",null,{"className":"block","children":["She has a ",["$","strong","1",{"children":"new"}]," car."]}],["$","span",null,{"className":"block opacity-70","children":"Tiene un carro nuevo."}]]}],["$","li","They are very **happy**.",{"children":[["$","span",null,{"className":"block","children":["They are very ",["$","strong","1",{"children":"happy"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Están muy felices."}]]}],["$","li","We stayed in two **small** hotels.",{"children":[["$","span",null,{"className":"block","children":["We stayed in two ",["$","strong","1",{"children":"small"}]," hotels."]}],["$","span",null,{"className":"block opacity-70","children":"Nos quedamos en dos hoteles pequeños."}]]}],["$","li","The soup is **hot**.",{"children":[["$","span",null,{"className":"block","children":["The soup is ",["$","strong","1",{"children":"hot"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"La sopa está caliente."}]]}],["$","li","It's a **beautiful old** house.",{"children":[["$","span",null,{"className":"block","children":["It's a ",["$","strong","1",{"children":"beautiful old"}]," house."]}],["$","span",null,{"className":"block opacity-70","children":"Es una casa antigua y hermosa."}]]}],["$","li","I'm **interested** in history.",{"children":[["$","span",null,{"className":"block","children":["I'm ",["$","strong","1",{"children":"interested"}]," in history."]}],["$","span",null,{"className":"block opacity-70","children":"Me interesa la historia."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"adjetivo","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Adjetivo (adjective) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Los adjetivos en inglés para hispanohablantes: van antes del sustantivo, nunca cambian por plural ni género, y siguen un orden fijo cuando hay varios."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/adjetivo/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/adjetivo/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/adjective/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/adjetivo/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Adjetivo (adjective)\",\"description\":\"Los adjetivos en inglés para hispanohablantes: van antes del sustantivo, nunca cambian por plural ni género, y siguen un orden fijo cuando hay varios.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/adjetivo/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

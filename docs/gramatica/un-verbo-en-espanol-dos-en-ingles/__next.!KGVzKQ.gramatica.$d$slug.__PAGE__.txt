@@ -1,0 +1,92 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:Tb0a,<p>Algunos verbos muy comunes del español tienen dos o más traducciones en inglés, según el significado. Están entre los errores más frecuentes.</p>
+<h2>Hacer: make o do</h2>
+<ul>
+<li><strong>make</strong>: crear o producir algo: <em>make a cake, make a mistake, make a decision, make money, make noise, make a call</em></li>
+<li><strong>do</strong>: actividades, tareas y trabajo: <em>do homework, do the dishes, do exercise, do your best, do business</em></li>
+<li>Para preguntar por actividades: <em>What are you <strong>doing</strong>?</em></li>
+</ul>
+<h2>Decir: say o tell</h2>
+<ul>
+<li><strong>say</strong> + palabras, sin persona después: <em>She <strong>said</strong> (that) it was late. Say hello.</em></li>
+<li><strong>tell</strong> + persona: <em>She <strong>told me</strong> (that) it was late.</em> También <em>tell a story, tell the truth, tell a lie</em>.</li>
+<li>Con una persona después de <em>say</em>, se usa <em>to</em>: <em>She said <strong>to me</strong>…</em> (menos común que <em>told me</em>)</li>
+</ul>
+<h2>Llevar: take, bring o wear</h2>
+<ul>
+<li><strong>take</strong>: de aquí para allá: <em><strong>Take</strong> an umbrella.</em> (Llévate un paraguas.)</li>
+<li><strong>bring</strong>: hacia aquí, donde está quien habla: <em><strong>Bring</strong> your book tomorrow.</em> (Trae tu libro.)</li>
+<li><strong>wear</strong>: ropa: <em>She&#39;s <strong>wearing</strong> a red dress.</em></li>
+<li><em>carry</em>: llevar en las manos: <em>I&#39;m <strong>carrying</strong> a heavy bag.</em></li>
+</ul>
+<h2>Otros</h2>
+<table>
+<thead>
+<tr>
+<th>Español</th>
+<th>Inglés</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>saber</em></td>
+<td><strong>know</strong> (un dato), <strong>can</strong> (una habilidad: <em>I can swim</em>)</td>
+</tr>
+<tr>
+<td><em>conocer</em></td>
+<td><strong>know</strong> (una persona, un lugar), <strong>meet</strong> (por primera vez)</td>
+</tr>
+<tr>
+<td><em>pedir</em></td>
+<td><strong>ask for</strong> (solicitar), <strong>order</strong> (comida)</td>
+</tr>
+<tr>
+<td><em>ganar</em></td>
+<td><strong>win</strong> (un partido), <strong>earn</strong> (dinero)</td>
+</tr>
+<tr>
+<td><em>perder</em></td>
+<td><strong>lose</strong> (un objeto, un partido), <strong>miss</strong> (un bus, una clase)</td>
+</tr>
+<tr>
+<td><em>esperar</em></td>
+<td><strong>wait</strong> (for), <strong>hope</strong>, <strong>expect</strong></td>
+</tr>
+</tbody></table>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>I did a mistake.</em> ✓ <em>I <strong>made</strong> a mistake.</em></li>
+<li>✗ <em>She said me the truth.</em> ✓ <em>She <strong>told</strong> me the truth.</em></li>
+<li>✗ <em>I lost the bus.</em> ✓ <em>I <strong>missed</strong> the bus.</em></li>
+<li>✗ <em>I won a lot of money at work.</em> ✓ <em>I <strong>earned</strong> a lot of money at work.</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#un-verbo-en-espanol-dos-en-ingles","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[11,". ","El inglés comparado con el español"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Un verbo en español, dos en inglés"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Algunos verbos comunes del español se traducen con verbos distintos según el significado."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I **made** a cake.",{"children":[["$","span",null,{"className":"block","children":["I ",["$","strong","1",{"children":"made"}]," a cake."]}],["$","span",null,{"className":"block opacity-70","children":"Hice una torta."}]]}],["$","li","I **did** my homework.",{"children":[["$","span",null,{"className":"block","children":["I ",["$","strong","1",{"children":"did"}]," my homework."]}],["$","span",null,{"className":"block opacity-70","children":"Hice mi tarea."}]]}],["$","li","She **said** it was late.",{"children":[["$","span",null,{"className":"block","children":["She ",["$","strong","1",{"children":"said"}]," it was late."]}],["$","span",null,{"className":"block opacity-70","children":"Dijo que era tarde."}]]}],["$","li","She **told** me it was late.",{"children":[["$","span",null,{"className":"block","children":["She ",["$","strong","1",{"children":"told"}]," me it was late."]}],["$","span",null,{"className":"block opacity-70","children":"Me dijo que era tarde."}]]}],["$","li","**Bring** your book tomorrow.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Bring"}]," your book tomorrow."]}],["$","span",null,{"className":"block opacity-70","children":"Trae tu libro mañana."}]]}],["$","li","Do you **know** Ana?",{"children":[["$","span",null,{"className":"block","children":["Do you ",["$","strong","1",{"children":"know"}]," Ana?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Conoces a Ana?"}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"un-verbo-en-espanol-dos-en-ingles","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Un verbo en español, dos en inglés | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Verbos del español con dos traducciones en inglés: hacer (make o do), decir (say o tell), llevar (take, bring o wear), y otros como saber y conocer."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/un-verbo-en-espanol-dos-en-ingles/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/un-verbo-en-espanol-dos-en-ingles/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/one-spanish-verb-two-english-verbs/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/un-verbo-en-espanol-dos-en-ingles/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Un verbo en español, dos en inglés\",\"description\":\"Verbos del español con dos traducciones en inglés: hacer (make o do), decir (say o tell), llevar (take, bring o wear), y otros como saber y conocer.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/un-verbo-en-espanol-dos-en-ingles/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

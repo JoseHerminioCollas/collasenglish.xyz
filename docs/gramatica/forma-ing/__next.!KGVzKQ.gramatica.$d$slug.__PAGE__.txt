@@ -1,0 +1,57 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T85e,<p>La forma -ing es el verbo + <strong>-ing</strong>: <em>work → working</em>. Tiene dos trabajos principales: formar los tiempos continuos y funcionar como sustantivo (entonces se suele llamar <strong>gerund</strong>).</p>
+<h2>En los tiempos continuos</h2>
+<p>Con <em>be</em>: <em>I <strong>am working</strong>. She <strong>was sleeping</strong>. They <strong>will be waiting</strong>.</em> Mira <a href="/gramatica/presente-continuo/">presente continuo</a>.</p>
+<h2>Como sustantivo</h2>
+<p>Aquí el español suele usar el infinitivo:</p>
+<ul>
+<li><strong>Sujeto:</strong> <em><strong>Swimming</strong> is good exercise.</em> (Nadar es…)</li>
+<li><strong>Después de algunos verbos:</strong> <em>I enjoy <strong>reading</strong>.</em> (Me gusta leer). Mira <a href="/gramatica/ing-o-to-despues-de-un-verbo/">-ing o to después de un verbo</a>.</li>
+<li><strong>Después de preposiciones:</strong> <em>Thanks <strong>for coming</strong>. I&#39;m interested <strong>in learning</strong>.</em> (por venir, en aprender). Mira <a href="/gramatica/ing-en-vez-del-infinitivo/">-ing en vez del infinitivo</a>.</li>
+</ul>
+<h2>Como adjetivo</h2>
+<p><em>an <strong>interesting</strong> book, a <strong>boring</strong> class</em>. Describen lo que causa un sentimiento; mira <a href="/gramatica/adjetivo/">adjetivo</a>.</p>
+<h2>Escritura</h2>
+<ul>
+<li>La mayoría: agrega <strong>-ing</strong>: <em>work → working, study → studying</em></li>
+<li><strong>-e</strong> muda: se quita: <em>make → making</em> (pero <em>be → being, see → seeing</em>)</li>
+<li>Una vocal tónica + una consonante: se duplica: <em>run → running, begin → beginning</em> (pero nunca w, x ni y: <em>fix → fixing, play → playing</em>)</li>
+<li><strong>-ie</strong> → <strong>-ying</strong>: <em>lie → lying, die → dying</em></li>
+</ul>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>Swim is good.</em> ✓ <em><strong>Swimming</strong> is good.</em></li>
+<li>✗ <em>I&#39;m interested in learn.</em> ✓ <em>I&#39;m interested in <strong>learning</strong>.</em></li>
+<li>✗ <em>runing, makeing</em> ✓ <em><strong>running, making</strong></em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#forma-ing","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[4,". ","Formas del verbo"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Forma -ing (gerund)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"El verbo + -ing. Forma los tiempos continuos y puede funcionar como sustantivo: de sujeto, de objeto o después de una preposición."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I'm **working** right now.",{"children":[["$","span",null,{"className":"block","children":["I'm ",["$","strong","1",{"children":"working"}]," right now."]}],["$","span",null,{"className":"block opacity-70","children":"Estoy trabajando ahora mismo."}]]}],["$","li","**Swimming** is good exercise.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Swimming"}]," is good exercise."]}],["$","span",null,{"className":"block opacity-70","children":"Nadar es buen ejercicio."}]]}],["$","li","I enjoy **reading** in the evening.",{"children":[["$","span",null,{"className":"block","children":["I enjoy ",["$","strong","1",{"children":"reading"}]," in the evening."]}],["$","span",null,{"className":"block opacity-70","children":"Me gusta leer en la noche."}]]}],["$","li","She's good at **cooking**.",{"children":[["$","span",null,{"className":"block","children":["She's good at ",["$","strong","1",{"children":"cooking"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Es buena cocinando."}]]}],["$","li","Thanks for **coming**.",{"children":[["$","span",null,{"className":"block","children":["Thanks for ",["$","strong","1",{"children":"coming"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Gracias por venir."}]]}],["$","li","Before **leaving**, close the window.",{"children":[["$","span",null,{"className":"block","children":["Before ",["$","strong","1",{"children":"leaving"}],", close the window."]}],["$","span",null,{"className":"block opacity-70","children":"Antes de salir, cierra la ventana."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"forma-ing","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Forma -ing (gerund) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"La forma -ing en inglés: en los tiempos continuos, como sustantivo (gerundio) de sujeto u objeto, después de preposiciones, y sus reglas de escritura."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/forma-ing/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/forma-ing/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/ing-form/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/forma-ing/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Forma -ing (gerund)\",\"description\":\"La forma -ing en inglés: en los tiempos continuos, como sustantivo (gerundio) de sujeto u objeto, después de preposiciones, y sus reglas de escritura.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-02\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/forma-ing/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

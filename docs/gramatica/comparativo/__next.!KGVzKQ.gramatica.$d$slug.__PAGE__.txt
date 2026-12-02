@@ -1,0 +1,84 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T854,<p>El comparativo compara dos cosas. El español usa <em>más … que</em>; el inglés usa <strong>-er than</strong> o <strong>more … than</strong>, según el largo del adjetivo.</p>
+<h2>Adjetivo corto o largo</h2>
+<table>
+<thead>
+<tr>
+<th>Adjetivo</th>
+<th>Regla</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Una sílaba</td>
+<td>agrega <strong>-er</strong></td>
+<td><em>tall → taller, cheap → cheaper</em></td>
+</tr>
+<tr>
+<td>Una sílaba, vocal corta + consonante</td>
+<td>duplica la consonante</td>
+<td><em>big → bigger, hot → hotter</em></td>
+</tr>
+<tr>
+<td>Terminado en -e</td>
+<td>agrega <strong>-r</strong></td>
+<td><em>nice → nicer, large → larger</em></td>
+</tr>
+<tr>
+<td>Dos sílabas terminado en -y</td>
+<td><strong>-ier</strong></td>
+<td><em>happy → happier, easy → easier</em></td>
+</tr>
+<tr>
+<td>Dos o más sílabas</td>
+<td><strong>more</strong> + adjetivo</td>
+<td><em>modern → more modern, expensive → more expensive</em></td>
+</tr>
+</tbody></table>
+<p>Algunos son irregulares: <em>good → better, bad → worse</em>. Mira <a href="/gramatica/comparaciones-irregulares/">comparaciones irregulares</a>.</p>
+<h2>Than</h2>
+<p><em>Than</em> introduce lo segundo que se compara: <em>Lima is bigger <strong>than</strong> Cusco.</em> Después de <em>than</em> va un pronombre de objeto o una cláusula completa: <em>taller than <strong>me</strong></em> / <em>taller than <strong>I am</strong></em>.</p>
+<h2>Más fuerte o más suave</h2>
+<ul>
+<li>Mucha diferencia: <em><strong>much / a lot / far</strong> cheaper</em> (mucho más barato)</li>
+<li>Poca diferencia: <em><strong>a bit / a little / slightly</strong> cheaper</em> (un poco más barato)</li>
+<li>No <em>very</em>: ✗ <em>very cheaper</em></li>
+</ul>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>more taller</em> ✓ <em><strong>taller</strong></em> (-er o more, no los dos)</li>
+<li>✗ <em>bigger that Cusco</em> ✓ <em>bigger <strong>than</strong> Cusco</em></li>
+<li>✗ <em>more good</em> ✓ <em><strong>better</strong></em></li>
+<li>✗ <em>very more expensive</em> ✓ <em><strong>much</strong> more expensive</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#comparativo","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[3,". ","Comparación"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Comparativo (comparative)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Compara dos cosas, normalmente con «than». Usa -er o more, nunca los dos (no «more taller»), y «than», no «that»."}],false,["$","dd",null,{"className":"pl-6 mt-2","children":["$","ul",null,{"className":"list-disc pl-5 flex flex-col gap-1","children":[["$","li","Una sílaba: añade -er",{"children":[["$","span",null,{"className":"font-semibold","children":["Una sílaba: añade -er",":"]}]," ",["$","span",null,{"className":"","children":"tall → taller, cheap → cheaper, big → bigger (se duplica la última consonante después de una vocal corta)"}]]}],["$","li","Dos sílabas terminadas en -y: cambia la y por -ier",{"children":[["$","span",null,{"className":"font-semibold","children":["Dos sílabas terminadas en -y: cambia la y por -ier",":"]}]," ",["$","span",null,{"className":"","children":"happy → happier, easy → easier, busy → busier"}]]}],["$","li","Dos o más sílabas: more + adjetivo",{"children":[["$","span",null,{"className":"font-semibold","children":["Dos o más sílabas: more + adjetivo",":"]}]," ",["$","span",null,{"className":"","children":"modern → more modern, expensive → more expensive"}]]}]]}]}]]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","Lima is **bigger than** Cusco.",{"children":[["$","span",null,{"className":"block","children":["Lima is ",["$","strong","1",{"children":"bigger than"}]," Cusco."]}],["$","span",null,{"className":"block opacity-70","children":"Lima es más grande que Cusco."}]]}],["$","li","This book is **more interesting than** the movie.",{"children":[["$","span",null,{"className":"block","children":["This book is ",["$","strong","1",{"children":"more interesting than"}]," the movie."]}],["$","span",null,{"className":"block opacity-70","children":"Este libro es más interesante que la película."}]]}],["$","li","My brother is **taller than** me.",{"children":[["$","span",null,{"className":"block","children":["My brother is ",["$","strong","1",{"children":"taller than"}]," me."]}],["$","span",null,{"className":"block opacity-70","children":"Mi hermano es más alto que yo."}]]}],["$","li","Today is **hotter than** yesterday.",{"children":[["$","span",null,{"className":"block","children":["Today is ",["$","strong","1",{"children":"hotter than"}]," yesterday."]}],["$","span",null,{"className":"block opacity-70","children":"Hoy hace más calor que ayer."}]]}],["$","li","The bus is **much cheaper than** a taxi.",{"children":[["$","span",null,{"className":"block","children":["The bus is ",["$","strong","1",{"children":"much cheaper than"}]," a taxi."]}],["$","span",null,{"className":"block opacity-70","children":"El bus es mucho más barato que un taxi."}]]}],["$","li","Could you speak **a bit slower**?",{"children":[["$","span",null,{"className":"block","children":["Could you speak ",["$","strong","1",{"children":"a bit slower"}],"?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Podrías hablar un poco más lento?"}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"comparativo","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Comparativo (comparative) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Cómo comparar dos cosas en inglés: -er o more, than (no that), reglas de escritura, y cómo reforzar la comparación con much y a bit."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/comparativo/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/comparativo/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/comparative/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/comparativo/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Comparativo (comparative)\",\"description\":\"Cómo comparar dos cosas en inglés: -er o more, than (no that), reglas de escritura, y cómo reforzar la comparación con much y a bit.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/comparativo/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

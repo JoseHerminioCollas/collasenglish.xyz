@@ -1,0 +1,91 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T7f0,<p>El participio pasado es la tercera forma del verbo: <em>go, went, <strong>gone</strong></em>. En los verbos regulares termina en <strong>-ed</strong>, igual que el pasado simple: <em>work, worked, <strong>worked</strong></em>.</p>
+<h2>Tiempos perfectos (have + participio)</h2>
+<ul>
+<li><a href="/gramatica/presente-perfecto/">Presente perfecto</a>: <em>I <strong>have finished</strong>.</em> (He terminado.)</li>
+<li><a href="/gramatica/pasado-perfecto/">Pasado perfecto</a>: <em>She <strong>had left</strong>.</em> (Se había ido.)</li>
+<li><a href="/gramatica/futuro-perfecto/">Futuro perfecto</a>: <em>We <strong>will have arrived</strong>.</em> (Habremos llegado.)</li>
+</ul>
+<h2>Voz pasiva (be + participio)</h2>
+<p><em>The house <strong>was built</strong> in 1950. English <strong>is spoken</strong> here.</em> Mira <a href="/gramatica/voz-activa-y-pasiva/">voz activa y pasiva</a>.</p>
+<h2>Como adjetivo</h2>
+<p><em>a <strong>broken</strong> window, <strong>closed</strong> stores, I&#39;m <strong>tired</strong>, she&#39;s <strong>interested</strong></em>.</p>
+<h2>Participios irregulares</h2>
+<p>Muchos verbos comunes tienen participios irregulares. Algunos útiles:</p>
+<table>
+<thead>
+<tr>
+<th>Forma base</th>
+<th>Pasado simple</th>
+<th>Participio pasado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>be</td>
+<td>was / were</td>
+<td>been</td>
+</tr>
+<tr>
+<td>do</td>
+<td>did</td>
+<td>done</td>
+</tr>
+<tr>
+<td>go</td>
+<td>went</td>
+<td>gone</td>
+</tr>
+<tr>
+<td>see</td>
+<td>saw</td>
+<td>seen</td>
+</tr>
+<tr>
+<td>write</td>
+<td>wrote</td>
+<td>written</td>
+</tr>
+<tr>
+<td>speak</td>
+<td>spoke</td>
+<td>spoken</td>
+</tr>
+</tbody></table>
+<p>Mira <a href="/gramatica/verbos-regulares-e-irregulares/">verbos regulares e irregulares</a>.</p>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>I have went.</em> ✓ <em>I have <strong>gone</strong>.</em></li>
+<li>✗ <em>It was build in 1950.</em> ✓ <em>It was <strong>built</strong> in 1950.</em></li>
+<li>✗ <em>I have saw it.</em> ✓ <em>I have <strong>seen</strong> it.</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#participio-pasado","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[4,". ","Formas del verbo"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Participio pasado (past participle)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"La tercera forma del verbo (go, went, gone). Forma los tiempos perfectos y la voz pasiva, y puede ser adjetivo. En los verbos regulares termina en -ed, igual que el pasado simple."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I have **finished** my homework.",{"children":[["$","span",null,{"className":"block","children":["I have ",["$","strong","1",{"children":"finished"}]," my homework."]}],["$","span",null,{"className":"block opacity-70","children":"He terminado mi tarea."}]]}],["$","li","She has never **been** to Arequipa.",{"children":[["$","span",null,{"className":"block","children":["She has never ",["$","strong","1",{"children":"been"}]," to Arequipa."]}],["$","span",null,{"className":"block opacity-70","children":"Nunca ha estado en Arequipa."}]]}],["$","li","The house was **built** in 1950.",{"children":[["$","span",null,{"className":"block","children":["The house was ",["$","strong","1",{"children":"built"}]," in 1950."]}],["$","span",null,{"className":"block opacity-70","children":"La casa fue construida en 1950."}]]}],["$","li","English is **spoken** all over the world.",{"children":[["$","span",null,{"className":"block","children":["English is ",["$","strong","1",{"children":"spoken"}]," all over the world."]}],["$","span",null,{"className":"block opacity-70","children":"El inglés se habla en todo el mundo."}]]}],["$","li","I'm **tired**.",{"children":[["$","span",null,{"className":"block","children":["I'm ",["$","strong","1",{"children":"tired"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Estoy cansado."}]]}],["$","li","The store is **closed**.",{"children":[["$","span",null,{"className":"block","children":["The store is ",["$","strong","1",{"children":"closed"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"La tienda está cerrada."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"participio-pasado","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Participio pasado (past participle) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"El participio pasado en inglés: la tercera forma del verbo, cómo forma los tiempos perfectos y la voz pasiva, y su uso como adjetivo."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/participio-pasado/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/participio-pasado/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/past-participle/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/participio-pasado/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Participio pasado (past participle)\",\"description\":\"El participio pasado en inglés: la tercera forma del verbo, cómo forma los tiempos perfectos y la voz pasiva, y su uso como adjetivo.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/participio-pasado/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

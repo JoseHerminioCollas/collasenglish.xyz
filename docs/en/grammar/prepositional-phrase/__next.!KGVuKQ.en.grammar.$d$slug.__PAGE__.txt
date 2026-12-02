@@ -1,0 +1,61 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T6ff,<p>A prepositional phrase is a <a href="/en/grammar/preposition/">preposition</a> followed by a noun phrase (or a pronoun, or an -ing form): <em>on <strong>the table</strong>, with <strong>me</strong>, before <strong>leaving</strong></em>.</p>
+<h2>What it tells you</h2>
+<ul>
+<li><strong>Where</strong>: <em>in the kitchen, on the wall, at the station</em></li>
+<li><strong>When</strong>: <em>in the morning, on Monday, at 6, after class</em></li>
+<li><strong>How</strong>: <em>by bus, with a pen, in English</em></li>
+<li><strong>Which one</strong> (after a noun): <em>the girl <strong>with the red bag</strong>, the book <strong>on the table</strong></em></li>
+</ul>
+<h2>Position</h2>
+<ul>
+<li>At the end of the sentence, usually: <em>We met <strong>in Cusco</strong> <strong>in 2020</strong>.</em> Place usually comes before time.</li>
+<li>After a noun, to describe it: <em>the house <strong>on the corner</strong></em></li>
+<li>At the start, for emphasis: <em><strong>In the morning</strong>, I go running.</em></li>
+</ul>
+<h2>Prepositions at the end</h2>
+<p>In questions and relative clauses, English often puts the preposition at the end, which feels strange to Spanish speakers:</p>
+<ul>
+<li><em>Who did you talk <strong>to</strong>?</em> (¿Con quién hablaste?)</li>
+<li><em>What are you looking <strong>for</strong>?</em> (¿Qué estás buscando?)</li>
+<li><em>the house I live <strong>in</strong></em> (la casa en la que vivo)</li>
+</ul>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>With who did you talk?</em> (very formal) ✓ <em>Who did you talk <strong>to</strong>?</em></li>
+<li>✗ <em>I go to work in bus.</em> ✓ <em>I go to work <strong>by</strong> bus.</em></li>
+<li>✗ <em>the girl of the red bag</em> ✓ <em>the girl <strong>with</strong> the red bag</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#prepositional-phrase","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[7,". ","Phrases"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Prepositional phrase"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"A preposition followed by a noun phrase. It tells you where, when, how or which one."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","The keys are **on the table**.",{"children":[["$","span",null,{"className":"block","children":["The keys are ",["$","strong","1",{"children":"on the table"}],"."]}],"$undefined"]}],["$","li","We'll meet **in the morning**.",{"children":[["$","span",null,{"className":"block","children":["We'll meet ",["$","strong","1",{"children":"in the morning"}],"."]}],"$undefined"]}],["$","li","The girl **with the red bag** is my cousin.",{"children":[["$","span",null,{"className":"block","children":["The girl ",["$","strong","1",{"children":"with the red bag"}]," is my cousin."]}],"$undefined"]}],["$","li","She went to Lima **by bus**.",{"children":[["$","span",null,{"className":"block","children":["She went to Lima ",["$","strong","1",{"children":"by bus"}],"."]}],"$undefined"]}],["$","li","I'm looking **for my glasses**.",{"children":[["$","span",null,{"className":"block","children":["I'm looking ",["$","strong","1",{"children":"for my glasses"}],"."]}],"$undefined"]}],["$","li","Who did you talk **to**?",{"children":[["$","span",null,{"className":"block","children":["Who did you talk ",["$","strong","1",{"children":"to"}],"?"]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"prepositional-phrase","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Prepositional phrase | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"The prepositional phrase in English: a preposition plus a noun phrase, how it tells you where, when, how or which one, and where it goes in the sentence."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/prepositional-phrase/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/sintagma-preposicional/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/prepositional-phrase/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/sintagma-preposicional/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Prepositional phrase\",\"description\":\"The prepositional phrase in English: a preposition plus a noun phrase, how it tells you where, when, how or which one, and where it goes in the sentence.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/prepositional-phrase/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

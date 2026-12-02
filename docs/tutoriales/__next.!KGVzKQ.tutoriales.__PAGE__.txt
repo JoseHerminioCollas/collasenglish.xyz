@@ -1,0 +1,28 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/0el1r88mvssog.js"
+c:I[22016,["$b"],""]
+d:I[97367,["$4"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$4"],"$13"]
+15:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"w-full max-w-3xl flex flex-col gap-10 px-2 sm:px-6 py-8","children":[["$","section",null,{"className":"text-center","children":[["$","h1",null,{"className":"text-4xl sm:text-5xl font-bold mb-6","children":"Tutoriales"}],["$","p",null,{"className":"text-lg","children":"Explicaciones paso a paso de la gramática inglesa para hispanohablantes, con ejemplos y errores comunes. Cada tutorial enlaza con los términos que trata en la guía de gramática."}]]}],["$","ul",null,{"className":"flex flex-col gap-5","children":[["$","li","presente-simple-y-continuo",{"className":"border border-foreground/20 rounded-lg p-5","children":[["$","$Lc",null,{"href":"/tutoriales/presente-simple-y-continuo/","className":"block text-xl font-semibold mb-1 hover:underline","children":"Presente simple y presente continuo: I work o I'm working"}],["$","p",null,{"className":"mb-2","children":"En español, «trabajo» sirve para todo. En inglés tienes que elegir entre presente simple y presente continuo. Cuándo usar cada uno, con los errores típicos de los hispanohablantes."}],["$","p",null,{"className":"text-sm","children":["Trata sobre",":"," ",[["$","span","presente-simple",{"children":[false,["$","$Lc",null,{"href":"/gramatica/presente-simple/","className":"underline hover:opacity-80","children":"Presente simple"}]]}],["$","span","presente-continuo",{"children":[" · ",["$","$Lc",null,{"href":"/gramatica/presente-continuo/","className":"underline hover:opacity-80","children":"Presente continuo"}]]}]]]}]]}]]}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+2:[["children",{"s":"tutoriales","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tutoriales de gramática inglesa para hispanohablantes | Collas English"}],["$","meta","1",{"name":"description","content":"Tutoriales gratuitos de inglés para hispanohablantes, por José Collas: la gramática explicada paso a paso, con ejemplos y los errores típicos de los hispanohablantes."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/tutoriales/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/tutoriales/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/tutorials/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/tutoriales/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L15","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$9"}},"a":"$@17","u":"$@18","b":"293E5Ko77NQuYtTPTCZ8w"}
+f:null
+18:true
+9:300
+9:C
+17:0
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"

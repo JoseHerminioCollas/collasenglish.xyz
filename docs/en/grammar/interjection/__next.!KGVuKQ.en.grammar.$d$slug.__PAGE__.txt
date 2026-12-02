@@ -1,0 +1,99 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T70e,<p>An interjection is a short word or sound that shows a feeling or a reaction. It usually stands alone or at the start of a sentence, often with an exclamation mark or a comma.</p>
+<h2>Common interjections</h2>
+<table>
+<thead>
+<tr>
+<th>English</th>
+<th>Use</th>
+<th>Spanish</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>wow</em></td>
+<td>surprise, admiration</td>
+<td>¡guau!, ¡qué bárbaro!</td>
+</tr>
+<tr>
+<td><em>oh</em></td>
+<td>surprise, understanding</td>
+<td>ah, oh</td>
+</tr>
+<tr>
+<td><em>ouch</em></td>
+<td>pain</td>
+<td>¡ay!</td>
+</tr>
+<tr>
+<td><em>oops</em></td>
+<td>small mistake</td>
+<td>uy</td>
+</tr>
+<tr>
+<td><em>hmm</em></td>
+<td>thinking</td>
+<td>mmm</td>
+</tr>
+<tr>
+<td><em>uh-huh / yeah</em></td>
+<td>yes, I&#39;m listening</td>
+<td>ajá, sí</td>
+</tr>
+<tr>
+<td><em>uh-oh</em></td>
+<td>something went wrong</td>
+<td>uy, ay no</td>
+</tr>
+<tr>
+<td><em>ugh</em></td>
+<td>disgust, annoyance</td>
+<td>¡puaj!, ¡uf!</td>
+</tr>
+<tr>
+<td><em>phew</em></td>
+<td>relief</td>
+<td>¡uf!</td>
+</tr>
+</tbody></table>
+<h2>In conversation</h2>
+<p>Short reactions keep a conversation going: <em>Really?</em> (¿En serio?), <em>No way!</em> (¡No puede ser!), <em>Cool!</em> (¡Bacán!), <em>Sure</em> (Claro), <em>Oh no!</em> (¡Ay no!).</p>
+<h2>Different sounds</h2>
+<p>Some Spanish sounds mean something else in English. <em>¡Ay!</em> sounds like <em>I</em> to an English speaker; say <em>Ouch!</em> for pain. <em>Ehh</em> is fine for hesitation, but English speakers usually say <em>um</em> or <em>uh</em>.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>Ay, I forgot!</em> ✓ <em><strong>Oops</strong>, I forgot!</em> / <em><strong>Oh no</strong>, I forgot!</em></li>
+<li>✗ <em>Eh?</em> (to ask someone to repeat) ✓ <em><strong>Sorry?</strong></em> / <em><strong>Pardon?</strong></em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#interjection","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[1,". ","Word classes"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Interjection"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"A short word that expresses a feeling or reaction."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**Wow**, that's amazing!",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Wow"}],", that's amazing!"]}],"$undefined"]}],["$","li","**Ouch**! That hurts.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Ouch"}],"! That hurts."]}],"$undefined"]}],["$","li","**Oops**, I dropped it.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Oops"}],", I dropped it."]}],"$undefined"]}],["$","li","**Hmm**, let me think.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Hmm"}],", let me think."]}],"$undefined"]}],["$","li","**Oh**, I didn't know that.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Oh"}],", I didn't know that."]}],"$undefined"]}],["$","li","**Yeah**, sure.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Yeah"}],", sure."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"interjection","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Interjection | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"Common English interjections and how they compare with Spanish ones: surprise, pain, agreement, hesitation and reactions in conversation."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/interjection/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/interjeccion/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/interjection/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/interjeccion/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Interjection\",\"description\":\"Common English interjections and how they compare with Spanish ones: surprise, pain, agreement, hesitation and reactions in conversation.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/interjection/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

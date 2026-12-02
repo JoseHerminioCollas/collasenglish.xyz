@@ -1,0 +1,57 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T791,<p>The verb must match its subject. In English this only shows in a few places, but those places are very common.</p>
+<h2>Where it shows</h2>
+<ul>
+<li><strong>Present simple</strong>: he, she, it (or one person or thing) adds <strong>-s</strong>: <em>She <strong>works</strong>. My brother <strong>lives</strong> in Lima.</em> See <a href="/en/grammar/grammatical-person/">grammatical person</a>.</li>
+<li><strong>be</strong>: <em>I <strong>am</strong>, he/she/it <strong>is</strong>, you/we/they <strong>are</strong>; I/he/she/it <strong>was</strong>, you/we/they <strong>were</strong></em></li>
+<li><strong>have</strong>: <em>he/she/it <strong>has</strong>, the rest <strong>have</strong></em></li>
+<li><strong>do</strong>: <em>he/she/it <strong>does / doesn&#39;t</strong>, the rest <strong>do / don&#39;t</strong></em></li>
+</ul>
+<h2>Tricky subjects</h2>
+<ul>
+<li><em>everyone, everybody, someone, nobody, each, every</em> + singular: <em><strong>Everyone knows</strong>.</em> (Todos saben, in Spanish plural)</li>
+<li><em>people, police, children</em> + plural: <em>People <strong>are</strong> friendly.</em> See <a href="/en/grammar/people-is-plural/">people is plural</a>.</li>
+<li><em>news, information, advice, money</em> + singular: <em>The news <strong>is</strong> good.</em></li>
+<li>Long subjects: find the main noun. <em>The <strong>price</strong> of the tickets <strong>is</strong> high.</em> (not <em>are</em>)</li>
+<li><em>There is / there are</em> agree with what comes after: <em>There <strong>are</strong> two books.</em></li>
+</ul>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>She work here.</em> ✓ <em>She <strong>works</strong> here.</em></li>
+<li>✗ <em>He have a car.</em> ✓ <em>He <strong>has</strong> a car.</em></li>
+<li>✗ <em>Everybody are here.</em> ✓ <em>Everybody <strong>is</strong> here.</em></li>
+<li>✗ <em>The people is nice.</em> ✓ <em>The people <strong>are</strong> nice.</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#subject-verb-agreement","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[9,". ","Sentences"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Subject-verb agreement"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"The verb must match its subject. In the present simple, a third-person singular subject (he, she, it, or one person or thing) takes -s; be and have have their own forms (is, has)."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**She works** in a bank.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"She works"}]," in a bank."]}],"$undefined"]}],["$","li","**My brother lives** in Lima.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"My brother lives"}]," in Lima."]}],"$undefined"]}],["$","li","**The students are** here.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"The students are"}]," here."]}],"$undefined"]}],["$","li","**Everyone knows** the answer.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Everyone knows"}]," the answer."]}],"$undefined"]}],["$","li","**He has** two cars.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"He has"}]," two cars."]}],"$undefined"]}],["$","li","**The news is** good.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"The news is"}]," good."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"subject-verb-agreement","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Subject-verb agreement | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"Subject-verb agreement in English: the -s with he, she and it, is and are, has and have, and tricky subjects like everyone, people and the news."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/subject-verb-agreement/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/concordancia-sujeto-verbo/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/subject-verb-agreement/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/concordancia-sujeto-verbo/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Subject-verb agreement\",\"description\":\"Subject-verb agreement in English: the -s with he, she and it, is and are, has and have, and tricky subjects like everyone, people and the news.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/subject-verb-agreement/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

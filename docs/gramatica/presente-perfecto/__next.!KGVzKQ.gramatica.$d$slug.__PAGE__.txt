@@ -1,0 +1,79 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:Tb04,<p>El presente perfecto conecta el pasado con el presente. Se parece a <em>he trabajado</em>, pero se usa distinto: muchas veces donde el español usa el presente (<em>vivo aquí desde…</em>) o el pasado simple (<em>ya se fueron</em>).</p>
+<h2>Forma</h2>
+<p><strong>sujeto + have / has + participio pasado</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Afirmativa</th>
+<th>Negativa</th>
+<th>Pregunta</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>I / you / we / they</td>
+<td>I <strong>have worked</strong> (I&#39;ve)</td>
+<td>I <strong>haven&#39;t worked</strong></td>
+<td><strong>Have</strong> you worked?</td>
+</tr>
+<tr>
+<td>he / she / it</td>
+<td>she <strong>has worked</strong> (she&#39;s)</td>
+<td>she <strong>hasn&#39;t worked</strong></td>
+<td><strong>Has</strong> she worked?</td>
+</tr>
+</tbody></table>
+<p>Mira <a href="/gramatica/participio-pasado/">participio pasado</a> para las formas irregulares: <em>been, gone, seen, done</em>.</p>
+<h2>Cuándo se usa</h2>
+<ul>
+<li><strong>Experiencias</strong> de tu vida, sin decir cuándo: <em>I&#39;ve <strong>been</strong> to Machu Picchu. Have you <strong>ever</strong> eaten cuy?</em></li>
+<li><strong>Noticias recientes</strong> con un resultado ahora: <em>She&#39;s <strong>just</strong> arrived. I&#39;ve <strong>lost</strong> my keys.</em> (Acaba de llegar. Perdí mis llaves.)</li>
+<li><strong>Situaciones que siguen</strong> hasta ahora, con <em>for</em> y <em>since</em>: <em>I&#39;ve <strong>lived</strong> here <strong>for</strong> five years / <strong>since</strong> 2020.</em> Mira <a href="/gramatica/presente-perfecto-para-algo-que-continua/">presente perfecto para algo que continúa</a>.</li>
+<li><strong>Un periodo que no ha terminado</strong>: <em>I&#39;ve drunk three coffees <strong>today</strong>.</em></li>
+</ul>
+<h2>Palabras de tiempo</h2>
+<p><em>ever, never, just, already, yet, so far, recently, for, since</em></p>
+<ul>
+<li><em>already</em> (ya) en afirmativas; <em>yet</em> (todavía, ya) en negativas y preguntas, al final: <em>Have you finished <strong>yet</strong>? I haven&#39;t finished <strong>yet</strong>.</em></li>
+</ul>
+<h2>No con un tiempo terminado</h2>
+<p>Con <em>yesterday, last week, in 2019, ago</em> y otros tiempos terminados, usa el <a href="/gramatica/pasado-simple/">pasado simple</a>: ✓ <em>I <strong>saw</strong> her yesterday.</em> ✗ <em>I have seen her yesterday.</em></p>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>I live here since 2020.</em> ✓ <em>I&#39;<strong>ve lived</strong> here since 2020.</em></li>
+<li>✗ <em>I have visited Lima last year.</em> ✓ <em>I <strong>visited</strong> Lima last year.</em></li>
+<li>✗ <em>She has went.</em> ✓ <em>She has <strong>gone</strong>.</em></li>
+<li>✗ <em>I haven&#39;t finished still.</em> ✓ <em>I haven&#39;t finished <strong>yet</strong>.</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#presente-perfecto","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[5,". ","Tiempos verbales"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Presente perfecto (present perfect)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Acciones o experiencias pasadas conectadas con el presente."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I **have been** to Machu Picchu twice.",{"children":[["$","span",null,{"className":"block","children":["I ",["$","strong","1",{"children":"have been"}]," to Machu Picchu twice."]}],["$","span",null,{"className":"block opacity-70","children":"He ido a Machu Picchu dos veces."}]]}],["$","li","She **has just arrived**.",{"children":[["$","span",null,{"className":"block","children":["She ",["$","strong","1",{"children":"has just arrived"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Acaba de llegar."}]]}],["$","li","**Have** you ever **eaten** cuy?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Have"}]," you ever ",["$","strong","3",{"children":"eaten"}]," cuy?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Alguna vez has comido cuy?"}]]}],["$","li","We **haven't finished** yet.",{"children":[["$","span",null,{"className":"block","children":["We ",["$","strong","1",{"children":"haven't finished"}]," yet."]}],["$","span",null,{"className":"block opacity-70","children":"Todavía no hemos terminado."}]]}],["$","li","**I've lived** here for five years.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"I've lived"}]," here for five years."]}],["$","span",null,{"className":"block opacity-70","children":"Vivo aquí desde hace cinco años."}]]}],["$","li","**They've already left**.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"They've already left"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Ya se fueron."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"presente-perfecto","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Presente perfecto (present perfect) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Cómo se forma y se usa el presente perfecto en inglés: experiencias, noticias recientes y situaciones que siguen hasta ahora, con ever, never, already, yet, for y since."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/presente-perfecto/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/presente-perfecto/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/present-perfect/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/presente-perfecto/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Presente perfecto (present perfect)\",\"description\":\"Cómo se forma y se usa el presente perfecto en inglés: experiencias, noticias recientes y situaciones que siguen hasta ahora, con ever, never, already, yet, for y since.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/presente-perfecto/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

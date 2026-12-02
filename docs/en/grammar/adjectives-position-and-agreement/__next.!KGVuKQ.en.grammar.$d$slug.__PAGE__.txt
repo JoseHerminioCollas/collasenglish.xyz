@@ -1,0 +1,78 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T728,<p>Two rules cover most mistakes Spanish speakers make with <a href="/en/grammar/adjective/">adjectives</a>.</p>
+<h2>1. Before the noun</h2>
+<p>Spanish usually puts the adjective after the noun: <em>un carro rojo</em>. English puts it <strong>before</strong>: <em>a <strong>red</strong> car</em>.</p>
+<table>
+<thead>
+<tr>
+<th>Spanish</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>un carro rojo</em></td>
+<td><em>a red car</em></td>
+</tr>
+<tr>
+<td><em>una casa grande</em></td>
+<td><em>a big house</em></td>
+</tr>
+<tr>
+<td><em>gente interesante</em></td>
+<td><em>interesting people</em></td>
+</tr>
+<tr>
+<td><em>agua fría</em></td>
+<td><em>cold water</em></td>
+</tr>
+</tbody></table>
+<p>After <em>be</em> and other <a href="/en/grammar/linking-verbs-and-complements/">linking verbs</a>, the adjective goes after the verb, as in Spanish: <em>The car is <strong>red</strong>.</em></p>
+<h2>2. No agreement</h2>
+<p>English adjectives never change for plural or gender:</p>
+<ul>
+<li><em>a <strong>big</strong> house → two <strong>big</strong> houses</em> (not <em>bigs</em>)</li>
+<li><em>a <strong>tall</strong> man → a <strong>tall</strong> woman</em></li>
+<li><em>The children are <strong>happy</strong>.</em> (not <em>happys</em>)</li>
+</ul>
+<h2>Several adjectives</h2>
+<p>Opinion before fact: <em>a <strong>beautiful old</strong> house, a <strong>small black</strong> bag</em>. See <a href="/en/grammar/adjective/">adjective</a> for the full order.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>a car red</em> ✓ <em>a <strong>red</strong> car</em></li>
+<li>✗ <em>two houses bigs</em> ✓ <em>two <strong>big</strong> houses</em></li>
+<li>✗ <em>They are tireds.</em> ✓ <em>They are <strong>tired</strong>.</em></li>
+<li>✗ <em>people interesting</em> ✓ <em><strong>interesting</strong> people</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#adjectives-position-and-agreement","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[11,". ","English compared with Spanish"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Adjectives: position and agreement"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Adjectives go before the noun and never change for plural or gender."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","I have a **red** car.",{"children":[["$","span",null,{"className":"block","children":["I have a ",["$","strong","1",{"children":"red"}]," car."]}],"$undefined"]}],["$","li","They have two **big** houses.",{"children":[["$","span",null,{"className":"block","children":["They have two ",["$","strong","1",{"children":"big"}]," houses."]}],"$undefined"]}],["$","li","She's a very **good** teacher.",{"children":[["$","span",null,{"className":"block","children":["She's a very ",["$","strong","1",{"children":"good"}]," teacher."]}],"$undefined"]}],["$","li","These shoes are **expensive**.",{"children":[["$","span",null,{"className":"block","children":["These shoes are ",["$","strong","1",{"children":"expensive"}],"."]}],"$undefined"]}],["$","li","We met some **interesting** people.",{"children":[["$","span",null,{"className":"block","children":["We met some ",["$","strong","1",{"children":"interesting"}]," people."]}],"$undefined"]}],["$","li","The children are **happy**.",{"children":[["$","span",null,{"className":"block","children":["The children are ",["$","strong","1",{"children":"happy"}],"."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"adjectives-position-and-agreement","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Adjectives: position and agreement | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"Adjective position and agreement for Spanish speakers: adjectives go before the noun and never change for plural or gender in English."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/adjectives-position-and-agreement/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/adjetivos-posicion-y-concordancia/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/adjectives-position-and-agreement/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/adjetivos-posicion-y-concordancia/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Adjectives: position and agreement\",\"description\":\"Adjective position and agreement for Spanish speakers: adjectives go before the noun and never change for plural or gender in English.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/adjectives-position-and-agreement/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

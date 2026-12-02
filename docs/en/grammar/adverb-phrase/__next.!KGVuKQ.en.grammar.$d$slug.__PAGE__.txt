@@ -1,0 +1,86 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T73e,<p>An adverb phrase is an <a href="/en/grammar/adverb/">adverb</a> together with the words that describe it. The whole group works like one adverb: it tells you how, when, where, how often or how much.</p>
+<h2>Words before the adverb</h2>
+<ul>
+<li><em><strong>very</strong> quickly, <strong>really</strong> well, <strong>quite</strong> often, <strong>so</strong> slowly</em></li>
+<li><em><strong>too</strong> fast</em> (demasiado), <em><strong>much too</strong> fast</em> (muchísimo más de la cuenta)</li>
+<li><em>enough</em> goes <strong>after</strong>: <em>fast <strong>enough</strong></em> (lo suficientemente rápido)</li>
+</ul>
+<h2>Useful fixed phrases</h2>
+<table>
+<thead>
+<tr>
+<th>English</th>
+<th>Spanish</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>as soon as possible</em></td>
+<td>lo antes posible</td>
+</tr>
+<tr>
+<td><em>from time to time</em></td>
+<td>de vez en cuando</td>
+</tr>
+<tr>
+<td><em>every now and then</em></td>
+<td>cada tanto</td>
+</tr>
+<tr>
+<td><em>later on</em></td>
+<td>más tarde</td>
+</tr>
+<tr>
+<td><em>right away</em></td>
+<td>enseguida</td>
+</tr>
+<tr>
+<td><em>all of a sudden</em></td>
+<td>de repente</td>
+</tr>
+<tr>
+<td><em>at the moment</em></td>
+<td>en este momento</td>
+</tr>
+</tbody></table>
+<h2>Position</h2>
+<p>Like single adverbs: manner, place and time usually go at the end; frequency before the main verb (<em>I <strong>quite often</strong> walk</em>, or at the end: <em>I walk <strong>quite often</strong></em>). Never between the verb and its object: ✗ <em>I speak very well English.</em></p>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>She speaks very quick.</em> ✓ <em>She speaks very <strong>quickly</strong>.</em></li>
+<li>✗ <em>enough fast</em> ✓ <em>fast <strong>enough</strong></em></li>
+<li>✗ <em>I speak very well English.</em> ✓ <em>I speak English <strong>very well</strong>.</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#adverb-phrase","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[7,". ","Phrases"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Adverb phrase"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"An adverb with the words that describe it."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","She speaks **very quickly**.",{"children":[["$","span",null,{"className":"block","children":["She speaks ",["$","strong","1",{"children":"very quickly"}],"."]}],"$undefined"]}],["$","li","We meet **quite often**.",{"children":[["$","span",null,{"className":"block","children":["We meet ",["$","strong","1",{"children":"quite often"}],"."]}],"$undefined"]}],["$","li","Call me **as soon as possible**.",{"children":[["$","span",null,{"className":"block","children":["Call me ",["$","strong","1",{"children":"as soon as possible"}],"."]}],"$undefined"]}],["$","li","He drove **much too fast**.",{"children":[["$","span",null,{"className":"block","children":["He drove ",["$","strong","1",{"children":"much too fast"}],"."]}],"$undefined"]}],["$","li","I'll see you **later on**.",{"children":[["$","span",null,{"className":"block","children":["I'll see you ",["$","strong","1",{"children":"later on"}],"."]}],"$undefined"]}],["$","li","They arrived **surprisingly early**.",{"children":[["$","span",null,{"className":"block","children":["They arrived ",["$","strong","1",{"children":"surprisingly early"}],"."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"adverb-phrase","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Adverb phrase | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"The adverb phrase in English: an adverb with the words that describe it (very quickly, quite often), common fixed adverb phrases, and where they go."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/adverb-phrase/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/sintagma-adverbial/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/adverb-phrase/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/sintagma-adverbial/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Adverb phrase\",\"description\":\"The adverb phrase in English: an adverb with the words that describe it (very quickly, quite often), common fixed adverb phrases, and where they go.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/adverb-phrase/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

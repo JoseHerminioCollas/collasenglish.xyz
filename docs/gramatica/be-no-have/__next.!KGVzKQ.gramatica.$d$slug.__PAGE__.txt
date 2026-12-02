@@ -1,0 +1,95 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T8d6,<p>Algunas expresiones comunes con <em>tener</em> en español usan <strong>be</strong> + adjetivo en inglés. Traducirlas palabra por palabra con <em>have</em> es uno de los errores más comunes.</p>
+<h2>Las expresiones</h2>
+<table>
+<thead>
+<tr>
+<th>Español</th>
+<th>Inglés</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>tengo 25 años</em></td>
+<td><em>I <strong>am</strong> 25 (years old)</em></td>
+</tr>
+<tr>
+<td><em>tengo hambre</em></td>
+<td><em>I&#39;<strong>m</strong> hungry</em></td>
+</tr>
+<tr>
+<td><em>tengo sed</em></td>
+<td><em>I&#39;<strong>m</strong> thirsty</em></td>
+</tr>
+<tr>
+<td><em>tengo frío / calor</em></td>
+<td><em>I&#39;<strong>m</strong> cold / hot</em></td>
+</tr>
+<tr>
+<td><em>tengo sueño</em></td>
+<td><em>I&#39;<strong>m</strong> sleepy</em></td>
+</tr>
+<tr>
+<td><em>tengo razón</em></td>
+<td><em>I&#39;<strong>m</strong> right</em></td>
+</tr>
+<tr>
+<td><em>tengo miedo (de)</em></td>
+<td><em>I&#39;<strong>m</strong> afraid (of)</em> / <em>I&#39;<strong>m</strong> scared (of)</em></td>
+</tr>
+<tr>
+<td><em>tengo prisa</em></td>
+<td><em>I&#39;<strong>m</strong> in a hurry</em></td>
+</tr>
+<tr>
+<td><em>tengo cuidado</em></td>
+<td><em>I&#39;<strong>m</strong> careful</em></td>
+</tr>
+<tr>
+<td><em>tengo suerte</em></td>
+<td><em>I&#39;<strong>m</strong> lucky</em></td>
+</tr>
+</tbody></table>
+<h2>Preguntas y negaciones</h2>
+<p>Usan <em>be</em>, así que no llevan <em>do</em>: <em><strong>Are</strong> you hungry? I&#39;<strong>m not</strong> cold. How old <strong>are</strong> you?</em></p>
+<h2>La edad</h2>
+<p><em>I&#39;m 25</em> o <em>I&#39;m 25 years old</em>, nunca <em>I have 25 years</em> ni <em>I&#39;m 25 years</em>. Para preguntar: <em>How old <strong>are</strong> you?</em></p>
+<h2>Frío y calor</h2>
+<p><em>I&#39;m cold</em> = siento frío (tengo frío). <em>It&#39;s cold</em> = el clima (hace frío). <em>The soup is cold</em> = la sopa (está fría).</p>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>I have 25 years.</em> ✓ <em>I <strong>am</strong> 25.</em></li>
+<li>✗ <em>I have hungry.</em> ✓ <em>I&#39;<strong>m</strong> hungry.</em></li>
+<li>✗ <em>You have reason.</em> ✓ <em>You&#39;<strong>re</strong> right.</em></li>
+<li>✗ <em>Do you have cold?</em> ✓ <em><strong>Are</strong> you cold?</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#be-no-have","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[11,". ","El inglés comparado con el español"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Be, no have"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Algunas expresiones que llevan «tener» en español usan be en inglés: la edad, el hambre, la sed, el frío, el calor, tener razón y tener miedo."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**I'm** 25 years old.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"I'm"}]," 25 years old."]}],["$","span",null,{"className":"block opacity-70","children":"Tengo 25 años."}]]}],["$","li","**Are** you hungry?",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"Are"}]," you hungry?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Tienes hambre?"}]]}],["$","li","**She's** thirsty.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"She's"}]," thirsty."]}],["$","span",null,{"className":"block opacity-70","children":"Tiene sed."}]]}],["$","li","**I'm** cold.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"I'm"}]," cold."]}],["$","span",null,{"className":"block opacity-70","children":"Tengo frío."}]]}],["$","li","**You're** right.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"You're"}]," right."]}],["$","span",null,{"className":"block opacity-70","children":"Tienes razón."}]]}],["$","li","**He's** afraid of dogs.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"He's"}]," afraid of dogs."]}],["$","span",null,{"className":"block opacity-70","children":"Les tiene miedo a los perros."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"be-no-have","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Be, no have | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Be, no have: expresiones que llevan tener en español pero be en inglés, como la edad, el hambre, la sed, el frío, el calor, tener razón y tener miedo."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/be-no-have/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/be-no-have/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/be-not-have/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/be-no-have/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Be, no have\",\"description\":\"Be, no have: expresiones que llevan tener en español pero be en inglés, como la edad, el hambre, la sed, el frío, el calor, tener razón y tener miedo.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/be-no-have/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

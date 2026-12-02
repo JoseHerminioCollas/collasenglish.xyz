@@ -1,0 +1,101 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/0el1r88mvssog.js"
+e:I[22016,["$d"],""]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T8cb,<p>Un pronombre reemplaza a un sustantivo para no repetirlo: <em>Ana is a doctor. <strong>She</strong> works in a hospital.</em></p>
+<h2>Los cuatro tipos</h2>
+<table>
+<thead>
+<tr>
+<th>Sujeto</th>
+<th>Objeto</th>
+<th>Posesivo</th>
+<th>Reflexivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>I</td>
+<td>me</td>
+<td>mine</td>
+<td>myself</td>
+</tr>
+<tr>
+<td>you</td>
+<td>you</td>
+<td>yours</td>
+<td>yourself / yourselves</td>
+</tr>
+<tr>
+<td>he</td>
+<td>him</td>
+<td>his</td>
+<td>himself</td>
+</tr>
+<tr>
+<td>she</td>
+<td>her</td>
+<td>hers</td>
+<td>herself</td>
+</tr>
+<tr>
+<td>it</td>
+<td>it</td>
+<td>its</td>
+<td>itself</td>
+</tr>
+<tr>
+<td>we</td>
+<td>us</td>
+<td>ours</td>
+<td>ourselves</td>
+</tr>
+<tr>
+<td>they</td>
+<td>them</td>
+<td>theirs</td>
+<td>themselves</td>
+</tr>
+</tbody></table>
+<ul>
+<li>Los pronombres de <strong>sujeto</strong> van antes del verbo: <em><strong>She</strong> works here.</em></li>
+<li>Los de <strong>objeto</strong> van después del verbo o de una preposición: <em>I know <strong>her</strong>. Come with <strong>me</strong>.</em></li>
+<li>Los <strong>posesivos</strong> reemplazan a un sustantivo: <em>This bag is <strong>mine</strong>.</em> Delante de un sustantivo se usa <em>my, your, his, her, its, our, their</em>: <em><strong>my</strong> bag</em>.</li>
+<li>Los <strong>reflexivos</strong> son para acciones que haces sobre ti mismo: <em>I cut <strong>myself</strong>.</em></li>
+</ul>
+<h2>Siempre hace falta el sujeto</h2>
+<p>En español el verbo muestra quién hace la acción, así que el pronombre se suele omitir: <em>Vive en Lima.</em> En inglés el verbo no lo muestra, así que el pronombre siempre es necesario: <em><strong>She</strong> lives in Lima.</em> Para el clima y la hora se usa <em>it</em>: <em><strong>It</strong> is raining.</em> Mira <a href="/gramatica/siempre-hay-sujeto/">siempre hay sujeto</a>.</p>
+<h2>Errores comunes</h2>
+<ul>
+<li>✗ <em>Is very expensive.</em> ✓ <em><strong>It</strong> is very expensive.</em></li>
+<li>✗ <em>Me and my brother went.</em> ✓ <em><strong>My brother and I</strong> went.</em></li>
+<li>✗ <em>She gave the book to I.</em> ✓ <em>She gave the book to <strong>me</strong>.</em></li>
+<li>✗ <em>This is my.</em> ✓ <em>This is <strong>mine</strong>.</em></li>
+</ul>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$Le",null,{"href":"/gramatica/#pronombre","className":"underline hover:opacity-80","children":"← Guía de gramática inglesa"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[1,". ","Clases de palabras"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"Pronombre (pronoun)"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Palabra que reemplaza a un sustantivo. En inglés la oración siempre necesita sujeto, así que el pronombre no se puede omitir como en español."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Ejemplos"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**She** lives in Lima.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"She"}]," lives in Lima."]}],["$","span",null,{"className":"block opacity-70","children":"Vive en Lima."}]]}],["$","li","Can **you** help **me**?",{"children":[["$","span",null,{"className":"block","children":["Can ",["$","strong","1",{"children":"you"}]," help ",["$","strong","3",{"children":"me"}],"?"]}],["$","span",null,{"className":"block opacity-70","children":"¿Me puedes ayudar?"}]]}],["$","li","This book is **mine**.",{"children":[["$","span",null,{"className":"block","children":["This book is ",["$","strong","1",{"children":"mine"}],"."]}],["$","span",null,{"className":"block opacity-70","children":"Este libro es mío."}]]}],["$","li","**They** called **us** yesterday.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"They"}]," called ",["$","strong","3",{"children":"us"}]," yesterday."]}],["$","span",null,{"className":"block opacity-70","children":"Nos llamaron ayer."}]]}],["$","li","**It** is very cold today.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"It"}]," is very cold today."]}],["$","span",null,{"className":"block opacity-70","children":"Hoy hace mucho frío."}]]}],["$","li","**He** hurt **himself** playing soccer.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"He"}]," hurt ",["$","strong","3",{"children":"himself"}]," playing soccer."]}],["$","span",null,{"className":"block opacity-70","children":"Se lastimó jugando fútbol."}]]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$f"}}],false,"$L10"]}],null,"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"pronombre","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"gramatica","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(es)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pronombre (pronoun) | Guía de gramática inglesa | Collas English"}],["$","meta","1",{"name":"description","content":"Los pronombres del inglés para hispanohablantes: de sujeto, de objeto, posesivos y reflexivos, y por qué el pronombre sujeto no se puede omitir."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"clases de inglés,clases de inglés en Cusco,clases de inglés en Perú,clases de inglés en línea,clases de inglés online,profesor de inglés,profesor de inglés nativo,inglés para negocios,inglés para el trabajo,preparación para exámenes de inglés,clases de inglés personalizadas,José Collas,TEFL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/gramatica/pronombre/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/pronombre/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/pronoun/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/pronombre/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","9",{"property":"og:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"es_PE"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Aprende inglés con José Collas"}],["$","meta","17",{"name":"twitter:description","content":"Clases de inglés uno a uno para adultos de todos los niveles, especializadas en hispanohablantes, en Cusco o en línea: inglés para el trabajo y preparación para exámenes. Evaluación gratuita de 15 minutos."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"293E5Ko77NQuYtTPTCZ8w"}
+1c:I[97367,["$4"],"OutletBoundary"]
+10:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Pronombre (pronoun)\",\"description\":\"Los pronombres del inglés para hispanohablantes: de sujeto, de objeto, posesivos y reflexivos, y por qué el pronombre sujeto no se puede omitir.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/gramatica/pronombre/\"}"}}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1b:true
+9:300
+1d:null
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

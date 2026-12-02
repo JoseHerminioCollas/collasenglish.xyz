@@ -1,0 +1,60 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0el1r88mvssog.js"
+10:I[22016,["$f"],""]
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+11:T784,<p>Spanish verbs show who is acting (<em>trabajo, trabaja</em>), so the subject is often left out: <em>Trabaja en un hotel.</em> English verbs don&#39;t show this, so <strong>every sentence and every clause needs a subject</strong>.</p>
+<h2>Use a pronoun</h2>
+<ul>
+<li><em>Trabaja en un hotel.</em> → <em><strong>She</strong> works in a hotel.</em></li>
+<li><em>Creo que es buena idea.</em> → <em>I think <strong>it</strong>&#39;s a good idea.</em></li>
+<li><em>Dijo que vendría.</em> → <em>He said <strong>he</strong> would come.</em></li>
+</ul>
+<h2>It for no real subject</h2>
+<p>When there&#39;s no person or thing doing the action, English uses <strong>it</strong>:</p>
+<ul>
+<li>Weather: <em><strong>It</strong>&#39;s raining. <strong>It</strong>&#39;s cold.</em> (Llueve. Hace frío.)</li>
+<li>Time and dates: <em><strong>It</strong>&#39;s 5 o&#39;clock. <strong>It</strong>&#39;s Monday.</em></li>
+<li>Distance: <em><strong>It</strong>&#39;s far.</em></li>
+<li>Opinions with an infinitive: <em><strong>It</strong>&#39;s important to sleep well.</em> (Es importante…)</li>
+</ul>
+<h2>There for hay</h2>
+<p>For existence, English uses <strong>there is / there are</strong>: <em><strong>There are</strong> two books.</em> (Hay dos libros.) See <a href="/en/grammar/there-is-and-there-are/">there is and there are</a>.</p>
+<h2>In every clause</h2>
+<p>Each <a href="/en/grammar/clause/">clause</a> needs its own subject: <em>I stayed home because <strong>it</strong> was raining.</em></p>
+<h2>Common mistakes</h2>
+<ul>
+<li>✗ <em>Is raining.</em> ✓ <em><strong>It</strong>&#39;s raining.</em></li>
+<li>✗ <em>Is very expensive.</em> ✓ <em><strong>It</strong>&#39;s very expensive.</em></li>
+<li>✗ <em>Are many people here.</em> ✓ <em><strong>There are</strong> a lot of people here.</em></li>
+<li>✗ <em>I think is a good idea.</em> ✓ <em>I think <strong>it</strong>&#39;s a good idea.</em></li>
+</ul>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"w-full max-w-2xl px-2 sm:px-6 py-8","children":[["$","nav",null,{"className":"mb-8 text-sm","children":["$","$L10",null,{"href":"/en/grammar/#a-subject-is-always-needed","className":"underline hover:opacity-80","children":"← English grammar guide"}]}],["$","header",null,{"className":"mb-8","children":[["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide opacity-70 mb-2","children":[11,". ","English compared with Spanish"]}],["$","h1",null,{"className":"text-4xl font-bold mb-4","children":"A subject is always needed"}],["$","dl",null,{"className":"text-lg","children":[["$","dd",null,{"className":"pl-6","children":"Spanish verbs show who is acting, so the subject is often left out. English verbs don't, so every sentence needs a subject, even \"it\" or \"there\" for weather, time and existence."}],false,"$undefined"]}]]}],["$","section",null,{"className":"mb-10","children":[["$","h2",null,{"className":"text-2xl font-bold mb-4","children":"Examples"}],["$","ul",null,{"className":"pl-6 flex flex-col gap-4 text-lg","children":[["$","li","**It's** raining.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"It's"}]," raining."]}],"$undefined"]}],["$","li","**It's** late.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"It's"}]," late."]}],"$undefined"]}],["$","li","**There** are two books on the table.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"There"}]," are two books on the table."]}],"$undefined"]}],["$","li","**She** works in a hotel.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"She"}]," works in a hotel."]}],"$undefined"]}],["$","li","**It's** important to sleep well.",{"children":[["$","span",null,{"className":"block","children":["",["$","strong","1",{"children":"It's"}]," important to sleep well."]}],"$undefined"]}],["$","li","I think **it's** a good idea.",{"children":[["$","span",null,{"className":"block","children":["I think ",["$","strong","1",{"children":"it's"}]," a good idea."]}],"$undefined"]}]]}]]}],["$","div",null,{"className":"lesson","dangerouslySetInnerHTML":{"__html":"$11"}}],false,"$L12"]}],null,"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"a-subject-is-always-needed","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"grammar","h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"en","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"A subject is always needed | English grammar guide | Collas English"}],["$","meta","1",{"name":"description","content":"Why English always needs a subject when Spanish can leave it out: subject pronouns, it for weather and time, and there for hay."}],["$","meta","2",{"name":"application-name","content":"Collas English"}],["$","meta","3",{"name":"keywords","content":"learn English online,English classes in Peru,English classes in Cusco,business English,English exam preparation,one-on-one English classes,English for Spanish speakers,English teacher,Jose Collas,TEFL,ESL"}],["$","link","4",{"rel":"canonical","href":"https://collasenglish.xyz/en/grammar/a-subject-is-always-needed/"}],["$","link","5",{"rel":"alternate","hrefLang":"es","href":"https://collasenglish.xyz/gramatica/siempre-hay-sujeto/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://collasenglish.xyz/en/grammar/a-subject-is-always-needed/"}],["$","link","7",{"rel":"alternate","hrefLang":"x-default","href":"https://collasenglish.xyz/gramatica/siempre-hay-sujeto/"}],["$","meta","8",{"property":"og:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","9",{"property":"og:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","10",{"property":"og:url","content":"https://collasenglish.xyz/en/"}],["$","meta","11",{"property":"og:site_name","content":"Collas English"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","meta","14",{"property":"og:locale:alternate","content":"es_PE"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Collas English - Learn English with Jose Collas"}],["$","meta","17",{"name":"twitter:description","content":"One-on-one English classes for adults, all levels, specializing in Spanish speakers, in Cusco or online: business English and exam preparation. Free 15-minute assessment."}],["$","meta","18",{"name":"twitter:image","content":"https://collasenglish.xyz/opengraph-image.jpg"}],["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1a","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"293E5Ko77NQuYtTPTCZ8w"}
+1e:I[97367,["$4"],"OutletBoundary"]
+12:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"A subject is always needed\",\"description\":\"Why English always needs a subject when Spanish can leave it out: subject pronouns, it for weather and time, and there for hay.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-12-01\",\"author\":{\"@type\":\"Person\",\"name\":\"Jose Collas\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Collas English\"},\"url\":\"https://collasenglish.xyz/en/grammar/a-subject-is-always-needed/\"}"}}]
+13:["$","$L1e",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+1d:true
+9:300
+1f:null
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"
