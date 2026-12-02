@@ -92,7 +92,6 @@ export default function SectionPageView({ page }: { page: TermPage | Tutorial })
                 [
                   [tu.timeLabel, page.points.time],
                   [tu.targetLabel, page.points.target],
-                  [tu.watchLabel, page.points.watch],
                 ] as const
               ).map(
                 ([label, html]) =>
@@ -102,6 +101,30 @@ export default function SectionPageView({ page }: { page: TermPage | Tutorial })
                       {label}: <span dangerouslySetInnerHTML={{ __html: html }} />
                     </p>
                   ),
+              )}
+              {page.points.watch && (
+                <div>
+                  <p>{tu.watchLabel}:</p>
+                  {/* Each mistake on its own line, then the right way; ✗ and ✓ after the sentence. */}
+                  <ul className="mt-1 flex flex-col gap-2 pl-4">
+                    {page.points.watch.map((entry, i) => (
+                      <li key={i}>
+                        {"note" in entry ? (
+                          <span dangerouslySetInnerHTML={{ __html: entry.note }} />
+                        ) : (
+                          <>
+                            <span className="block">
+                              <span dangerouslySetInnerHTML={{ __html: entry.wrong }} /> ✗
+                            </span>
+                            <span className="block">
+                              <span dangerouslySetInnerHTML={{ __html: entry.right }} /> ✓
+                            </span>
+                          </>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               )}
             </div>
           </>

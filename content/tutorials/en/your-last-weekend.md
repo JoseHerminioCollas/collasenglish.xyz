@@ -5,14 +5,15 @@ pair: your-last-weekend
 terms: [past-simple, regular-and-irregular-verbs, questions-and-negatives-with-do]
 levels: [a2]
 topics: [free-time, travel-and-vacations]
-order: 2
+order: 3
 time: "about 60 minutes"
 target: "the past simple: regular verbs (-ed), common irregular verbs, and questions and negatives with *did*"
-watch: "*Did you went?* → *Did you go?* *I no went* → *I didn't go*. Saying *walked* as two syllables (\"walk-ed\")."
+watch:
+  - ["*Did you went?*", "*Did you go?*"]
+  - ["*I no went.*", "*I didn't go.*"]
+  - ["*walk-ed* (two syllables)", "*walked* (one syllable: \"walkt\")"]
 updated: 2026-12-02
 ---
-
-## Warm-up
 
 Answer each question in a full sentence.
 
@@ -43,11 +44,9 @@ See [past simple](/en/grammar/past-simple/) and [regular and irregular verbs](/e
 
 You will be able to tell someone about your last weekend and ask about theirs.
 
-## Engage
-
 ### 1. Luis's weekend
 
-Read the text. Then answer each question in a full sentence.
+Read the text, then answer each question in a full sentence.
 
 > Last weekend I **went** to Paracas with my sister. We **left** Lima early on Saturday and **arrived** at ten. In the afternoon we **took** a boat to the Ballestas Islands and **saw** sea lions and penguins. In the evening we **ate** fish at a small restaurant near the beach. On Sunday it **was** very windy, so we **didn't swim**. We **walked** on the beach and **bought** some souvenirs. We **got** home late, but we **had** a great time.
 
@@ -78,9 +77,7 @@ Irregular: went (go), left (leave), took (take), saw (see), ate (eat), was (be),
 
 </details>
 
-## Practice
-
-### 1. Past forms
+### 3. Past forms
 
 Say each sentence with the past simple.
 
@@ -98,9 +95,9 @@ a) played · b) went · c) made · d) watched · e) saw · f) studied
 
 </details>
 
-### 2. Negatives and questions
+### 4. Negatives and questions
 
-Make each sentence negative. Then make a question.
+Make each sentence negative, then make a question.
 
 a) You went to the beach.\
 b) She bought a new phone.\
@@ -117,9 +114,9 @@ d) He didn't see the game. / Did he see the game?
 
 </details>
 
-### 3. Wh- questions
+### 5. Wh- questions
 
-Make a question with the word in brackets. Then answer it from Luis's text.
+Make a question with the word in brackets, then answer it from Luis's text.
 
 a) Luis went to Paracas. (Where)\
 b) They left Lima on Saturday. (When)\
@@ -142,7 +139,7 @@ f) Who went with Luis? His sister.
 
 </details>
 
-### 4. Correct the mistake
+### 6. Correct the mistake
 
 Say each sentence correctly.
 
@@ -165,11 +162,9 @@ f) Where did you go last weekend?
 
 </details>
 
-## Activate
+### 7. A weekend at home
 
-### 1. A weekend at home
-
-Complete the text with the words in the box. Then read it aloud.
+Complete the text with the words in the box, then read it aloud.
 
 **cleaned · cooked · met · stayed · visited · watched**
 
@@ -182,11 +177,11 @@ Last weekend I (1) _____ at home in Lima. On Saturday morning I (2) _____ the wh
 
 </details>
 
-### 2. Pronunciation: -ed
+### 8. Pronunciation: -ed
 
 -ed has three sounds. Most of the time it doesn't add a syllable: *walked* is "walkt", one syllable. Only after t and d is it an extra syllable: *want-ed*.
 
-Say each verb. Then say which sound it has: /t/, /d/ or /ɪd/.
+Say each verb, then say which sound it has: /t/, /d/ or /ɪd/.
 
 **arrived · cleaned · cooked · needed · played · visited · walked · wanted · watched**
 
@@ -199,7 +194,7 @@ Say each verb. Then say which sound it has: /t/, /d/ or /ɪd/.
 
 </details>
 
-### 3. Talk about you
+### 9. Talk about you
 
 Answer each question in full sentences, with one detail.
 
@@ -210,9 +205,7 @@ Answer each question in full sentences, with one detail.
 - What was the best part of your weekend?
 - Who did you talk to on Sunday?
 
-## Wrap-up
-
-**Check yourself:**
+### 10. Check yourself
 
 a) *Last weekend* is finished: past simple or present?\
 b) After *did* or *didn't*: *go* or *went*?\

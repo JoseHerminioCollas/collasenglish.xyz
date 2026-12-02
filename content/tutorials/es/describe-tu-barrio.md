@@ -5,14 +5,14 @@ pair: describe-your-neighborhood
 terms: [there-is-y-there-are, plurales, preposicion]
 levels: [a1, a2]
 topics: [home-and-neighborhood]
-order: 1
+order: 2
 time: "unos 60 minutos"
 target: "*there is / there are* (afirmativa, negativa, preguntas y respuestas cortas) y las palabras de lugar *near, next to, across from*"
-watch: "*Have a park* (del español *hay*) → *There is a park*. *There is many people* → *There are many people*."
+watch:
+  - ["*Have a park.* (del español *hay*)", "*There is a park.*"]
+  - ["*There is many people.*", "*There are many people.*"]
 updated: 2026-12-02
 ---
-
-## Calentamiento
 
 Responde cada pregunta en inglés, con una oración completa.
 
@@ -43,11 +43,9 @@ Mira [there is y there are](/gramatica/there-is-y-there-are/).
 
 Vas a poder describir tu barrio y preguntarle a alguien por el suyo.
 
-## Conecta
-
 ### 1. El barrio de Ana
 
-Lee el texto. Luego responde cada pregunta en inglés, con una oración completa.
+Lee el texto y luego responde cada pregunta en inglés, con una oración completa.
 
 > I live in Yanahuara, in Arequipa. It's a quiet neighborhood. **There is** a small square near my house, and **there are** two churches. **There's** a market on my street, so I buy fruit every morning. **There are** a lot of restaurants, but **there isn't** a cinema. **There aren't** any big stores here, but **there is** a bus stop next to the square, so the city center is very close.
 
@@ -87,9 +85,7 @@ d) más de una tienda → *aren't any*
 
 </details>
 
-## Practica
-
-### 1. ¿Is o are?
+### 3. ¿Is o are?
 
 Di cada oración con *is* o *are*.
 
@@ -107,9 +103,9 @@ a) is · b) are · c) are (*people* es plural) · d) is · e) are · f) is (*wat
 
 </details>
 
-### 2. Preguntas y respuestas cortas
+### 4. Preguntas y respuestas cortas
 
-Haz una pregunta con *Is there* o *Are there any*. Luego respóndela sobre tu barrio.
+Haz una pregunta con *Is there* o *Are there any* y luego respóndela sobre tu barrio.
 
 a) a bank\
 b) restaurants\
@@ -126,7 +122,7 @@ Respuestas cortas: *Yes, there is. / No, there isn't. / Yes, there are. / No, th
 
 </details>
 
-### 3. Negaciones
+### 5. Negaciones
 
 Pon cada oración en negativo.
 
@@ -142,7 +138,7 @@ a) There isn't a hospital. · b) There aren't any stores. · c) There isn't a ci
 
 </details>
 
-### 4. Corrige el error
+### 6. Corrige el error
 
 Di cada oración correctamente.
 
@@ -160,11 +156,9 @@ a) There is a park near my house. · b) There are many people here. · c) Is the
 
 </details>
 
-## Actívalo
+### 7. Lugares
 
-### 1. Lugares
-
-Completa el texto con las palabras del recuadro. Luego léelo en voz alta.
+Completa el texto con las palabras del recuadro y luego léelo en voz alta.
 
 **bakery · bus stop · church · market · pharmacy · square**
 
@@ -177,7 +171,7 @@ I live in San Blas, in Cusco. My street is small and very old. There is a (1) __
 
 </details>
 
-### 2. Pronunciación: la *th* de *there*
+### 8. Pronunciación: la *th* de *there*
 
 *There* empieza con el sonido suave de *th* /ð/: pon la punta de la lengua entre los dientes. No es «der». *There's* suena como «therz», y *there are* se dice junto: «the-rar».
 
@@ -188,7 +182,7 @@ b) There are three churches.\
 c) Is there a bakery? Yes, there is.\
 d) There aren't any big stores.
 
-### 3. Habla de ti
+### 9. Habla de ti
 
 Responde cada pregunta en inglés, con oraciones completas y un detalle.
 
@@ -199,9 +193,7 @@ Responde cada pregunta en inglés, con oraciones completas y un detalle.
 - What isn't there in your neighborhood that you would like?
 - Describe your street in three sentences.
 
-## Repasa
-
-**Compruébalo:**
+### 10. Compruébalo
 
 a) *People*: ¿*there is* o *there are*?\
 b) Después de *there aren't*, ¿usas *some* o *any*?\

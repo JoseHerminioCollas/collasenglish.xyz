@@ -29,7 +29,7 @@ body {
 .lesson li + li { margin-top: 0.35rem; }
 .lesson strong { font-weight: 700; }
 .lesson a { text-decoration: underline; }
-.lesson blockquote { border-left: 4px solid currentColor; padding-left: 1rem; opacity: 0.85; }
+.lesson blockquote { padding-left: 1rem; }
 .lesson table { width: 100%; border-collapse: collapse; display: block; overflow-x: auto; }
 .lesson th, .lesson td { border: 1px solid color-mix(in srgb, var(--foreground) 25%, transparent); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
 .lesson th { font-weight: 700; }

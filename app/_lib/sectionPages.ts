@@ -42,8 +42,9 @@ import {
  *   description, pair (same in both languages), terms (link names of the
  *   grammar terms it covers, in this language), levels (from
  *   TUTORIAL_LEVELS, e.g. [a1, a2]), topics (from TUTORIAL_TOPICS),
- *   optional time, target, watch (lesson points shown in the header;
- *   inline Markdown), optional order, updated.
+ *   optional time and target (lesson points shown in the header; inline
+ *   Markdown), optional watch (likely mistakes: a list whose entries are
+ *   [wrong, right] pairs or a note), optional order, updated.
  */
 const CONTENT_DIR = path.join(process.cwd(), "content");
 const LOCALES = ["es", "en"] as const;
@@ -72,6 +73,9 @@ export type TermPage = Common & {
   position: [number, number];
 };
 
+/** One "Watch out for" entry, as HTML: a wrong and a right sentence, or a note. */
+export type WatchEntry = { wrong: string; right: string } | { note: string };
+
 export type Tutorial = Common & {
   kind: "tutorial";
   title: string;
@@ -80,7 +84,7 @@ export type Tutorial = Common & {
   levels: TutorialLevel[];
   topics: TutorialTopic[];
   /** Lesson points shown in the header, as HTML (from inline Markdown). Optional. */
-  points: { time?: string; target?: string; watch?: string };
+  points: { time?: string; target?: string; watch?: WatchEntry[] };
   order: number;
 };
 
@@ -201,6 +205,19 @@ function inline(value: unknown): string | undefined {
   return value ? (marked.parseInline(String(value), { async: false }) as string) : undefined;
 }
 
+/** The "watch" front matter: a list of [wrong, right] pairs and notes. */
+function watchList(where: string, value: unknown): WatchEntry[] | undefined {
+  if (value === undefined) return undefined;
+  if (!Array.isArray(value)) throw new Error(`${where}: "watch" must be a list`);
+  return value.map((entry) => {
+    if (typeof entry === "string") return { note: inline(entry)! };
+    if (Array.isArray(entry) && entry.length === 2) {
+      return { wrong: inline(entry[0])!, right: inline(entry[1])! };
+    }
+    throw new Error(`${where}: each "watch" entry must be a note or a [wrong, right] pair`);
+  });
+}
+
 /** A front matter list whose entries must all come from a fixed list. */
 function fromList<T extends string>(where: string, key: string, value: unknown, allowed: readonly T[]): T[] {
   if (!Array.isArray(value) || value.length === 0) {
@@ -241,7 +258,7 @@ export function getTutorials(locale: Locale): Tutorial[] {
           points: {
             time: inline(data.time),
             target: inline(data.target),
-            watch: inline(data.watch),
+            watch: watchList(where, data.watch),
           },
           order: Number(data.order ?? Number.MAX_SAFE_INTEGER),
         };

@@ -5,14 +5,15 @@ pair: your-last-weekend
 terms: [pasado-simple, verbos-regulares-e-irregulares, preguntas-y-negaciones-con-do]
 levels: [a2]
 topics: [free-time, travel-and-vacations]
-order: 2
+order: 3
 time: "unos 60 minutos"
 target: "el pasado simple: verbos regulares (-ed), verbos irregulares comunes, y preguntas y negaciones con *did*"
-watch: "*Did you went?* → *Did you go?* *I no went* → *I didn't go*. Decir *walked* en dos sílabas («walk-ed»)."
+watch:
+  - ["*Did you went?*", "*Did you go?*"]
+  - ["*I no went.*", "*I didn't go.*"]
+  - ["*walk-ed* (dos sílabas)", "*walked* (una sílaba: «walkt»)"]
 updated: 2026-12-02
 ---
-
-## Calentamiento
 
 Responde cada pregunta en inglés, con una oración completa.
 
@@ -43,11 +44,9 @@ Mira [pasado simple](/gramatica/pasado-simple/) y [verbos regulares e irregulare
 
 Vas a poder contarle a alguien tu último fin de semana y preguntarle por el suyo.
 
-## Conecta
-
 ### 1. El fin de semana de Luis
 
-Lee el texto. Luego responde cada pregunta en inglés, con una oración completa.
+Lee el texto y luego responde cada pregunta en inglés, con una oración completa.
 
 > Last weekend I **went** to Paracas with my sister. We **left** Lima early on Saturday and **arrived** at ten. In the afternoon we **took** a boat to the Ballestas Islands and **saw** sea lions and penguins. In the evening we **ate** fish at a small restaurant near the beach. On Sunday it **was** very windy, so we **didn't swim**. We **walked** on the beach and **bought** some souvenirs. We **got** home late, but we **had** a great time.
 
@@ -80,9 +79,7 @@ Irregulares: went (go), left (leave), took (take), saw (see), ate (eat), was (be
 
 </details>
 
-## Practica
-
-### 1. Formas del pasado
+### 3. Formas del pasado
 
 Di cada oración en pasado simple.
 
@@ -100,9 +97,9 @@ a) played · b) went · c) made · d) watched · e) saw · f) studied
 
 </details>
 
-### 2. Negaciones y preguntas
+### 4. Negaciones y preguntas
 
-Pon cada oración en negativo. Luego haz una pregunta.
+Pon cada oración en negativo y luego haz una pregunta.
 
 a) You went to the beach.\
 b) She bought a new phone.\
@@ -119,9 +116,9 @@ d) He didn't see the game. / Did he see the game?
 
 </details>
 
-### 3. Preguntas con wh-
+### 5. Preguntas con wh-
 
-Haz una pregunta con la palabra entre paréntesis. Luego respóndela con el texto de Luis.
+Haz una pregunta con la palabra entre paréntesis y luego respóndela con el texto de Luis.
 
 a) Luis went to Paracas. (Where)\
 b) They left Lima on Saturday. (When)\
@@ -144,7 +141,7 @@ f) Who went with Luis? His sister.
 
 </details>
 
-### 4. Corrige el error
+### 6. Corrige el error
 
 Di cada oración correctamente.
 
@@ -167,11 +164,9 @@ f) Where did you go last weekend?
 
 </details>
 
-## Actívalo
+### 7. Un fin de semana en casa
 
-### 1. Un fin de semana en casa
-
-Completa el texto con las palabras del recuadro. Luego léelo en voz alta.
+Completa el texto con las palabras del recuadro y luego léelo en voz alta.
 
 **cleaned · cooked · met · stayed · visited · watched**
 
@@ -184,11 +179,11 @@ Last weekend I (1) _____ at home in Lima. On Saturday morning I (2) _____ the wh
 
 </details>
 
-### 2. Pronunciación: -ed
+### 8. Pronunciación: -ed
 
 -ed tiene tres sonidos. Casi siempre no agrega una sílaba: *walked* se dice «walkt», en una sílaba. Solo después de t y d es una sílaba más: *want-ed*.
 
-Di cada verbo. Luego di qué sonido tiene: /t/, /d/ o /ɪd/.
+Di cada verbo y luego di qué sonido tiene: /t/, /d/ o /ɪd/.
 
 **arrived · cleaned · cooked · needed · played · visited · walked · wanted · watched**
 
@@ -201,7 +196,7 @@ Di cada verbo. Luego di qué sonido tiene: /t/, /d/ o /ɪd/.
 
 </details>
 
-### 3. Habla de ti
+### 9. Habla de ti
 
 Responde cada pregunta en inglés, con oraciones completas y un detalle.
 
@@ -212,9 +207,7 @@ Responde cada pregunta en inglés, con oraciones completas y un detalle.
 - What was the best part of your weekend?
 - Who did you talk to on Sunday?
 
-## Repasa
-
-**Compruébalo:**
+### 10. Compruébalo
 
 a) *Last weekend* ya terminó: ¿pasado simple o presente?\
 b) Después de *did* o *didn't*: ¿*go* o *went*?\

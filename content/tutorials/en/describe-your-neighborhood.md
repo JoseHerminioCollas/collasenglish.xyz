@@ -5,14 +5,14 @@ pair: describe-your-neighborhood
 terms: [there-is-and-there-are, plurals, preposition]
 levels: [a1, a2]
 topics: [home-and-neighborhood]
-order: 1
+order: 2
 time: "about 60 minutes"
 target: "*there is / there are* (positive, negative, questions and short answers), and the place words *near, next to, across from*"
-watch: "*Have a park* (from Spanish *hay*) → *There is a park*. *There is many people* → *There are many people*."
+watch:
+  - ["*Have a park.* (from Spanish *hay*)", "*There is a park.*"]
+  - ["*There is many people.*", "*There are many people.*"]
 updated: 2026-12-02
 ---
-
-## Warm-up
 
 Answer each question in a full sentence.
 
@@ -43,11 +43,9 @@ See [there is and there are](/en/grammar/there-is-and-there-are/).
 
 You will be able to describe your neighborhood and ask someone about theirs.
 
-## Engage
-
 ### 1. Ana's neighborhood
 
-Read the text. Then answer each question in a full sentence.
+Read the text, then answer each question in a full sentence.
 
 > I live in Yanahuara, in Arequipa. It's a quiet neighborhood. **There is** a small square near my house, and **there are** two churches. **There's** a market on my street, so I buy fruit every morning. **There are** a lot of restaurants, but **there isn't** a cinema. **There aren't** any big stores here, but **there is** a bus stop next to the square, so the city center is very close.
 
@@ -85,9 +83,7 @@ d) more than one store → *aren't any*
 
 </details>
 
-## Practice
-
-### 1. Is or are?
+### 3. Is or are?
 
 Say each sentence with *is* or *are*.
 
@@ -105,9 +101,9 @@ a) is · b) are · c) are (*people* is plural) · d) is · e) are · f) is (*wat
 
 </details>
 
-### 2. Questions and short answers
+### 4. Questions and short answers
 
-Make a question with *Is there* or *Are there any*. Then answer it for your neighborhood.
+Make a question with *Is there* or *Are there any*, then answer it for your neighborhood.
 
 a) a bank\
 b) restaurants\
@@ -124,7 +120,7 @@ Short answers: *Yes, there is. / No, there isn't. / Yes, there are. / No, there 
 
 </details>
 
-### 3. Negatives
+### 5. Negatives
 
 Make each sentence negative.
 
@@ -140,7 +136,7 @@ a) There isn't a hospital. · b) There aren't any stores. · c) There isn't a ci
 
 </details>
 
-### 4. Correct the mistake
+### 6. Correct the mistake
 
 Say each sentence correctly.
 
@@ -158,11 +154,9 @@ a) There is a park near my house. · b) There are many people here. · c) Is the
 
 </details>
 
-## Activate
+### 7. Places
 
-### 1. Places
-
-Complete the text with the words in the box. Then read it aloud.
+Complete the text with the words in the box, then read it aloud.
 
 **bakery · bus stop · church · market · pharmacy · square**
 
@@ -175,7 +169,7 @@ I live in San Blas, in Cusco. My street is small and very old. There is a (1) __
 
 </details>
 
-### 2. Pronunciation: the *th* in *there*
+### 8. Pronunciation: the *th* in *there*
 
 *There* starts with the soft *th* sound /ð/: put the tip of your tongue between your teeth. It isn't "der". *There's* sounds like "therz", and *there are* joins together: "the-rare".
 
@@ -186,7 +180,7 @@ b) There are three churches.\
 c) Is there a bakery? Yes, there is.\
 d) There aren't any big stores.
 
-### 3. Talk about you
+### 9. Talk about you
 
 Answer each question in full sentences, with one detail.
 
@@ -197,9 +191,7 @@ Answer each question in full sentences, with one detail.
 - What isn't there in your neighborhood that you would like?
 - Describe your street in three sentences.
 
-## Wrap-up
-
-**Check yourself:**
+### 10. Check yourself
 
 a) *People*: *there is* or *there are*?\
 b) After *there aren't*, do you use *some* or *any*?\

@@ -43,4 +43,4 @@ If in Spanish you'd say *sé, quiero, entiendo* (not *estoy sabiendo*), use the 
 - ✗ *Are you understanding?* ✓ *Do you **understand**?*
 - ✗ *I'm having a car.* ✓ *I **have** a car.*
 - ✗ *I'm needing help.* ✓ *I **need** help.*
-- ✗ *This is costing 20 soles.* ✓ *This **costs** 20 soles.*
+- ✗ *This is costing 20.* ✓ *This **costs** 20.*
