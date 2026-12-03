@@ -1625,7 +1625,7 @@
 <xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/" />
-<lastmod>2026-12-02</lastmod>
+<lastmod>2026-12-03</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -1634,7 +1634,7 @@
 <xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/" />
-<lastmod>2026-12-02</lastmod>
+<lastmod>2026-12-03</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
@@ -1727,5 +1727,131 @@
 <lastmod>2026-12-02</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/cuestionarios/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/cuestionarios/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/quizzes/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/cuestionarios/" />
+<lastmod>2026-12-01</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/en/quizzes/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/cuestionarios/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/quizzes/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/cuestionarios/" />
+<lastmod>2026-12-01</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/cuestionario/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/quiz/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/welcome-guests-at-a-restaurant-in-cusco/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/recibe-clientes-en-un-restaurante-en-cusco/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/tutoriales/describe-tu-barrio/cuestionario/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/describe-tu-barrio/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/describe-your-neighborhood/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/describe-tu-barrio/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/en/tutorials/describe-your-neighborhood/quiz/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/describe-tu-barrio/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/describe-your-neighborhood/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/describe-tu-barrio/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/tutoriales/tu-ultimo-fin-de-semana/cuestionario/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/tu-ultimo-fin-de-semana/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/your-last-weekend/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/tu-ultimo-fin-de-semana/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/en/tutorials/your-last-weekend/quiz/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/tu-ultimo-fin-de-semana/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/your-last-weekend/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/tu-ultimo-fin-de-semana/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/tutoriales/presente-simple-y-continuo/cuestionario/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/presente-simple-y-continuo/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/present-simple-vs-continuous/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/presente-simple-y-continuo/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/en/tutorials/present-simple-vs-continuous/quiz/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/presente-simple-y-continuo/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/present-simple-vs-continuous/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/presente-simple-y-continuo/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/tutoriales/tus-experiencias-de-viaje/cuestionario/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/tus-experiencias-de-viaje/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/your-travel-experiences/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/tus-experiencias-de-viaje/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/en/tutorials/your-travel-experiences/quiz/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/tus-experiencias-de-viaje/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/your-travel-experiences/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/tus-experiencias-de-viaje/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/cuestionario/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/help-customers-in-a-clothing-store/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://collasenglish.xyz/en/tutorials/help-customers-in-a-clothing-store/quiz/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/cuestionario/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://collasenglish.xyz/en/tutorials/help-customers-in-a-clothing-store/quiz/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://collasenglish.xyz/tutoriales/atiende-clientes-en-una-tienda-de-ropa/cuestionario/" />
+<lastmod>2026-12-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
 </url>
 </urlset>
