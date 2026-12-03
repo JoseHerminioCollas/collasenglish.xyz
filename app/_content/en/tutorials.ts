@@ -64,4 +64,29 @@ export const tutorials: TutorialsContent = {
   levelsNotSure:
     "Not sure? Start one level below the one you think you are: easy lessons build confidence, and you can move up quickly. Or ask Jose:",
   levelsNotSureLink: "book a free level assessment",
+  quizTitle: "Quiz",
+  quizInvite:
+    "Check what you learned in this tutorial: fill in the gaps, choose the right answers, then see your score and the explanations.",
+  quizLink: "Take the quiz",
+  quizLinkTitle: "Open the quiz for this tutorial: fill in the gaps and choose the right answers",
+  quizBack: "← Back to the tutorial",
+  quizTutorialLabel: "Tutorial",
+  quizCheck: "Check answers",
+  quizCheckTitle: "Check all your answers, see your score and read why each answer is right",
+  quizRetry: "Try again",
+  quizRetryTitle: "Clear all your answers and start the quiz again",
+  quizChooseTitle: "Choose \"{option}\" as your answer",
+  quizGapLabel: "Your answer to question {item}",
+  quizCorrect: "Correct!",
+  quizAnswerIs: "The answer is:",
+  quizCapitals: "Check the capital letters: use a capital only at the start of a sentence (and for names and I).",
+  quizScore: "You answered {score} of {total} questions correctly.",
+  quizzesMetaTitle: "English Quizzes for Spanish Speakers, A1 to C2 | Collas English",
+  quizzesMetaDescription:
+    "Free English quizzes for Spanish speakers by Jose Collas: fill in the gaps and choose the right answers, then see your score with an explanation for every answer. One quiz for each tutorial.",
+  quizzesH1: "Quizzes",
+  quizzesIntro:
+    "Check your English with a short quiz. Each one goes with a tutorial: fill in the gaps, choose the right answers, then see your score and why each answer is right. Do the tutorial first, or try the quiz to see if you need it.",
+  quizQuestions: "{count} questions",
+  quizUnanswered: "Questions without an answer: {count}. You can still check: they count as wrong.",
 };

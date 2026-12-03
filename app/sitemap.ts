@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
-import { SECTIONS, SITE_URL, TUTORIALS, localePath, type Locale, type Section } from "./_lib/i18n";
-import { sectionPageGroups, tutorialPageGroups } from "./_lib/sectionPages";
+import { QUIZZES, SECTIONS, SITE_URL, TUTORIALS, localePath, type Locale, type Section } from "./_lib/i18n";
+import { quizPageGroups, sectionPageGroups, tutorialPageGroups } from "./_lib/sectionPages";
 
 // Static export: generate sitemap.xml at build time.
 export const dynamic = "force-static";
@@ -62,6 +62,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   entries.push(...pair(TUTORIALS, PAGES_UPDATED, 0.9, "weekly"));
   for (const { paths, updated } of tutorialPageGroups()) {
     entries.push(...pair(paths, updated || PAGES_UPDATED, 0.8, "monthly"));
+  }
+  entries.push(...pair(QUIZZES, PAGES_UPDATED, 0.8, "weekly"));
+  for (const { paths, updated } of quizPageGroups()) {
+    entries.push(...pair(paths, updated || PAGES_UPDATED, 0.7, "monthly"));
   }
 
   return entries;

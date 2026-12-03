@@ -14,7 +14,9 @@ import {
 import { makeAnchors } from "./anchors";
 import {
   SECTIONS,
+  QUIZZES,
   TUTORIALS,
+  quizPath,
   sectionPath,
   termPath,
   tutorialPath,
@@ -45,6 +47,18 @@ import {
  *   optional time and target (lesson points shown in the header; inline
  *   Markdown), optional watch (likely mistakes: a list whose entries are
  *   [wrong, right] pairs or a note), optional order, updated.
+ *
+ * content/quizzes/<locale>/<tutorial-slug>.md
+ *   A tutorial's quiz (/tutoriales/<slug>/cuestionario/, /en/tutorials/<slug>/quiz/),
+ *   named after its tutorial. The Markdown body is an optional intro. Front
+ *   matter: title, description, updated, and parts: a list of
+ *   { instruction, questions }. Each question has a prompt (inline Markdown)
+ *   and an answer. With options (a list of 2 or more), the learner chooses a
+ *   button and answer must be one of the options; without them, the prompt
+ *   needs a gap, ___, to type the answer in, and answer can be a list of
+ *   every accepted answer (e.g. [Here's, Here is]). A prompt has one gap at
+ *   most. Every question needs explain: the rule behind the answer, shown
+ *   after checking, right or wrong (inline Markdown).
  */
 const CONTENT_DIR = path.join(process.cwd(), "content");
 const LOCALES = ["es", "en"] as const;
@@ -86,6 +100,28 @@ export type Tutorial = Common & {
   /** Lesson points shown in the header, as HTML (from inline Markdown). Optional. */
   points: { time?: string; target?: string; watch?: WatchEntry[] };
   order: number;
+};
+
+/** One quiz question, as HTML: the prompt before and after its gap (no gap: after is undefined). */
+export type QuizQuestion = {
+  before: string;
+  after?: string;
+  /** Choices shown as buttons (plain text); without them, the learner types in the gap. */
+  options?: string[];
+  /** Accepted answers (plain text); the first is the one shown as the answer. */
+  answers: string[];
+  /** Why the answer is right: the rule, shown after checking, whether the learner got it right or not. */
+  explain: string;
+};
+
+export type QuizPart = { instruction: string; questions: QuizQuestion[] };
+
+export type Quiz = Common & {
+  kind: "quiz";
+  title: string;
+  /** The tutorial it belongs to (same slug). */
+  tutorial: Tutorial;
+  parts: QuizPart[];
 };
 
 /** Markdown files in content/<folder>/ (relative path), for pages of a section. */
@@ -271,6 +307,81 @@ export function getTutorial(locale: Locale, slug: string) {
   return getTutorials(locale).find((t) => t.slug === slug);
 }
 
+/** A quiz question from front matter; see the quizzes comment at the top. */
+function quizQuestion(where: string, q: Record<string, unknown>): QuizQuestion {
+  if (!q?.prompt || q.answer === undefined || q.answer === null || !q.explain) {
+    throw new Error(`${where} needs "prompt", "answer" and "explain" (the rule, shown after checking)`);
+  }
+  const gaps = String(q.prompt).split("___");
+  if (gaps.length > 2) throw new Error(`${where}: a prompt can have one gap (___) at most`);
+  let options: string[] | undefined;
+  if (q.options !== undefined) {
+    if (!Array.isArray(q.options) || q.options.length < 2) {
+      throw new Error(`${where}: "options" must list two or more choices`);
+    }
+    options = q.options.map(String);
+  }
+  const answers = (Array.isArray(q.answer) ? q.answer : [q.answer]).map(String);
+  if (options && (answers.length !== 1 || !options.includes(answers[0]))) {
+    throw new Error(`${where}: "answer" must be one of the options`);
+  }
+  if (!options && gaps.length !== 2) {
+    throw new Error(`${where}: a question without options needs a gap (___) to type the answer in`);
+  }
+  return {
+    before: inline(gaps[0]) ?? "",
+    ...(gaps.length === 2 && { after: inline(gaps[1]) ?? "" }),
+    ...(options && { options }),
+    answers,
+    explain: inline(q.explain)!,
+  };
+}
+
+export function getQuizzes(locale: Locale): Quiz[] {
+  return cached(`quizzes:${locale}`, () => {
+    const tutorials = getTutorials(locale);
+    return readMarkdown(TUTORIAL_TERMS, locale, `quizzes/${locale}`)
+      .map(({ where, required, common }) => {
+        const tutorial = tutorials.find((t) => t.slug === common.slug);
+        if (!tutorial) {
+          throw new Error(`${where}: no tutorial in content/tutorials/${locale}/ is named "${common.slug}"`);
+        }
+        const parts = required("parts");
+        if (!Array.isArray(parts)) throw new Error(`${where}: "parts" must be a list`);
+        return {
+          ...common,
+          kind: "quiz" as const,
+          title: String(required("title")),
+          tutorial,
+          parts: parts.map((part, i) => {
+            const at = `${where}, part ${i + 1}`;
+            if (!part?.instruction || !Array.isArray(part.questions) || part.questions.length === 0) {
+              throw new Error(`${at} needs "instruction" and a list of "questions"`);
+            }
+            return {
+              instruction: inline(part.instruction)!,
+              questions: part.questions.map((q: Record<string, unknown>, j: number) =>
+                quizQuestion(`${at}, question ${j + 1}`, q),
+              ),
+            };
+          }),
+        };
+      })
+      .sort((a, b) => a.tutorial.order - b.tutorial.order);
+  });
+}
+
+/** A tutorial's quiz, if it has one. */
+export function getQuiz(locale: Locale, slug: string) {
+  return getQuizzes(locale).find((q) => q.slug === slug);
+}
+
+/** The same quiz in the other language, if it exists. */
+export function getQuizCounterpart(quiz: Quiz): Quiz | undefined {
+  const other = getTutorialCounterpart(quiz.tutorial);
+  return other && getQuiz(other.locale, other.slug);
+}
+
 /** The same tutorial in the other language, if it exists. */
 export function getTutorialCounterpart(tutorial: Tutorial): Tutorial | undefined {
   return getTutorials(otherLocale(tutorial.locale)).find(
@@ -340,6 +451,27 @@ export function tutorialPageGroups(): PageGroup[] {
   return groups;
 }
 
+/** Every quiz once, like sectionPageGroups. */
+export function quizPageGroups(): PageGroup[] {
+  const groups: PageGroup[] = [];
+  const seen = new Set<string>();
+  for (const locale of LOCALES) {
+    for (const quiz of getQuizzes(locale)) {
+      if (seen.has(quiz.tutorial.pair)) continue;
+      seen.add(quiz.tutorial.pair);
+      const other = getQuizCounterpart(quiz);
+      groups.push({
+        paths: {
+          [locale]: quizPath(locale, quiz.slug),
+          ...(other && { [other.locale]: quizPath(other.locale, other.slug) }),
+        },
+        updated: latest(quiz.updated, other?.updated),
+      });
+    }
+  }
+  return groups;
+}
+
 /**
  * Map of path -> same page in the other language, for the language switch.
  * A page without a translation switches to the other language's list page.
@@ -358,7 +490,9 @@ export function sectionPathPairs(): Record<string, string> {
   }
   pairs[TUTORIALS.es] = TUTORIALS.en;
   pairs[TUTORIALS.en] = TUTORIALS.es;
-  for (const { paths } of tutorialPageGroups()) {
+  pairs[QUIZZES.es] = QUIZZES.en;
+  pairs[QUIZZES.en] = QUIZZES.es;
+  for (const { paths } of [...tutorialPageGroups(), ...quizPageGroups()]) {
     for (const locale of LOCALES) {
       const own = paths[locale];
       if (own) pairs[own] = paths[otherLocale(locale)] ?? TUTORIALS[otherLocale(locale)];

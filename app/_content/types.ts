@@ -102,4 +102,38 @@ export type TutorialsContent = {
   /** Advice for readers who don't know their level, then a link to the contact page. */
   levelsNotSure: string;
   levelsNotSureLink: string;
+  /** Tutorial page: box at the end that links to its quiz; also the link on the list page. */
+  quizTitle: string;
+  quizInvite: string;
+  quizLink: string;
+  /** Hover text for links to a quiz. */
+  quizLinkTitle: string;
+  /** Quiz page: link back to its tutorial, and the label before the tutorial's name. */
+  quizBack: string;
+  quizTutorialLabel: string;
+  /** Quiz page: buttons, with hover text. */
+  quizCheck: string;
+  quizCheckTitle: string;
+  quizRetry: string;
+  quizRetryTitle: string;
+  /** Hover text on a choice button; {option} is replaced. */
+  quizChooseTitle: string;
+  /** Accessible name of a gap; {item} is the question's letter. */
+  quizGapLabel: string;
+  /** Feedback after checking. */
+  quizCorrect: string;
+  quizAnswerIs: string;
+  /** Shown when a typed answer is wrong only because of capital letters. */
+  quizCapitals: string;
+  /** Score; {score} and {total} are replaced. */
+  quizScore: string;
+  /** Shown before checking if some questions have no answer; {count} is replaced. */
+  quizUnanswered: string;
+  /** Quizzes list page (/cuestionarios/, /en/quizzes/). */
+  quizzesMetaTitle: string;
+  quizzesMetaDescription: string;
+  quizzesH1: string;
+  quizzesIntro: string;
+  /** Number of questions in a quiz; {count} is replaced. */
+  quizQuestions: string;
 };

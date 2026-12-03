@@ -40,6 +40,7 @@ export const nav: Dictionary["nav"] = {
   home: "Inicio",
   grammar: "Gramática",
   tutorials: "Tutoriales",
+  quizzes: "Cuestionarios",
   about: "Sobre José",
   contact: "Contacto",
 };

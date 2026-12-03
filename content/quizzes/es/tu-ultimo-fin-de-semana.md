@@ -1,0 +1,85 @@
+---
+title: "Cuestionario: cuenta tu último fin de semana"
+description: "Comprueba lo que aprendiste sobre el pasado simple: verbos regulares e irregulares, negaciones y preguntas con «did», y los tres sonidos de -ed."
+updated: 2026-12-03
+parts:
+  - instruction: "Escribe el pasado simple del verbo entre paréntesis."
+    questions:
+      - prompt: "On Saturday I ___ (go) to the beach."
+        answer: "went"
+        explain: "*Go* es irregular: *went*."
+      - prompt: "We ___ (visit) my grandparents."
+        answer: "visited"
+        explain: "*Visit* es regular: se agrega *-ed*."
+      - prompt: "She ___ (buy) a new phone."
+        answer: "bought"
+        explain: "*Buy* es irregular: *bought*."
+      - prompt: "They ___ (eat) ceviche for lunch."
+        answer: "ate"
+        explain: "*Eat* es irregular: *ate*."
+      - prompt: "I ___ (stay) at home on Sunday."
+        answer: "stayed"
+        explain: "Vocal + *y*: solo se agrega *-ed*."
+      - prompt: "He ___ (study) for his exam."
+        answer: "studied"
+        explain: "Consonante + *y*: *-ied*."
+      - prompt: "We ___ (stop) at a café on the way."
+        answer: "stopped"
+        explain: "Verbo corto que termina en una vocal + una consonante: se duplica la consonante."
+      - prompt: "I ___ (see) a great film on Friday."
+        answer: "saw"
+        explain: "*See* es irregular: *saw*."
+  - instruction: "Elige la palabra correcta."
+    questions:
+      - prompt: "Did you ___ to the party?"
+        options: ["go", "went", "going"]
+        answer: "go"
+        explain: "*Did* ya marca el pasado, así que el verbo que sigue va en su forma base."
+      - prompt: "I ___ watch TV last night."
+        options: ["didn't", "don't", "no"]
+        answer: "didn't"
+        explain: "Negación en pasado: *didn't* + verbo. Nunca *I no watched*."
+      - prompt: "She didn't ___ her homework."
+        options: ["do", "did", "does"]
+        answer: "do"
+        explain: "Después de *didn't*, usa la forma base: *didn't do*."
+      - prompt: "Where ___ you go on Saturday?"
+        options: ["did", "do", "were"]
+        answer: "did"
+        explain: "Las preguntas en pasado usan *did* + sujeto + verbo base: *Where did you go?*"
+  - instruction: "Escribe la palabra interrogativa: *what, where, when, who* o *how*."
+    questions:
+      - prompt: "___ did you go? To Lima."
+        answer: "Where"
+        explain: "*Where* pregunta por un lugar."
+      - prompt: "___ did you go with? With my sister."
+        answer: "Who"
+        explain: "*Who* pregunta por una persona."
+      - prompt: "___ did you get there? By bus."
+        answer: "How"
+        explain: "*How* pregunta por la manera: *by bus*, *by car*, *on foot*."
+      - prompt: "___ did you come back? On Sunday evening."
+        answer: "When"
+        explain: "*When* pregunta por un momento."
+      - prompt: "___ did you eat? Fish and rice."
+        answer: "What"
+        explain: "*What* pregunta por una cosa."
+  - instruction: "Elige el sonido de -ed en cada verbo."
+    questions:
+      - prompt: "*cooked*"
+        options: ["/t/", "/d/", "/ɪd/"]
+        answer: "/t/"
+        explain: "Una sola sílaba: \"cookt\"."
+      - prompt: "*played*"
+        options: ["/t/", "/d/", "/ɪd/"]
+        answer: "/d/"
+        explain: "Después de un sonido de vocal, y de sonidos como *n*, *v* y *l*, *-ed* es /d/: \"playd\", una sola sílaba."
+      - prompt: "*needed*"
+        options: ["/t/", "/d/", "/ɪd/"]
+        answer: "/ɪd/"
+        explain: "Después de *t* y *d*, *-ed* es una sílaba más: *need-ed*."
+      - prompt: "*watched*"
+        options: ["/t/", "/d/", "/ɪd/"]
+        answer: "/t/"
+        explain: "Después de los sonidos *p*, *k*, *s*, *sh* y *ch*, *-ed* es /t/: \"watcht\", una sola sílaba."
+---

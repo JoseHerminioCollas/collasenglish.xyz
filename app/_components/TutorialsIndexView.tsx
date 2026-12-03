@@ -4,8 +4,8 @@ import TutorialThemes from "./TutorialThemes";
 import { ContactCta } from "./TrackedLink";
 import { TUTORIAL_LEVELS } from "../_content/types";
 import { getDictionary } from "../_content";
-import { localePath, sectionPath, termPath, tutorialPath, type Locale } from "../_lib/i18n";
-import { getTutorials, guideTerm } from "../_lib/sectionPages";
+import { localePath, quizPath, sectionPath, termPath, tutorialPath, type Locale } from "../_lib/i18n";
+import { getQuiz, getTutorials, guideTerm } from "../_lib/sectionPages";
 
 /** List of all tutorials in one language, each with the grammar terms it covers. */
 export default function TutorialsIndexView({ locale }: { locale: Locale }) {
@@ -86,6 +86,13 @@ export default function TutorialsIndexView({ locale }: { locale: Locale }) {
                 );
               })}
             </p>
+            {getQuiz(locale, t.slug) && (
+              <p className="text-sm mt-2">
+                <Link href={quizPath(locale, t.slug)} title={tu.quizLinkTitle} className="underline hover:opacity-80">
+                  {tu.quizLink}
+                </Link>
+              </p>
+            )}
           </li>
         ))}
       </ul>

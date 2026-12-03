@@ -1,0 +1,85 @@
+---
+title: "Quiz: Talk about your last weekend"
+description: "Check what you learned about the past simple: regular and irregular verbs, negatives and questions with \"did\", and the three sounds of -ed."
+updated: 2026-12-03
+parts:
+  - instruction: "Write the past simple of the verb in brackets."
+    questions:
+      - prompt: "On Saturday I ___ (go) to the beach."
+        answer: "went"
+        explain: "*Go* is irregular: *went*."
+      - prompt: "We ___ (visit) my grandparents."
+        answer: "visited"
+        explain: "*Visit* is regular: add *-ed*."
+      - prompt: "She ___ (buy) a new phone."
+        answer: "bought"
+        explain: "*Buy* is irregular: *bought*."
+      - prompt: "They ___ (eat) ceviche for lunch."
+        answer: "ate"
+        explain: "*Eat* is irregular: *ate*."
+      - prompt: "I ___ (stay) at home on Sunday."
+        answer: "stayed"
+        explain: "Vowel + *y*: just add *-ed*."
+      - prompt: "He ___ (study) for his exam."
+        answer: "studied"
+        explain: "Consonant + *y*: *-ied*."
+      - prompt: "We ___ (stop) at a café on the way."
+        answer: "stopped"
+        explain: "Short verb ending in one vowel + one consonant: double the consonant."
+      - prompt: "I ___ (see) a great film on Friday."
+        answer: "saw"
+        explain: "*See* is irregular: *saw*."
+  - instruction: "Choose the right word."
+    questions:
+      - prompt: "Did you ___ to the party?"
+        options: ["go", "went", "going"]
+        answer: "go"
+        explain: "*Did* is already past, so the verb after it stays in the base form."
+      - prompt: "I ___ watch TV last night."
+        options: ["didn't", "don't", "no"]
+        answer: "didn't"
+        explain: "Past negative: *didn't* + verb. Never *I no watched*."
+      - prompt: "She didn't ___ her homework."
+        options: ["do", "did", "does"]
+        answer: "do"
+        explain: "After *didn't*, use the base form: *didn't do*."
+      - prompt: "Where ___ you go on Saturday?"
+        options: ["did", "do", "were"]
+        answer: "did"
+        explain: "Past questions use *did* + subject + base verb: *Where did you go?*"
+  - instruction: "Type the question word: *what, where, when, who* or *how*."
+    questions:
+      - prompt: "___ did you go? To Lima."
+        answer: "Where"
+        explain: "*Where* asks about a place."
+      - prompt: "___ did you go with? With my sister."
+        answer: "Who"
+        explain: "*Who* asks about a person."
+      - prompt: "___ did you get there? By bus."
+        answer: "How"
+        explain: "*How* asks about the way: *by bus*, *by car*, *on foot*."
+      - prompt: "___ did you come back? On Sunday evening."
+        answer: "When"
+        explain: "*When* asks about a time."
+      - prompt: "___ did you eat? Fish and rice."
+        answer: "What"
+        explain: "*What* asks about a thing."
+  - instruction: "Choose the sound of -ed in each verb."
+    questions:
+      - prompt: "*cooked*"
+        options: ["/t/", "/d/", "/ɪd/"]
+        answer: "/t/"
+        explain: "One syllable: \"cookt\"."
+      - prompt: "*played*"
+        options: ["/t/", "/d/", "/ɪd/"]
+        answer: "/d/"
+        explain: "After a vowel sound, and after sounds like *n*, *v* and *l*, *-ed* is /d/: \"playd\", one syllable."
+      - prompt: "*needed*"
+        options: ["/t/", "/d/", "/ɪd/"]
+        answer: "/ɪd/"
+        explain: "After *t* and *d*, *-ed* is an extra syllable: *need-ed*."
+      - prompt: "*watched*"
+        options: ["/t/", "/d/", "/ɪd/"]
+        answer: "/t/"
+        explain: "After *p*, *k*, *s*, *sh* and *ch* sounds, *-ed* is /t/: \"watcht\", one syllable."
+---

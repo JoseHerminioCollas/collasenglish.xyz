@@ -7,13 +7,13 @@ levels: [a1]
 topics: [restaurants-and-food, work]
 order: 1
 time: "unos 60 minutos"
-target: "frases corteses (*Good evening. Table for two? Follow me, please.*), ofrecimientos con *Would you like…?*, pedidos con *Can I…?* y *Can you…?*, *here is / here are* y precios (*That's 45.*)"
+target: "frases corteses (*Good evening. Table for two? Follow me, please.*), ofrecimientos con *Would you like…?*, pedidos con *Can I…?*, *May I…?* y *Can you…?*, *here is / here are* y precios (*That's 45.*)"
 watch:
   - ["*You want water?*", "*Would you like some water?*"]
   - ["*Is 45.*", "*It's 45.*"]
   - ["*Here is your drinks.*", "*Here are your drinks.*"]
   - "Di *fifteen* y *fifty* con claridad: fif-TEEN, FIF-ty."
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 Responde cada pregunta en inglés, con una oración completa.
@@ -32,6 +32,8 @@ Vas a poder recibir a los clientes, ofrecerles comida y bebidas, y decir los pre
   *Would you like some water? Would you like to see the menu?*
 - **Pedidos:** *Can I…?* (lo hago yo) / *Can you…?* (lo hace usted).\
   *Can I take your order? Can you wait five minutes, please?*
+- **May I…?** es un *Can I…?* más formal, ideal para un mesero. Se usa solo con *I* (o *we*), nunca *May you…?*\
+  *May I take your order? May I take your coat?* (¿Puedo tomar su pedido? ¿Me permite su abrigo?)
 - **Respuestas cortas:** *Yes, please. / No, thank you. / Yes, of course.*
 - **Here is** para una cosa, **here are** para dos o más (Aquí tiene…).\
   *Here is the menu. Here are your drinks.*
@@ -260,6 +262,6 @@ c) *Fifty*: di fuerte el inicio, **FIF**-ty.
 
 **Recuerda:**
 
-- Ofrece con *Would you like…?*; pide con *Can I…? / Can you…?*
+- Ofrece con *Would you like…?*; pide con *Can I…? / Can you…?*; *May I…?* es más formal.
 - *Here is* para una cosa, *here are* para dos o más.
 - Precios: *It's… / That's…*

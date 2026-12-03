@@ -35,6 +35,7 @@ export const nav = {
   home: "Home",
   grammar: "Grammar",
   tutorials: "Tutorials",
+  quizzes: "Quizzes",
   about: "About Jose",
   contact: "Contact",
 };

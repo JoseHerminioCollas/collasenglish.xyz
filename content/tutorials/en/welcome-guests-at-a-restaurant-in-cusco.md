@@ -7,13 +7,13 @@ levels: [a1]
 topics: [restaurants-and-food, work]
 order: 1
 time: "about 60 minutes"
-target: "polite phrases (*Good evening. Table for two? Follow me, please.*), offers with *Would you like…?*, requests with *Can I…?* and *Can you…?*, *here is / here are*, and prices (*That's 45.*)"
+target: "polite phrases (*Good evening. Table for two? Follow me, please.*), offers with *Would you like…?*, requests with *Can I…?*, *May I…?* and *Can you…?*, *here is / here are*, and prices (*That's 45.*)"
 watch:
   - ["*You want water?*", "*Would you like some water?*"]
   - ["*Is 45.*", "*It's 45.*"]
   - ["*Here is your drinks.*", "*Here are your drinks.*"]
   - "Say *fifteen* and *fifty* clearly: fif-TEEN, FIF-ty."
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 Answer each question in a full sentence.
@@ -32,6 +32,8 @@ You will be able to welcome guests, offer food and drinks, and say prices.
   *Would you like some water? Would you like to see the menu?*
 - **Requests:** *Can I…?* (I do it) / *Can you…?* (you do it).\
   *Can I take your order? Can you wait five minutes, please?*
+- **May I…?** is a more formal *Can I…?*, good for a waiter. Use it only with *I* (or *we*), never *May you…?*\
+  *May I take your order? May I take your coat?*
 - **Short answers:** *Yes, please. / No, thank you. / Yes, of course.*
 - **Here is** for one thing, **here are** for two or more.\
   *Here is the menu. Here are your drinks.*
@@ -258,6 +260,6 @@ c) *Fifty*: say the start strong, **FIF**-ty.
 
 **Remember:**
 
-- Offer with *Would you like…?*; ask with *Can I…? / Can you…?*
+- Offer with *Would you like…?*; ask with *Can I…? / Can you…?*; *May I…?* is more formal.
 - *Here is* for one thing, *here are* for two or more.
 - Prices: *It's… / That's…*

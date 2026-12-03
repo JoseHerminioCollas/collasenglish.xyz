@@ -2,8 +2,9 @@ import Link from "next/link";
 import TutorialThemes from "./TutorialThemes";
 import TermDetails from "./TermDetails";
 import { getDictionary } from "../_content";
-import { SITE_URL, sectionPath, termPath, tutorialPath, tutorialsPath } from "../_lib/i18n";
+import { SITE_URL, quizPath, sectionPath, termPath, tutorialPath, tutorialsPath } from "../_lib/i18n";
 import {
+  getQuiz,
   guideTerm,
   tutorialsForTerm,
   type TermPage,
@@ -40,6 +41,7 @@ export default function SectionPageView({ page }: { page: TermPage | Tutorial })
     : { href: tutorialsPath(locale), text: tu.backToIndex };
 
   const tutorials = isTerm ? tutorialsForTerm(page) : [];
+  const quiz = isTerm ? undefined : getQuiz(locale, page.slug);
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -147,6 +149,20 @@ export default function SectionPageView({ page }: { page: TermPage | Tutorial })
 
       {/* HTML comes from our own Markdown files in content/<section>/<locale>/. */}
       <div className="lesson" dangerouslySetInnerHTML={{ __html: page.html }} />
+
+      {quiz && (
+        <section className="mt-12 border border-foreground/20 rounded-lg p-5">
+          <h2 className="text-2xl font-bold mb-2">{tu.quizTitle}</h2>
+          <p className="mb-4">{tu.quizInvite}</p>
+          <Link
+            href={quizPath(locale, quiz.slug)}
+            title={tu.quizLinkTitle}
+            className="inline-block rounded-lg bg-foreground text-background px-5 py-2 font-semibold hover:opacity-80"
+          >
+            {tu.quizLink}
+          </Link>
+        </section>
+      )}
 
       {tutorials.length > 0 && (
         <section className="mt-12">

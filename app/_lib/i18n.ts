@@ -63,6 +63,21 @@ export function tutorialPath(locale: Locale, slug: string): string {
   return `${TUTORIALS[locale]}${slug}/`;
 }
 
+/** The quizzes list page: every tutorial's quiz in one place. */
+export const QUIZZES = { es: "/cuestionarios/", en: "/en/quizzes/" } as const satisfies Record<Locale, string>;
+
+export function quizzesPath(locale: Locale): string {
+  return QUIZZES[locale];
+}
+
+/** Last part of a quiz's path, after its tutorial's. */
+const QUIZ = { es: "cuestionario", en: "quiz" } as const satisfies Record<Locale, string>;
+
+/** A tutorial's quiz: /tutoriales/<slug>/cuestionario/, /en/tutorials/<slug>/quiz/. */
+export function quizPath(locale: Locale, slug: string): string {
+  return `${tutorialPath(locale, slug)}${QUIZ[locale]}/`;
+}
+
 /**
  * Canonical URL plus hreflang links, for a page whose Spanish and English
  * URLs are given explicitly (e.g. tutorials: /tutoriales/presente-simple-y-continuo/

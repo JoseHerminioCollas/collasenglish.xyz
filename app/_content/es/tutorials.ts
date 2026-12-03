@@ -64,4 +64,29 @@ export const tutorials: Dictionary["tutorials"] = {
   levelsNotSure:
     "¿No estás seguro? Empieza un nivel por debajo del que crees tener: las lecciones fáciles te dan confianza y puedes subir rápido. O pregúntale a José:",
   levelsNotSureLink: "reserva una evaluación de nivel gratuita",
+  quizTitle: "Cuestionario",
+  quizInvite:
+    "Comprueba lo que aprendiste en este tutorial: completa los espacios, elige las respuestas correctas y luego mira tu puntaje y las explicaciones.",
+  quizLink: "Haz el cuestionario",
+  quizLinkTitle: "Abrir el cuestionario de este tutorial: completa los espacios y elige las respuestas correctas",
+  quizBack: "← Volver al tutorial",
+  quizTutorialLabel: "Tutorial",
+  quizCheck: "Revisar respuestas",
+  quizCheckTitle: "Revisar todas tus respuestas, ver tu puntaje y leer por qué cada respuesta es la correcta",
+  quizRetry: "Intentar de nuevo",
+  quizRetryTitle: "Borrar todas tus respuestas y empezar el cuestionario de nuevo",
+  quizChooseTitle: "Elegir «{option}» como tu respuesta",
+  quizGapLabel: "Tu respuesta a la pregunta {item}",
+  quizCorrect: "¡Correcto!",
+  quizAnswerIs: "La respuesta es:",
+  quizCapitals: "Revisa las mayúsculas: en inglés se usa mayúscula solo al inicio de la oración (y en nombres y en I).",
+  quizScore: "Respondiste correctamente {score} de {total} preguntas.",
+  quizzesMetaTitle: "Cuestionarios de inglés para hispanohablantes, de A1 a C2 | Collas English",
+  quizzesMetaDescription:
+    "Cuestionarios de inglés gratuitos para hispanohablantes, por José Collas: completa los espacios y elige las respuestas correctas, y luego mira tu puntaje con una explicación para cada respuesta. Un cuestionario por cada tutorial.",
+  quizzesH1: "Cuestionarios",
+  quizzesIntro:
+    "Pon a prueba tu inglés con un cuestionario corto. Cada uno acompaña a un tutorial: completa los espacios, elige las respuestas correctas y luego mira tu puntaje y por qué cada respuesta es la correcta. Haz primero el tutorial, o prueba el cuestionario para ver si lo necesitas.",
+  quizQuestions: "{count} preguntas",
+  quizUnanswered: "Preguntas sin respuesta: {count}. Igual puedes revisar: cuentan como incorrectas.",
 };
