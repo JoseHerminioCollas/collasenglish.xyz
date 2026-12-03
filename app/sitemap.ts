@@ -6,7 +6,7 @@ import { quizPageGroups, sectionPageGroups, tutorialPageGroups } from "./_lib/se
 export const dynamic = "force-static";
 
 // Date the main pages last changed; update when their text changes.
-const PAGES_UPDATED = "2026-12-01";
+const PAGES_UPDATED = "2026-12-03";
 
 type Entry = MetadataRoute.Sitemap[number];
 
