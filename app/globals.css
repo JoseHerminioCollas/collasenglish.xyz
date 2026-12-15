@@ -53,3 +53,25 @@ html { scroll-behavior: smooth; }
     background-color: color-mix(in srgb, var(--foreground) 10%, transparent);
   }
 }
+
+/* Section mind map (#22): app/_components/SectionMapView.tsx */
+.section-map { font-family: var(--font-geist-sans), Arial, sans-serif; }
+.section-map-link { fill: none; stroke: color-mix(in srgb, var(--foreground) 35%, var(--background)); stroke-width: 1.5; }
+.section-map-root rect, .section-map-part rect { fill: var(--foreground); }
+.section-map-root text { fill: var(--background); font-weight: 700; }
+.section-map-part text { fill: var(--background); font-weight: 600; }
+.section-map-term circle { fill: color-mix(in srgb, var(--foreground) 50%, var(--background)); }
+.section-map-term:hover circle, .section-map-term:focus-visible circle { fill: currentColor; }
+.section-map-term text { fill: currentColor; }
+.section-map-term:hover text, .section-map-term:focus-visible text { text-decoration: underline; }
+.section-map-term:focus-visible text, .section-map-part:focus-visible text { font-weight: 700; }
+.section-map-part:hover rect, .section-map-part:focus-visible rect,
+.section-map-root:hover rect, .section-map-root:focus-visible rect { opacity: 0.8; }
+.section-map a { outline: none; }
+.section-map a:focus-visible circle { transform-box: fill-box; transform-origin: center; transform: scale(1.5); }
+.section-map-part:focus-visible rect, .section-map-root:focus-visible rect { stroke: currentColor; stroke-width: 3; }
+/* Hovering or focusing a branch tints its background. */
+.section-map-box { fill: transparent; transition: fill 0.2s; }
+.section-map-branch:hover .section-map-box,
+.section-map-branch:focus-within .section-map-box { fill: color-mix(in srgb, var(--foreground) 12%, var(--background)); }
+@media (prefers-reduced-motion: reduce) { .section-map-box { transition: none; } }
