@@ -271,4 +271,13 @@ export const grammar: SectionContent = {
   backToIndex: "← English grammar guide",
   examplesTitle: "Examples",
   tutorialsTitle: "Tutorials",
+  map: {
+    metaTitle: "English Grammar Mind Map for Spanish Speakers | Collas English",
+    metaDescription:
+      "Every topic in the Collas English grammar guide on one map: word classes, tenses, clauses, questions and how English differs from Spanish. Click any term to open its full explanation.",
+    h1: "English grammar map",
+    intro:
+      "English grammar for Spanish speakers, from word classes and tenses to clauses, questions and the places where English works differently from Spanish.",
+    root: "English grammar",
+  },
 };

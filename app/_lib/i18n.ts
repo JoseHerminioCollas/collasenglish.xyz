@@ -44,6 +44,11 @@ export function sectionPath(section: Section, locale: Locale): string {
   return SECTIONS[section][locale];
 }
 
+/** A section's mind map page (#22). Only sections listed here have one. */
+export const SECTION_MAPS: Partial<Record<Section, Record<Locale, string>>> = {
+  grammar: { es: "/gramatica/mapa/", en: "/en/grammar/map/" },
+};
+
 /** A term's own page: /gramatica/present-simple/ (the slug is the term's link name). */
 export function termPath(section: Section, locale: Locale, slug: string): string {
   return `${SECTIONS[section][locale]}${slug}/`;

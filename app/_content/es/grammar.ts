@@ -270,4 +270,13 @@ export const grammar: Dictionary["grammar"] = {
   backToIndex: "← Guía de gramática inglesa",
   examplesTitle: "Ejemplos",
   tutorialsTitle: "Tutoriales",
+  map: {
+    metaTitle: "Mapa mental de la gramática inglesa para hispanohablantes | Collas English",
+    metaDescription:
+      "Todos los temas de la guía de gramática de Collas English en un solo mapa: clases de palabras, tiempos verbales, cláusulas, preguntas y en qué se diferencia el inglés del español. Haz clic en un término para ver su explicación completa.",
+    h1: "Mapa de la gramática inglesa",
+    intro:
+      "Gramática inglesa para hispanohablantes: desde las clases de palabras y los tiempos verbales hasta las cláusulas, las preguntas y los puntos en que el inglés funciona distinto del español.",
+    root: "Gramática inglesa",
+  },
 };

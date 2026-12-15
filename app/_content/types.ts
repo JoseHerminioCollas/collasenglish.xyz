@@ -48,6 +48,19 @@ export type SectionContent = {
   examplesTitle: string;
   /** Term page: heading over its tutorials. */
   tutorialsTitle: string;
+  /** The section's mind map page (only grammar has one). */
+  map?: SectionMapContent;
+};
+
+/** Text for a section's mind map page, e.g. /en/grammar/map/. */
+export type SectionMapContent = {
+  metaTitle: string;
+  metaDescription: string;
+  h1: string;
+  /** Describes the section; hover text of the map's root and the SVG's description. */
+  intro: string;
+  /** The centre node of the map. */
+  root: string;
 };
 
 /** Language levels (CEFR) a tutorial can have, set in its `levels` front matter. */

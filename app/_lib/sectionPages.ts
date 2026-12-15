@@ -14,6 +14,7 @@ import {
 import { makeAnchors } from "./anchors";
 import {
   SECTIONS,
+  SECTION_MAPS,
   QUIZZES,
   TUTORIALS,
   quizPath,
@@ -481,6 +482,11 @@ export function sectionPathPairs(): Record<string, string> {
   for (const section of Object.keys(SECTIONS) as Section[]) {
     pairs[sectionPath(section, "es")] = sectionPath(section, "en");
     pairs[sectionPath(section, "en")] = sectionPath(section, "es");
+    const map = SECTION_MAPS[section];
+    if (map) {
+      pairs[map.es] = map.en;
+      pairs[map.en] = map.es;
+    }
     for (const { paths } of sectionPageGroups(section)) {
       for (const locale of LOCALES) {
         const own = paths[locale];
