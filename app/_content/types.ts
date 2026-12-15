@@ -52,6 +52,9 @@ export type SectionContent = {
   map?: SectionMapContent;
 };
 
+/** One item of the sub menu: its name, hover text as a link, and hover text when it's the current page. */
+export type SectionView = { name: string; title: string; currentTitle: string };
+
 /** Text for a section's mind map page, e.g. /en/grammar/map/. */
 export type SectionMapContent = {
   metaTitle: string;
@@ -61,6 +64,13 @@ export type SectionMapContent = {
   intro: string;
   /** The centre node of the map. */
   root: string;
+  /** The sub menu under the main menu on the section's pages (SectionSubNav). */
+  views: {
+    /** Accessible name of the sub menu. */
+    label: string;
+    guide: SectionView;
+    map: SectionView;
+  };
 };
 
 /** Language levels (CEFR) a tutorial can have, set in its `levels` front matter. */

@@ -278,5 +278,18 @@ export const grammar: Dictionary["grammar"] = {
     intro:
       "Gramática inglesa para hispanohablantes: desde las clases de palabras y los tiempos verbales hasta las cláusulas, las preguntas y los puntos en que el inglés funciona distinto del español.",
     root: "Gramática inglesa",
+    views: {
+      label: "Vistas de la gramática",
+      guide: {
+        name: "Guía de gramática",
+        title: "Todos los términos con su definición y ejemplo, en orden",
+        currentTitle: "Estás en la guía de gramática",
+      },
+      map: {
+        name: "Mapa de la gramática",
+        title: "Todos los términos en una sola página, agrupados por tema",
+        currentTitle: "Estás en el mapa de la gramática",
+      },
+    },
   },
 };

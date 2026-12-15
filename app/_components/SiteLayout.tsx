@@ -5,10 +5,20 @@ import "../globals.css";
 import FooterCta from "./FooterCta";
 import LanguageSwitch from "./LanguageSwitch";
 import NavLinks from "./NavLinks";
+import SectionSubNav, { type SubNavItem } from "./SectionSubNav";
 import { WHATSAPP_DISPLAY, WhatsAppLink } from "./TrackedLink";
 import { getDictionary } from "../_content";
 import { sectionPathPairs } from "../_lib/sectionPages";
-import { SITE_URL, localePath, pageAlternates, type Locale } from "../_lib/i18n";
+import {
+  SECTIONS,
+  SECTION_MAPS,
+  SITE_URL,
+  localePath,
+  pageAlternates,
+  sectionPath,
+  type Locale,
+  type Section,
+} from "../_lib/i18n";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -51,6 +61,24 @@ export function siteMetadata(locale: Locale): Metadata {
   };
 }
 
+/** Sub menus for sections with more than one view: the guide and its map (#23). */
+function subNavSections(locale: Locale): { label: string; items: SubNavItem[] }[] {
+  return (Object.keys(SECTIONS) as Section[]).flatMap((section) => {
+    const views = getDictionary(locale)[section].map?.views;
+    const mapPath = SECTION_MAPS[section]?.[locale];
+    if (!views || !mapPath) return [];
+    return [
+      {
+        label: views.label,
+        items: [
+          { href: sectionPath(section, locale), ...views.guide },
+          { href: mapPath, ...views.map },
+        ],
+      },
+    ];
+  });
+}
+
 export default function SiteLayout({
   locale,
   children,
@@ -83,16 +111,19 @@ export default function SiteLayout({
         </Script>
       </head>
       <body className="min-h-screen flex flex-col bg-background text-foreground font-sans">
-        <header className="w-full px-6 py-4 bg-foreground text-background shadow flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-          <div className="text-2xl font-bold">
-            Collas English
-            <br />
-            <small className="text-lg">{t.site.tagline}</small>
+        <header className="w-full bg-foreground text-background shadow">
+          <div className="px-6 py-2 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+            <div className="text-2xl font-bold">
+              Collas English
+              <br />
+              <small className="text-lg">{t.site.tagline}</small>
+            </div>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+              <NavLinks locale={locale} nav={t.nav} />
+              <LanguageSwitch locale={locale} pairs={sectionPathPairs()} />
+            </div>
           </div>
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-            <NavLinks locale={locale} nav={t.nav} />
-            <LanguageSwitch locale={locale} pairs={sectionPathPairs()} />
-          </div>
+          <SectionSubNav sections={subNavSections(locale)} />
         </header>
 
         {/* Main content */}

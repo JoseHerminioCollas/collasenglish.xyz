@@ -279,5 +279,18 @@ export const grammar: SectionContent = {
     intro:
       "English grammar for Spanish speakers, from word classes and tenses to clauses, questions and the places where English works differently from Spanish.",
     root: "English grammar",
+    views: {
+      label: "Grammar views",
+      guide: {
+        name: "Grammar guide",
+        title: "Every term with its definition and example, in order",
+        currentTitle: "You are on the grammar guide",
+      },
+      map: {
+        name: "Grammar map",
+        title: "Every term on one page, grouped by topic",
+        currentTitle: "You are on the grammar map",
+      },
+    },
   },
 };
